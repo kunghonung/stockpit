@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
   "lage": "LIVE",
-  "asOfWeek": "2026-W48",
-  "asOfDatum": "2026-11-27",
-  "genererad": "2026-11-29T22:52+00:00",
+  "asOfWeek": "2026-W49",
+  "asOfDatum": "2026-11-30",
+  "genererad": "2026-11-30T04:09+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -151,7 +151,7 @@
       },
       "insynKluster": 1,
       "rsRank": 9,
-      "rsRankForra": 8,
+      "rsRankForra": 9,
       "relSerie19": [
         100.0,
         99.48,
@@ -202,7 +202,7 @@
       "flodeM": null,
       "insynKluster": 0,
       "rsRank": 8,
-      "rsRankForra": 10,
+      "rsRankForra": 8,
       "relSerie19": [
         100.0,
         99.29,
@@ -253,7 +253,7 @@
       "flodeM": null,
       "insynKluster": 0,
       "rsRank": 6,
-      "rsRankForra": 7,
+      "rsRankForra": 6,
       "relSerie19": [
         100.0,
         101.26,
@@ -407,7 +407,7 @@
       "flodeM": null,
       "insynKluster": 0,
       "rsRank": 4,
-      "rsRankForra": 2,
+      "rsRankForra": 4,
       "relSerie19": [
         100.0,
         95.0,
@@ -458,7 +458,7 @@
       "flodeM": null,
       "insynKluster": 0,
       "rsRank": 5,
-      "rsRankForra": 4,
+      "rsRankForra": 5,
       "relSerie19": [
         100.0,
         96.41,
@@ -509,7 +509,7 @@
       "flodeM": null,
       "insynKluster": 0,
       "rsRank": 10,
-      "rsRankForra": 9,
+      "rsRankForra": 10,
       "relSerie19": [
         100.0,
         93.28,
@@ -561,7 +561,7 @@
       "flodeM": null,
       "insynKluster": 1,
       "rsRank": 7,
-      "rsRankForra": 6,
+      "rsRankForra": 7,
       "relSerie19": [
         100.0,
         97.73,
@@ -613,7 +613,7 @@
       "flodeM": null,
       "insynKluster": 1,
       "rsRank": 2,
-      "rsRankForra": 5,
+      "rsRankForra": 2,
       "relSerie19": [
         100.0,
         99.75,
@@ -685,7 +685,7 @@
         34
       ],
       "kalla": "Yahoo ^VIX",
-      "vintage": "2026-11-27",
+      "vintage": "2026-11-30",
       "url": "https://fred.stlouisfed.org/series/VIXCLS"
     },
     {
@@ -704,7 +704,7 @@
         145
       ],
       "kalla": "Yahoo ^MOVE",
-      "vintage": "2026-11-27",
+      "vintage": "2026-11-30",
       "url": "https://www.tradingview.com/symbols/TVC-MOVE/"
     }
   ],
@@ -967,44 +967,44 @@
     "guld": {
       "namn": "Guld",
       "kort": "XAU",
-      "varde": "3668",
+      "varde": "3691",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−9,0 %",
+      "delta4v": "−5,3 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo GC=F",
-      "vintage": "2026-11-27"
+      "vintage": "2026-11-30"
     },
     "silver": {
       "namn": "Silver",
       "kort": "XAG",
-      "varde": "43,70",
+      "varde": "44,44",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−16,3 %",
+      "delta4v": "−9,5 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
-      "vintage": "2026-11-27"
+      "vintage": "2026-11-30"
     },
     "koppar": {
       "namn": "Koppar",
       "kort": "HG1",
-      "varde": "5,60",
+      "varde": "5,62",
       "enhet": "USD/t",
       "pil": "ned",
-      "delta4v": "−14,9 %",
+      "delta4v": "−13,0 %",
       "over200d": false,
       "status": "rod",
       "atgard": "bevaka",
       "kalla": "Yahoo HG=F (USD/lb)",
-      "vintage": "2026-11-27"
+      "vintage": "2026-11-30"
     },
     "olja": {
-      "v": 90.84,
+      "v": 91.75,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
-      "vintage": "2026-11-27"
+      "vintage": "2026-11-30"
     }
   },
   "megatrender": [
@@ -1646,7 +1646,7 @@
   "geo": {
     "benchmark": "MSCI ACWI",
     "kalla": "Yahoo veckoserier mot ACWI (proxys: SXXP=^STOXX, EEM=EEM, NKY=^N225, MCHI=MCHI, SPX=SPY, NDX=QQQ, INDA=INDA)",
-    "vintage": "2026-11-27",
+    "vintage": "2026-11-30",
     "marknader": [
       {
         "namn": "USA",
@@ -1809,7 +1809,7 @@
           95.2,
           96.2,
           94.76,
-          94.76
+          96.37
         ]
       },
       {
@@ -1947,56 +1947,100 @@
           "lank": "https://www.sec.gov/Archives/edgar/data/2117905/000211790526000053"
         },
         {
-          "datum": "2026-11-25",
-          "namn": "Hobaica Paul  (CIK 0001966758); HealthLynked Corp  (CIK 0001680139)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1966758/000121390026124145"
+          "datum": "2026-11-27",
+          "namn": "ROTH JAY W  (CIK 0001005645); Venu Holding Corp  (CIK 0001770501)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1005645/000149315226054519"
         },
         {
-          "datum": "2026-11-25",
-          "namn": "HAN BERNARD L  (CIK 0001245319); Frontier Group Holdings, Inc.  (CIK 0001670076)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1245319/000124531926000003"
+          "datum": "2026-11-27",
+          "namn": "Moreira Ricardo Manuel Frangatos Pires  (CIK 0002117227); AMBEV S.A.  (CIK 0001565025)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/2117227/000119312526480350"
         },
         {
-          "datum": "2026-11-25",
-          "namn": "Kilmer Bobbi J  (CIK 0001738341); CITIZENS & NORTHERN CORP  (CIK 0000810958)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1738341/000173834126000010"
+          "datum": "2026-11-27",
+          "namn": "Wang Yanjun  (CIK 0002113214); Sea Ltd  (CIK 0001703399)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/2113214/000119312526478981"
         },
         {
-          "datum": "2026-11-25",
-          "namn": "LEWIS ROBERT B  (CIK 0001164469); SILGAN HOLDINGS INC  (CIK 0000849869)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1164469/000162828026075987"
+          "datum": "2026-11-27",
+          "namn": "Lubel Kimberly S  (CIK 0001448219); PBF Energy Inc.  (CIK 0001534504)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1448219/000119312526480031"
         },
         {
-          "datum": "2026-11-25",
-          "namn": "Baxter Scott H  (CIK 0001509765); Kontoor Brands, Inc.  (CIK 0001760965)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1509765/000089706926002000"
+          "datum": "2026-11-27",
+          "namn": "Ma Darren  (CIK 0001624120); Firefly Aerospace Inc.  (CIK 0001860160)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1624120/000119312526480351"
         },
         {
-          "datum": "2026-11-25",
-          "namn": "DUCHENE TODD M  (CIK 0001248745); Core Scientific, Inc./tx  (CIK 0001839341)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1248745/000090514826005183"
+          "datum": "2026-11-27",
+          "namn": "Saba Capital Management, L.P.  (CIK 0001510281); Destiny Tech100 Inc.  (CIK 0001843974)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000487"
         },
         {
-          "datum": "2026-11-25",
-          "namn": "Shachar Erez  (CIK 0001601099); RISKIFIED LTD.  (CIK 0001851112)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1601099/000160109926000071"
+          "datum": "2026-11-27",
+          "namn": "Galitzer Hillel  (CIK 0001904740); Entera Bio Ltd.  (CIK 0001638097)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1904740/000117891326005410"
         },
         {
-          "datum": "2026-11-25",
-          "namn": "Tannenbaum Robyn  (CIK 0001842694); Advanced Flower Capital Inc.  (CIK 0001822523)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1842694/000162828026076013"
+          "datum": "2026-11-27",
+          "namn": "Newman Mary K  (CIK 0001858333); IES Holdings, Inc.  (CIK 0001048268)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1858333/000104826826000193"
         },
         {
-          "datum": "2026-11-25",
-          "namn": "Andres Dale  (CIK 0001866675); HECLA MINING CO/DE/  (CIK 0000719413)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1866675/000186667526000009"
+          "datum": "2026-11-27",
+          "namn": "Collins Michael W  (CIK 0001975405); Bank of N.T. Butterfield & Son Ltd  (CIK 0001653242)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1975405/000165324226000162"
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-11-29T22:52+00:00"
+      "vintage": "2026-11-30T04:09+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-11-30 02:18:36",
+          "emittent": "Yubico AB",
+          "person": "Chad Thunberg",
+          "befattning": "Annan ledande befattningshavare",
+          "karaktar": "Tilldelning",
+          "volym": "4667,0",
+          "enhet": "Antal",
+          "pris": "0,00",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-11-30 02:18:36",
+          "emittent": "Yubico AB",
+          "person": "Chad Thunberg",
+          "befattning": "Annan ledande befattningshavare",
+          "karaktar": "Avyttring",
+          "volym": "1483,0",
+          "enhet": "Antal",
+          "pris": "182,433802",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-11-30 00:07:57",
+          "emittent": "Gentoo Media Inc.",
+          "person": "Mateusz Juroszek",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "28100,0",
+          "enhet": "Antal",
+          "pris": "4,0",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-11-30 00:07:42",
+          "emittent": "Hasko Invest AB (publ)",
+          "person": "Per Eriksson",
+          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
+          "karaktar": "Lån återgång ökning",
+          "volym": "552709,0",
+          "enhet": "Antal",
+          "pris": "0,0",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-11-29 21:15:02",
           "emittent": "Cedergrenska AB",
@@ -2502,55 +2546,11 @@
           "enhet": "Antal",
           "pris": "0,16",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-11-27 15:31:11",
-          "emittent": "Gentoo Media Inc.",
-          "person": "Jonas Warrer",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Förvärv",
-          "volym": "100000,0",
-          "enhet": "Antal",
-          "pris": "3,98",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-11-27 15:05:26",
-          "emittent": "Beammwave AB",
-          "person": "Markus Antero Törmänen",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Avyttring",
-          "volym": "22000,0",
-          "enhet": "Antal",
-          "pris": "17,52",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-11-27 15:05:26",
-          "emittent": "Beammwave AB",
-          "person": "Markus Antero Törmänen",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Avyttring",
-          "volym": "20000,0",
-          "enhet": "Antal",
-          "pris": "17,06",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-11-27 15:05:26",
-          "emittent": "Beammwave AB",
-          "person": "Markus Antero Törmänen",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Avyttring",
-          "volym": "25000,0",
-          "enhet": "Antal",
-          "pris": "16,91",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 10,
+      "nyaSenasteKorning": 4,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-11-29T22:52+00:00"
+      "vintage": "2026-11-30T04:09+00:00"
     }
   }
 }
