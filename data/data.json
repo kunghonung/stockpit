@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W49",
   "asOfDatum": "2026-12-04",
-  "genererad": "2026-12-06T11:44+00:00",
+  "genererad": "2026-12-06T20:23+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -1993,10 +1993,32 @@
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-06T11:44+00:00"
+      "vintage": "2026-12-06T20:23+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-06 17:14:45",
+          "emittent": "SpectraCure AB (publ)",
+          "person": "Masoud Khayyami",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "1310000,0",
+          "enhet": "Antal",
+          "pris": "0,016",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-06 17:14:45",
+          "emittent": "SpectraCure AB (publ)",
+          "person": "Masoud Khayyami",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "25862,0",
+          "enhet": "Antal",
+          "pris": "0,058",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-06 11:09:59",
           "emittent": "XSpray Pharma AB (publ)",
@@ -2524,33 +2546,11 @@
           "enhet": "Antal",
           "pris": "143,67",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 09:43:51",
-          "emittent": "Bulten AB",
-          "person": "Axel Berntsson",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Avyttring",
-          "volym": "200000,0",
-          "enhet": "Antal",
-          "pris": "6,05",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 09:43:51",
-          "emittent": "Bulten AB",
-          "person": "Axel Berntsson",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Avyttring",
-          "volym": "200000,0",
-          "enhet": "Antal",
-          "pris": "16,58",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 1,
+      "nyaSenasteKorning": 2,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-06T11:44+00:00"
+      "vintage": "2026-12-06T20:23+00:00"
     }
   }
 }
