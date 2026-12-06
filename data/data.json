@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W49",
   "asOfDatum": "2026-12-04",
-  "genererad": "2026-12-05T21:28+00:00",
+  "genererad": "2026-12-06T02:43+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -1993,10 +1993,21 @@
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-05T21:28+00:00"
+      "vintage": "2026-12-06T02:43+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-05 23:34:28",
+          "emittent": "Sweden BuyersClub AB",
+          "person": "Johan Rosenson",
+          "befattning": "Annan ledande befattningshavare",
+          "karaktar": "Förvärv",
+          "volym": "2714,0",
+          "enhet": "Antal",
+          "pris": "6,75",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-05 15:57:32",
           "emittent": "Qlife Holding AB",
@@ -2535,22 +2546,11 @@
           "enhet": "Antal",
           "pris": "16,58",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 09:43:51",
-          "emittent": "Bulten AB",
-          "person": "Axel Berntsson",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Förvärv",
-          "volym": "200000,0",
-          "enhet": "Antal",
-          "pris": "6,05",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 2,
+      "nyaSenasteKorning": 1,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-05T21:28+00:00"
+      "vintage": "2026-12-06T02:43+00:00"
     }
   }
 }
