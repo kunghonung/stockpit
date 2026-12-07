@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
   "lage": "LIVE",
-  "asOfWeek": "2026-W49",
-  "asOfDatum": "2026-12-04",
-  "genererad": "2026-12-06T20:23+00:00",
+  "asOfWeek": "2026-W50",
+  "asOfDatum": "2026-12-07",
+  "genererad": "2026-12-07T02:03+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -151,7 +151,7 @@
       },
       "insynKluster": 1,
       "rsRank": 7,
-      "rsRankForra": 9,
+      "rsRankForra": 7,
       "relSerie19": [
         100.0,
         100.32,
@@ -202,7 +202,7 @@
       "flodeM": null,
       "insynKluster": 0,
       "rsRank": 9,
-      "rsRankForra": 8,
+      "rsRankForra": 9,
       "relSerie19": [
         100.0,
         101.13,
@@ -355,7 +355,7 @@
       "flodeM": null,
       "insynKluster": 1,
       "rsRank": 5,
-      "rsRankForra": 3,
+      "rsRankForra": 5,
       "relSerie19": [
         100.0,
         100.62,
@@ -407,7 +407,7 @@
       "flodeM": null,
       "insynKluster": 0,
       "rsRank": 2,
-      "rsRankForra": 4,
+      "rsRankForra": 2,
       "relSerie19": [
         100.0,
         101.2,
@@ -458,7 +458,7 @@
       "flodeM": null,
       "insynKluster": 0,
       "rsRank": 4,
-      "rsRankForra": 5,
+      "rsRankForra": 4,
       "relSerie19": [
         100.0,
         100.25,
@@ -561,7 +561,7 @@
       "flodeM": null,
       "insynKluster": 1,
       "rsRank": 8,
-      "rsRankForra": 7,
+      "rsRankForra": 8,
       "relSerie19": [
         100.0,
         100.57,
@@ -613,7 +613,7 @@
       "flodeM": null,
       "insynKluster": 1,
       "rsRank": 3,
-      "rsRankForra": 2,
+      "rsRankForra": 3,
       "relSerie19": [
         100.0,
         98.22,
@@ -685,7 +685,7 @@
         34
       ],
       "kalla": "Yahoo ^VIX",
-      "vintage": "2026-12-04",
+      "vintage": "2026-12-07",
       "url": "https://fred.stlouisfed.org/series/VIXCLS"
     },
     {
@@ -704,7 +704,7 @@
         145
       ],
       "kalla": "Yahoo ^MOVE",
-      "vintage": "2026-12-04",
+      "vintage": "2026-12-07",
       "url": "https://www.tradingview.com/symbols/TVC-MOVE/"
     }
   ],
@@ -970,41 +970,41 @@
       "varde": "3783",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−8,0 %",
+      "delta4v": "−7,2 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo GC=F",
-      "vintage": "2026-12-04"
+      "vintage": "2026-12-07"
     },
     "silver": {
       "namn": "Silver",
       "kort": "XAG",
-      "varde": "46,12",
+      "varde": "46,10",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−11,7 %",
+      "delta4v": "−11,0 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
-      "vintage": "2026-12-04"
+      "vintage": "2026-12-07"
     },
     "koppar": {
       "namn": "Koppar",
       "kort": "HG1",
-      "varde": "5,66",
+      "varde": "5,62",
       "enhet": "USD/t",
       "pil": "ned",
-      "delta4v": "−9,5 %",
+      "delta4v": "−9,7 %",
       "over200d": false,
       "status": "rod",
       "atgard": "bevaka",
       "kalla": "Yahoo HG=F (USD/lb)",
-      "vintage": "2026-12-04"
+      "vintage": "2026-12-07"
     },
     "olja": {
-      "v": 91.63,
+      "v": 92.52,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
-      "vintage": "2026-12-04"
+      "vintage": "2026-12-07"
     }
   },
   "megatrender": [
@@ -1646,7 +1646,7 @@
   "geo": {
     "benchmark": "MSCI ACWI",
     "kalla": "Yahoo veckoserier mot ACWI (proxys: SXXP=^STOXX, EEM=EEM, NKY=^N225, MCHI=MCHI, SPX=SPY, NDX=QQQ, INDA=INDA)",
-    "vintage": "2026-12-04",
+    "vintage": "2026-12-07",
     "marknader": [
       {
         "namn": "USA",
@@ -1809,7 +1809,7 @@
           97.39,
           95.94,
           97.44,
-          97.44
+          96.9
         ]
       },
       {
@@ -1942,58 +1942,58 @@
     "us": {
       "poster": [
         {
-          "datum": "2026-12-01",
-          "namn": "DIMITRIEF ALEXANDER  (CIK 0001614732); Yum China Holdings, Inc.  (CIK 0001673358)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1614732/000167335826000171"
+          "datum": "2026-12-04",
+          "namn": "Coughlin Stephen  (CIK 0001887269); AES CORP  (CIK 0000874761)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1887269/000114036126046919"
         },
         {
-          "datum": "2026-12-01",
-          "namn": "Heyburn William A.  (CIK 0001859732); Strata Critical Medical, Inc.  (CIK 0001779128)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1859732/000162828026076348"
+          "datum": "2026-12-04",
+          "namn": "WEISSMAN FRANCESCA  (CIK 0002043192); EDGEWELL PERSONAL CARE Co  (CIK 0001096752)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/2043192/000204319226000008"
         },
         {
-          "datum": "2026-12-01",
-          "namn": "Vitale Joseph G  (CIK 0001718780); Seneca Bancorp, Inc.  (CIK 0002072421)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1718780/000143774926038523"
+          "datum": "2026-12-04",
+          "namn": "WILLIAMS DAVID B  (CIK 0001247994); NACCO INDUSTRIES INC  (CIK 0000789933)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1247994/000078993326000211"
         },
         {
-          "datum": "2026-12-01",
-          "namn": "JACKSON JAMERE  (CIK 0001601813); FEDEX CORP  (CIK 0001048911)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1601813/000104891126000168"
+          "datum": "2026-12-04",
+          "namn": "CAMPANELLI JOSEPH P  (CIK 0001222378); NB Bancorp, Inc.  (CIK 0001979330)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1222378/000110465926134740"
         },
         {
-          "datum": "2026-12-01",
-          "namn": "Kelly Martin  (CIK 0001557288); Apollo Global Management, Inc.  (CIK 0001858681)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1557288/000155728826000016"
+          "datum": "2026-12-04",
+          "namn": "Clark Benjamin M.  (CIK 0002082984); ECOLAB INC.  (CIK 0000031462)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/2082984/000162828026077468"
         },
         {
-          "datum": "2026-12-02",
-          "namn": "Doyle John Q  (CIK 0001580963); MARSH & MCLENNAN COMPANIES, INC.  (CIK 0000062709)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1580963/000006270926000282"
+          "datum": "2026-12-04",
+          "namn": "ROMNEY RONNA  (CIK 0001206684); MOLINA HEALTHCARE, INC.  (CIK 0001179929)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1206684/000120668426000012"
         },
         {
-          "datum": "2026-12-02",
-          "namn": "MUSHAKOV ANDREY  (CIK 0001371007); LIGHTBRIDGE Corp  (CIK 0001084554)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1371007/000089183926000530"
+          "datum": "2026-12-04",
+          "namn": "Finfera Richard Michael  (CIK 0002117202); Cycurion, Inc.  (CIK 0001868419)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/2117202/000091957426008366"
         },
         {
-          "datum": "2026-12-02",
-          "namn": "SIMS JAMES K  (CIK 0001208317); GBank Financial Holdings Inc.  (CIK 0001791145)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1208317/000119312526485270"
+          "datum": "2026-12-04",
+          "namn": "Mindlin Marcos Marcelo  (CIK 0002022936); Loma Negra Compania Industrial Argentina Sociedad Anonima  (CIK 0001711375)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/2022936/000202293626000021"
         },
         {
-          "datum": "2026-12-02",
-          "namn": "Arlington Gregory L.  (CIK 0002160404); GARTNER INC  (CIK 0000749251)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/2160404/000074925126000343"
+          "datum": "2026-12-04",
+          "namn": "ANDERSON JAMES ROBERT  (CIK 0001644651); COHERENT CORP.  (CIK 0000820318)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1644651/000089914026001432"
         },
         {
-          "datum": "2026-12-02",
-          "namn": "Kiser Kyle Jason  (CIK 0001829547); CONX Corp.  (CIK 0001823000)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1829547/000110465926133784"
+          "datum": "2026-12-04",
+          "namn": "Schorno Dean L  (CIK 0001509688); RIGEL PHARMACEUTICALS INC  (CIK 0001034842)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1509688/000090514826005241"
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-06T20:23+00:00"
+      "vintage": "2026-12-07T02:03+00:00"
     },
     "se": {
       "poster": [
@@ -2548,9 +2548,9 @@
           "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 2,
+      "nyaSenasteKorning": 0,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-06T20:23+00:00"
+      "vintage": "2026-12-07T02:03+00:00"
     }
   }
 }
