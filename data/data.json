@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W50",
   "asOfDatum": "2026-12-07",
-  "genererad": "2026-12-07T02:03+00:00",
+  "genererad": "2026-12-07T11:27+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -674,8 +674,8 @@
       "etikett": "VIX",
       "enhet": "",
       "decimaler": 1,
-      "varde": 21.7,
-      "delta": "−2,1 · 1 v",
+      "varde": 22.1,
+      "delta": "+0,1 · 1 v",
       "trosklar": [
         20,
         28
@@ -833,7 +833,7 @@
     {
       "id": "vix",
       "namn": "Aktievolatilitet",
-      "varde": 21.7,
+      "varde": 22.1,
       "komfort": 20,
       "dec": 1,
       "mall": "{namn}: VIX {varde} mot komfort {komfort}.",
@@ -967,10 +967,10 @@
     "guld": {
       "namn": "Guld",
       "kort": "XAU",
-      "varde": "3783",
+      "varde": "3796",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−7,2 %",
+      "delta4v": "−6,8 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo GC=F",
@@ -979,10 +979,10 @@
     "silver": {
       "namn": "Silver",
       "kort": "XAG",
-      "varde": "46,10",
+      "varde": "45,76",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−11,0 %",
+      "delta4v": "−11,7 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
@@ -991,10 +991,10 @@
     "koppar": {
       "namn": "Koppar",
       "kort": "HG1",
-      "varde": "5,62",
+      "varde": "5,61",
       "enhet": "USD/t",
       "pil": "ned",
-      "delta4v": "−9,7 %",
+      "delta4v": "−9,8 %",
       "over200d": false,
       "status": "rod",
       "atgard": "bevaka",
@@ -1002,7 +1002,7 @@
       "vintage": "2026-12-07"
     },
     "olja": {
-      "v": 92.52,
+      "v": 92.28,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
       "vintage": "2026-12-07"
     }
@@ -1768,7 +1768,7 @@
           107.29,
           104.55,
           106.06,
-          106.06
+          106.1
         ]
       },
       {
@@ -1809,7 +1809,7 @@
           97.39,
           95.94,
           97.44,
-          96.9
+          96.92
         ]
       },
       {
@@ -1983,20 +1983,218 @@
         },
         {
           "datum": "2026-12-04",
-          "namn": "ANDERSON JAMES ROBERT  (CIK 0001644651); COHERENT CORP.  (CIK 0000820318)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1644651/000089914026001432"
+          "namn": "Saba Capital Management, L.P.  (CIK 0001510281); Destiny Tech100 Inc.  (CIK 0001843974)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000511"
         },
         {
           "datum": "2026-12-04",
-          "namn": "Schorno Dean L  (CIK 0001509688); RIGEL PHARMACEUTICALS INC  (CIK 0001034842)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1509688/000090514826005241"
+          "namn": "ANDERSON JAMES ROBERT  (CIK 0001644651); COHERENT CORP.  (CIK 0000820318)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1644651/000089914026001432"
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-07T02:03+00:00"
+      "vintage": "2026-12-07T11:27+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-07 12:03:21",
+          "emittent": "Sweden BuyersClub AB",
+          "person": "Emil Henriksson",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "2300,0",
+          "enhet": "Antal",
+          "pris": "6,76",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 12:03:21",
+          "emittent": "Sweden BuyersClub AB",
+          "person": "Emil Henriksson",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "1400,0",
+          "enhet": "Antal",
+          "pris": "6,75",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 11:56:29",
+          "emittent": "Qlife Holding AB",
+          "person": "Altia Invest ApS",
+          "befattning": "Ekonomichef/finanschef/finansdirektör",
+          "karaktar": "Tilldelning",
+          "volym": "233222,0",
+          "enhet": "Antal",
+          "pris": "1,86",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 11:52:18",
+          "emittent": "Qlife Holding AB",
+          "person": "Lars Bangsgaard",
+          "befattning": "Ekonomichef/finanschef/finansdirektör",
+          "karaktar": "Tilldelning",
+          "volym": "466444,0",
+          "enhet": "Antal",
+          "pris": "0,93",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 11:44:44",
+          "emittent": "Gentoo Media Inc.",
+          "person": "Mateusz Juroszek",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "28500,0",
+          "enhet": "Antal",
+          "pris": "4,73766",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 10:48:40",
+          "emittent": "MOMENT GROUP AB",
+          "person": "Leif West",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "3783,0",
+          "enhet": "Antal",
+          "pris": "5,1059",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 10:37:58",
+          "emittent": "Micropos Medical AB (publ)",
+          "person": "Richard Birger Forsberg",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "9000,0",
+          "enhet": "Antal",
+          "pris": "1,610",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 10:37:58",
+          "emittent": "Micropos Medical AB (publ)",
+          "person": "Richard Birger Forsberg",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "3604,0",
+          "enhet": "Antal",
+          "pris": "1,60",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 10:32:44",
+          "emittent": "Amido AB (publ)",
+          "person": "David Wästberg",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "10000,0",
+          "enhet": "Antal",
+          "pris": "4,1",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 10:32:44",
+          "emittent": "Amido AB (publ)",
+          "person": "David Wästberg",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "10000,0",
+          "enhet": "Antal",
+          "pris": "4,18",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 10:32:44",
+          "emittent": "Amido AB (publ)",
+          "person": "David Wästberg",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "30000,0",
+          "enhet": "Antal",
+          "pris": "4,05",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 10:02:54",
+          "emittent": "Camurus AB",
+          "person": "Richard Jameson",
+          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
+          "karaktar": "Avyttring",
+          "volym": "3000,0",
+          "enhet": "Antal",
+          "pris": "61,76",
+          "valuta": "GBP"
+        },
+        {
+          "publicerad": "2026-12-07 09:35:04",
+          "emittent": "Volati AB",
+          "person": "Björn Garat",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "19835,0",
+          "enhet": "Antal",
+          "pris": "23,4017",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 09:35:04",
+          "emittent": "Volati AB",
+          "person": "Björn Garat",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "20876,0",
+          "enhet": "Antal",
+          "pris": "23,8000",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 09:25:06",
+          "emittent": "Volati AB",
+          "person": "Björn Garat",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "275000,0",
+          "enhet": "Antal",
+          "pris": "23,7875",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 08:33:34",
+          "emittent": "AGES Industri AB",
+          "person": "Vibeke Gyllenram",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "567,0",
+          "enhet": "Antal",
+          "pris": "43,4",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 04:31:43",
+          "emittent": "ShaMaran Petroleum Ltd.",
+          "person": "Garrett Soden",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Lösen minskning",
+          "volym": "1780000,0",
+          "enhet": "Antal",
+          "pris": "1,6464",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 04:18:39",
+          "emittent": "ShaMaran Petroleum Ltd.",
+          "person": "Garrett Soden",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Tilldelning",
+          "volym": "8160000,0",
+          "enhet": "Antal",
+          "pris": "1,6448",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-06 17:14:45",
           "emittent": "SpectraCure AB (publ)",
@@ -2348,209 +2546,11 @@
           "enhet": "Antal",
           "pris": "0,0",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 15:09:16",
-          "emittent": "Idun Industrier AB (publ)",
-          "person": "Henrik Mella",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Interntransaktion – Förvärv",
-          "volym": "138630,0",
-          "enhet": "Antal",
-          "pris": "0,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 14:10:40",
-          "emittent": "XSpray Pharma AB (publ)",
-          "person": "Anders Lennart Bladh",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Teckning",
-          "volym": "3189,0",
-          "enhet": "Antal",
-          "pris": "9,50",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 14:07:39",
-          "emittent": "Balco Group AB",
-          "person": "Michael Wickell",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Förvärv",
-          "volym": "10000,0",
-          "enhet": "Antal",
-          "pris": "13,42",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 14:07:27",
-          "emittent": "XSpray Pharma AB (publ)",
-          "person": "Anders Bladh",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Teckning",
-          "volym": "30000,0",
-          "enhet": "Antal",
-          "pris": "9,50",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 14:04:26",
-          "emittent": "XSpray Pharma AB (publ)",
-          "person": "Anders Lennart Bladh, Ribbskottet",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Teckning",
-          "volym": "300000,0",
-          "enhet": "Antal",
-          "pris": "9,5",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 14:04:08",
-          "emittent": "M.O.B.A. Network AB (publ)",
-          "person": "Björn Mannerqvist",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Teckning",
-          "volym": "263158,0",
-          "enhet": "Antal",
-          "pris": "0,95",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 13:48:53",
-          "emittent": "Gentoo Media Inc.",
-          "person": "Jonas Warrer",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Förvärv",
-          "volym": "31629,0",
-          "enhet": "Antal",
-          "pris": "3,749215",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 13:48:53",
-          "emittent": "Gentoo Media Inc.",
-          "person": "Jonas Warrer",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Förvärv",
-          "volym": "29244,0",
-          "enhet": "Antal",
-          "pris": "3,878666",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 13:48:53",
-          "emittent": "Gentoo Media Inc.",
-          "person": "Jonas Warrer",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Förvärv",
-          "volym": "62003,0",
-          "enhet": "Antal",
-          "pris": "3,999553",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 13:48:53",
-          "emittent": "Gentoo Media Inc.",
-          "person": "Jonas Warrer",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Förvärv",
-          "volym": "37997,0",
-          "enhet": "Antal",
-          "pris": "4,015",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 13:14:40",
-          "emittent": "Idun Industrier AB (publ)",
-          "person": "Jonas Sandström Estmalm",
-          "befattning": "Annan ledande befattningshavare",
-          "karaktar": "Interntransaktion – Avyttring",
-          "volym": "140060,0",
-          "enhet": "Antal",
-          "pris": "0,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 13:14:40",
-          "emittent": "Idun Industrier AB (publ)",
-          "person": "Jonas Sandström Estmalm",
-          "befattning": "Annan ledande befattningshavare",
-          "karaktar": "Interntransaktion – Förvärv",
-          "volym": "140060,0",
-          "enhet": "Antal",
-          "pris": "0,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 12:12:00",
-          "emittent": "Qlife Holding AB",
-          "person": "Jorgen Drejer",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Teckning",
-          "volym": "557812,0",
-          "enhet": "Antal",
-          "pris": "0,93",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 12:12:00",
-          "emittent": "Qlife Holding AB",
-          "person": "Jorgen Drejer",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Teckning",
-          "volym": "278906,0",
-          "enhet": "Antal",
-          "pris": "0,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 11:57:34",
-          "emittent": "Investor Aktiebolag",
-          "person": "Christian Cederholm",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Förvärv",
-          "volym": "3000,0",
-          "enhet": "Antal",
-          "pris": "412,2",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 11:41:39",
-          "emittent": "AcadeMedia AB",
-          "person": "Håkan Sörman",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Förvärv",
-          "volym": "545,0",
-          "enhet": "Antal",
-          "pris": "137,40",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 11:22:54",
-          "emittent": "Avensia AB (publ)",
-          "person": "Robin Engström Gustafsson",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Förvärv",
-          "volym": "5000,0",
-          "enhet": "Antal",
-          "pris": "6,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 11:06:24",
-          "emittent": "SWECO AB (publ)",
-          "person": "Rasmus Nord",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Förvärv",
-          "volym": "1452,0",
-          "enhet": "Antal",
-          "pris": "143,67",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 0,
+      "nyaSenasteKorning": 18,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-07T02:03+00:00"
+      "vintage": "2026-12-07T11:27+00:00"
     }
   }
 }
