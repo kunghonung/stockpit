@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "lage": "LIVE",
   "asOfWeek": "2026-W50",
-  "asOfDatum": "2026-12-07",
-  "genererad": "2026-12-07T11:27+00:00",
+  "asOfDatum": "2026-12-08",
+  "genererad": "2026-12-08T00:45+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -115,7 +115,7 @@
         88.86,
         90.46,
         90.86,
-        90.86
+        89.69
       ],
       "not": "SOX +100 % H1, semis +60 % YTD; 78 % av juniinflödena mot 45 % av tillgångarna (SSGA)."
     },
@@ -150,7 +150,7 @@
         "vintage": "2026-06"
       },
       "insynKluster": 1,
-      "rsRank": 7,
+      "rsRank": 9,
       "rsRankForra": 7,
       "relSerie19": [
         100.0,
@@ -171,7 +171,7 @@
         94.66,
         94.92,
         97.87,
-        97.87
+        96.65
       ]
     },
     {
@@ -201,7 +201,7 @@
       "revRiktning": "faller",
       "flodeM": null,
       "insynKluster": 0,
-      "rsRank": 9,
+      "rsRank": 5,
       "rsRankForra": 9,
       "relSerie19": [
         100.0,
@@ -222,7 +222,7 @@
         100.79,
         102.57,
         103.13,
-        103.13
+        105.94
       ]
     },
     {
@@ -252,7 +252,7 @@
       "revRiktning": "stiger",
       "flodeM": null,
       "insynKluster": 0,
-      "rsRank": 6,
+      "rsRank": 7,
       "rsRankForra": 6,
       "relSerie19": [
         100.0,
@@ -273,7 +273,7 @@
         102.51,
         104.74,
         105.66,
-        105.66
+        104.91
       ]
     },
     {
@@ -324,7 +324,7 @@
         119.13,
         115.6,
         115.56,
-        115.56
+        116.46
       ]
     },
     {
@@ -354,7 +354,7 @@
       "revRiktning": "accelererar",
       "flodeM": null,
       "insynKluster": 1,
-      "rsRank": 5,
+      "rsRank": 3,
       "rsRankForra": 5,
       "relSerie19": [
         100.0,
@@ -375,7 +375,7 @@
         119.92,
         118.04,
         118.83,
-        118.83
+        119.95
       ],
       "not": "RRG-hopp 9:e→6:e plats v.29 — pris/RS före fundamenta."
     },
@@ -427,7 +427,7 @@
         109.73,
         106.46,
         108.15,
-        108.15
+        108.58
       ]
     },
     {
@@ -478,7 +478,7 @@
         105.82,
         104.19,
         104.74,
-        104.74
+        105.34
       ]
     },
     {
@@ -529,7 +529,7 @@
         117.97,
         113.87,
         116.2,
-        116.2
+        116.53
       ],
       "not": "Olja ~+45 % å/å; sektorns RS släpar ännu — fundamenta före pris."
     },
@@ -581,7 +581,7 @@
         106.2,
         105.36,
         104.08,
-        104.08
+        104.71
       ],
       "not": "XLF just in i Improving i korta fönstret v.29 — ej bekräftat i långa."
     },
@@ -612,7 +612,7 @@
       "revRiktning": "stiger",
       "flodeM": null,
       "insynKluster": 1,
-      "rsRank": 3,
+      "rsRank": 6,
       "rsRankForra": 3,
       "relSerie19": [
         100.0,
@@ -633,7 +633,7 @@
         105.18,
         106.27,
         106.29,
-        106.29
+        104.96
       ]
     }
   ],
@@ -655,8 +655,8 @@
       "etikett": "HY-spread",
       "enhet": "%",
       "decimaler": 2,
-      "varde": 3.48,
-      "delta": "−29 bp · 1 v",
+      "varde": 3.55,
+      "delta": "−13 bp · 1 v",
       "trosklar": [
         3.5,
         4.5
@@ -666,7 +666,7 @@
         5
       ],
       "kalla": "FRED BAMLH0A0HYM2",
-      "vintage": "2026-12-03",
+      "vintage": "2026-12-04",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     },
     {
@@ -674,8 +674,8 @@
       "etikett": "VIX",
       "enhet": "",
       "decimaler": 1,
-      "varde": 22.1,
-      "delta": "+0,1 · 1 v",
+      "varde": 23.3,
+      "delta": "+1,3 · 1 v",
       "trosklar": [
         20,
         28
@@ -685,7 +685,7 @@
         34
       ],
       "kalla": "Yahoo ^VIX",
-      "vintage": "2026-12-07",
+      "vintage": "2026-12-08",
       "url": "https://fred.stlouisfed.org/series/VIXCLS"
     },
     {
@@ -693,8 +693,8 @@
       "etikett": "MOVE",
       "enhet": "",
       "decimaler": 0,
-      "varde": 90.0,
-      "delta": "−5 · 1 v",
+      "varde": 94.0,
+      "delta": "−0 · 1 v",
       "trosklar": [
         100,
         130
@@ -704,7 +704,7 @@
         145
       ],
       "kalla": "Yahoo ^MOVE",
-      "vintage": "2026-12-07",
+      "vintage": "2026-12-08",
       "url": "https://www.tradingview.com/symbols/TVC-MOVE/"
     }
   ],
@@ -824,7 +824,7 @@
     {
       "id": "move",
       "namn": "Räntevolatilitet",
-      "varde": 90.0,
+      "varde": 94.0,
       "komfort": 100,
       "dec": 0,
       "mall": "{namn}: MOVE {varde} mot komfort {komfort}.",
@@ -833,7 +833,7 @@
     {
       "id": "vix",
       "namn": "Aktievolatilitet",
-      "varde": 22.1,
+      "varde": 23.3,
       "komfort": 20,
       "dec": 1,
       "mall": "{namn}: VIX {varde} mot komfort {komfort}.",
@@ -842,7 +842,7 @@
     {
       "id": "hy",
       "namn": "Kreditstress",
-      "varde": 3.48,
+      "varde": 3.55,
       "komfort": 3.5,
       "dec": 2,
       "mall": "{namn}: HY {varde} % mot komfort {komfort} %.",
@@ -859,29 +859,29 @@
         "30Y"
       ],
       "nu": [
-        4.22,
-        4.86,
-        4.92,
-        5.08,
-        5.42
+        4.23,
+        4.79,
+        4.85,
+        5.01,
+        5.37
       ],
       "forr": [
         4.03,
-        4.59,
-        4.7,
-        4.91,
-        5.28
+        4.61,
+        4.74,
+        4.95,
+        5.32
       ],
       "kalla": "FRED",
-      "vintage": "2026-12-03",
-      "not": "Flackande 2s10s: −10 bp/mån."
+      "vintage": "2026-12-04",
+      "not": "Flackande 2s10s: −12 bp/mån."
     },
     "bredd": {
-      "over50": 63,
-      "over200": 58,
-      "antal": 495,
-      "kalla": "beräknad ur screenernuniversum (S&P 500-delen, 495 bolag)",
-      "vintage": "2026-12-01",
+      "over50": 61,
+      "over200": 57,
+      "antal": 493,
+      "kalla": "beräknad ur screenernuniversum (S&P 500-delen, 493 bolag)",
+      "vintage": "2026-12-07",
       "zoner": [
         35,
         72
@@ -890,7 +890,7 @@
         0,
         100
       ],
-      "delta": "+0 sedan förra"
+      "delta": "-2 sedan förra"
     },
     "sentiment": {
       "spx26": [
@@ -958,53 +958,53 @@
       "spread": 8.0
     },
     "realranta": {
-      "varde": "2,95 %",
+      "varde": "2,90 %",
       "pil": "upp",
-      "delta": "+33 bp · 1 mån",
+      "delta": "+25 bp · 1 mån",
       "kalla": "FRED 10y TIPS (DFII10)",
-      "vintage": "2026-12-03"
+      "vintage": "2026-12-04"
     },
     "guld": {
       "namn": "Guld",
       "kort": "XAU",
-      "varde": "3796",
+      "varde": "3799",
       "enhet": "USD/oz",
       "pil": "ned",
       "delta4v": "−6,8 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo GC=F",
-      "vintage": "2026-12-07"
+      "vintage": "2026-12-08"
     },
     "silver": {
       "namn": "Silver",
       "kort": "XAG",
-      "varde": "45,76",
+      "varde": "45,49",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−11,7 %",
+      "delta4v": "−12,2 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
-      "vintage": "2026-12-07"
+      "vintage": "2026-12-08"
     },
     "koppar": {
       "namn": "Koppar",
       "kort": "HG1",
-      "varde": "5,61",
+      "varde": "5,57",
       "enhet": "USD/t",
       "pil": "ned",
-      "delta4v": "−9,8 %",
+      "delta4v": "−10,4 %",
       "over200d": false,
       "status": "rod",
       "atgard": "bevaka",
       "kalla": "Yahoo HG=F (USD/lb)",
-      "vintage": "2026-12-07"
+      "vintage": "2026-12-08"
     },
     "olja": {
-      "v": 92.28,
+      "v": 89.42,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
-      "vintage": "2026-12-07"
+      "vintage": "2026-12-08"
     }
   },
   "megatrender": [
@@ -1646,7 +1646,7 @@
   "geo": {
     "benchmark": "MSCI ACWI",
     "kalla": "Yahoo veckoserier mot ACWI (proxys: SXXP=^STOXX, EEM=EEM, NKY=^N225, MCHI=MCHI, SPX=SPY, NDX=QQQ, INDA=INDA)",
-    "vintage": "2026-12-07",
+    "vintage": "2026-12-08",
     "marknader": [
       {
         "namn": "USA",
@@ -1686,7 +1686,7 @@
           101.0,
           100.98,
           100.41,
-          100.41
+          100.39
         ]
       },
       {
@@ -1727,7 +1727,7 @@
           95.28,
           96.53,
           96.52,
-          96.52
+          95.9
         ]
       },
       {
@@ -1768,7 +1768,7 @@
           107.29,
           104.55,
           106.06,
-          106.1
+          106.78
         ]
       },
       {
@@ -1809,7 +1809,7 @@
           97.39,
           95.94,
           97.44,
-          96.92
+          96.99
         ]
       },
       {
@@ -1850,7 +1850,7 @@
           92.87,
           94.9,
           96.07,
-          96.07
+          95.16
         ]
       },
       {
@@ -1891,7 +1891,7 @@
           92.1,
           90.95,
           87.81,
-          87.81
+          89.41
         ]
       },
       {
@@ -1932,7 +1932,7 @@
           118.91,
           112.32,
           111.35,
-          111.35
+          113.22
         ]
       }
     ],
@@ -1942,61 +1942,435 @@
     "us": {
       "poster": [
         {
-          "datum": "2026-12-04",
-          "namn": "Coughlin Stephen  (CIK 0001887269); AES CORP  (CIK 0000874761)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1887269/000114036126046919"
+          "datum": "2026-12-07",
+          "namn": "TIERNEY TERRENCE MCGILL  (CIK 0001785835); Polomar Health Services, Inc.  (PMHS)  (CIK 0001265521)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1785835/000149315226055526"
         },
         {
-          "datum": "2026-12-04",
-          "namn": "WEISSMAN FRANCESCA  (CIK 0002043192); EDGEWELL PERSONAL CARE Co  (CIK 0001096752)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/2043192/000204319226000008"
+          "datum": "2026-12-07",
+          "namn": "Tepper Oren  (CIK 0002081585); Nayax Ltd.  (NYAX)  (CIK 0001901279)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/2081585/000197640826001028"
         },
         {
-          "datum": "2026-12-04",
-          "namn": "WILLIAMS DAVID B  (CIK 0001247994); NACCO INDUSTRIES INC  (CIK 0000789933)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1247994/000078993326000211"
+          "datum": "2026-12-07",
+          "namn": "HAWKINS PHILIP L  (CIK 0001234375); Chiron Real Estate Inc.  (XRN, XRN-PA, XRN-PB)  (CIK 0001533615)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1234375/000162828026077715"
         },
         {
-          "datum": "2026-12-04",
-          "namn": "CAMPANELLI JOSEPH P  (CIK 0001222378); NB Bancorp, Inc.  (CIK 0001979330)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1222378/000110465926134740"
+          "datum": "2026-12-07",
+          "namn": "Talton Sheila  (CIK 0001490478); SYSCO CORP  (SYY)  (CIK 0000096021)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1490478/000149047826000008"
         },
         {
-          "datum": "2026-12-04",
-          "namn": "Clark Benjamin M.  (CIK 0002082984); ECOLAB INC.  (CIK 0000031462)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/2082984/000162828026077468"
+          "datum": "2026-12-07",
+          "namn": "CHUNG T J  (CIK 0001217168); LITTELFUSE INC /DE  (LFUS)  (CIK 0000889331)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1217168/000121716826000011"
         },
         {
-          "datum": "2026-12-04",
-          "namn": "ROMNEY RONNA  (CIK 0001206684); MOLINA HEALTHCARE, INC.  (CIK 0001179929)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1206684/000120668426000012"
+          "datum": "2026-12-07",
+          "namn": "Henderson Gregory N.  (CIK 0001590599); LITTELFUSE INC /DE  (LFUS)  (CIK 0000889331)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1590599/000159059926000014"
         },
         {
-          "datum": "2026-12-04",
-          "namn": "Finfera Richard Michael  (CIK 0002117202); Cycurion, Inc.  (CIK 0001868419)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/2117202/000091957426008366"
+          "datum": "2026-12-07",
+          "namn": "Gong Xunkai  (CIK 0001865618); AvePoint, Inc.  (AVPT)  (CIK 0001777921)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1865618/000143774926039079"
         },
         {
-          "datum": "2026-12-04",
-          "namn": "Mindlin Marcos Marcelo  (CIK 0002022936); Loma Negra Compania Industrial Argentina Sociedad Anonima  (CIK 0001711375)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/2022936/000202293626000021"
+          "datum": "2026-12-07",
+          "namn": "RiverNorth Strategic Holdings, LLC  (CIK 0002045087); RiverNorth/DoubleLine Strategic Opportunity Fund, Inc.  (OPP, OPP-PA, OPP-PB, OPP-PC)  (CIK 0001678130)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/2045087/000139834426021533"
         },
         {
-          "datum": "2026-12-04",
-          "namn": "Saba Capital Management, L.P.  (CIK 0001510281); Destiny Tech100 Inc.  (CIK 0001843974)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000511"
+          "datum": "2026-12-07",
+          "namn": "Harrison Alicia Kuhn  (CIK 0001677948); CIM GROUP, INC.  (CMRF)  (CIK 0001498547)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1677948/000149854726000099"
         },
         {
-          "datum": "2026-12-04",
-          "namn": "ANDERSON JAMES ROBERT  (CIK 0001644651); COHERENT CORP.  (CIK 0000820318)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1644651/000089914026001432"
+          "datum": "2026-12-07",
+          "namn": "RiverNorth Strategic Holdings, LLC  (CIK 0002045087); RiverNorth Flexible Municipal Income Fund II, Inc.  (RFMZ)  (CIK 0001817159)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/2045087/000139834426021544"
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-07T11:27+00:00"
+      "vintage": "2026-12-08T00:45+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-07 21:43:17",
+          "emittent": "Latvian Forest Company AB",
+          "person": "Fredrik Brandhorst-Satzkorn",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "16000,0",
+          "enhet": "Antal",
+          "pris": "7,98",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 20:28:40",
+          "emittent": "Gentoo Media Inc",
+          "person": "Jonas Warrer",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "176239,0",
+          "enhet": "Antal",
+          "pris": "4,171",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 20:28:40",
+          "emittent": "Gentoo Media Inc",
+          "person": "Jonas Warrer",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "100000,0",
+          "enhet": "Antal",
+          "pris": "4,506",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 20:09:35",
+          "emittent": "Careium AB (publ)",
+          "person": "Tove Christiansson",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "7000,0",
+          "enhet": "Antal",
+          "pris": "29,50",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 20:07:10",
+          "emittent": "Brinova Fastigheter AB (publ)",
+          "person": "Jacob Karlsson",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "150000,0",
+          "enhet": "Antal",
+          "pris": "11,1",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 20:05:40",
+          "emittent": "Brinova Fastigheter AB (publ)",
+          "person": "Jacob Karlsson",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Avyttring",
+          "volym": "150000,0",
+          "enhet": "Antal",
+          "pris": "11,1",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 19:33:34",
+          "emittent": "Ferronordic AB",
+          "person": "Fredrik Isberg",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Avyttring",
+          "volym": "7500,0",
+          "enhet": "Antal",
+          "pris": "125,72",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 19:30:28",
+          "emittent": "Ferronordic AB",
+          "person": "Fredrik Isberg",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Avyttring",
+          "volym": "8168,0",
+          "enhet": "Antal",
+          "pris": "123,48",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 19:27:16",
+          "emittent": "Ferronordic AB",
+          "person": "Fredrik Isberg",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Avyttring",
+          "volym": "4332,0",
+          "enhet": "Antal",
+          "pris": "123,23",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 19:17:26",
+          "emittent": "NCAB Group AB (publ)",
+          "person": "Ann Juviken",
+          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
+          "karaktar": "Förvärv",
+          "volym": "307,0",
+          "enhet": "Antal",
+          "pris": "70,90",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 19:17:26",
+          "emittent": "NCAB Group AB (publ)",
+          "person": "Ann Juviken",
+          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
+          "karaktar": "Förvärv",
+          "volym": "157,0",
+          "enhet": "Antal",
+          "pris": "70,80",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 19:17:26",
+          "emittent": "NCAB Group AB (publ)",
+          "person": "Ann Juviken",
+          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
+          "karaktar": "Förvärv",
+          "volym": "236,0",
+          "enhet": "Antal",
+          "pris": "71,0",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 18:04:32",
+          "emittent": "Avanza Bank AB",
+          "person": "Mikael Kubista",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "997132,0",
+          "enhet": "Antal",
+          "pris": "0,22",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 17:40:38",
+          "emittent": "Moberg Pharma AB (publ)",
+          "person": "Richard Ding",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "500,0",
+          "enhet": "Antal",
+          "pris": "9,25",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 17:32:00",
+          "emittent": "Altra Fastigheter AB",
+          "person": "Ida Fransson",
+          "befattning": "Ekonomichef/finanschef/finansdirektör",
+          "karaktar": "Förvärv",
+          "volym": "23000,0",
+          "enhet": "Antal",
+          "pris": "18,51",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 17:10:34",
+          "emittent": "Svevik Industri AB",
+          "person": "Fredrik Grevelius",
+          "befattning": "Styrelseordförande",
+          "karaktar": "Förvärv",
+          "volym": "2267,0",
+          "enhet": "Antal",
+          "pris": "49,0",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 15:28:45",
+          "emittent": "InCoax Networks AB",
+          "person": "Lars Anders Nilsson",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Teckning",
+          "volym": "22773480,0",
+          "enhet": "Antal",
+          "pris": "0,01",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 15:01:16",
+          "emittent": "Nordisk Bergteknik AB (publ)",
+          "person": "Oscar Rolfsson",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "10000,0",
+          "enhet": "Antal",
+          "pris": "7,58",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 14:56:44",
+          "emittent": "Geveko Holding AB (publ)",
+          "person": "Palle Nordahl",
+          "befattning": "Ekonomichef/finanschef/finansdirektör",
+          "karaktar": "Förvärv",
+          "volym": "350000,0",
+          "enhet": "Antal",
+          "pris": "100,25",
+          "valuta": "EUR"
+        },
+        {
+          "publicerad": "2026-12-07 14:39:31",
+          "emittent": "Amhult 2 AB",
+          "person": "Eigil Jakobsen",
+          "befattning": "Styrelseordförande",
+          "karaktar": "Avyttring",
+          "volym": "378,0",
+          "enhet": "Antal",
+          "pris": "55,50",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 14:39:06",
+          "emittent": "Brock Milton Capital AB",
+          "person": "Lukas Lindkvist",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Avyttring",
+          "volym": "1666,0",
+          "enhet": "Antal",
+          "pris": "90,0",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 14:39:06",
+          "emittent": "Brock Milton Capital AB",
+          "person": "Lukas Lindkvist",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Avyttring",
+          "volym": "700,0",
+          "enhet": "Antal",
+          "pris": "90,0",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 14:14:37",
+          "emittent": "Nordisk Bergteknik AB (publ)",
+          "person": "Göran Näsholm",
+          "befattning": "Styrelseordförande",
+          "karaktar": "Förvärv",
+          "volym": "15000,0",
+          "enhet": "Antal",
+          "pris": "7,60",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 13:54:36",
+          "emittent": "SECTRA AB",
+          "person": "Per Andersnäs",
+          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
+          "karaktar": "Avyttring",
+          "volym": "1000,0",
+          "enhet": "Antal",
+          "pris": "409,0",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 13:43:23",
+          "emittent": "Clas Ohlson Aktiebolag",
+          "person": "Kenneth Bengtsson",
+          "befattning": "Styrelseordförande",
+          "karaktar": "Förvärv",
+          "volym": "4000,0",
+          "enhet": "Antal",
+          "pris": "542,00",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 13:40:00",
+          "emittent": "Clas Ohlson Aktiebolag",
+          "person": "Kenneth Bengtsson",
+          "befattning": "Styrelseordförande",
+          "karaktar": "Avyttring",
+          "volym": "4000,0",
+          "enhet": "Antal",
+          "pris": "542,00",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 13:36:39",
+          "emittent": "Profoto Holding AB (publ)",
+          "person": "Vegard Søraunet",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "1255000,0",
+          "enhet": "Antal",
+          "pris": "5,00",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 13:28:10",
+          "emittent": "BAHNHOF AB (PUBL)",
+          "person": "ANDERS JENSEN",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Avyttring",
+          "volym": "4000,0",
+          "enhet": "Antal",
+          "pris": "62,0",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 13:27:40",
+          "emittent": "EQL Pharma AB",
+          "person": "Christer fåhraeus",
+          "befattning": "Styrelseordförande",
+          "karaktar": "Förvärv",
+          "volym": "19975,0",
+          "enhet": "Antal",
+          "pris": "22,93",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 13:27:40",
+          "emittent": "EQL Pharma AB",
+          "person": "Christer fåhraeus",
+          "befattning": "Styrelseordförande",
+          "karaktar": "Förvärv",
+          "volym": "5717,0",
+          "enhet": "Antal",
+          "pris": "21,99",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 13:27:40",
+          "emittent": "EQL Pharma AB",
+          "person": "Christer fåhraeus",
+          "befattning": "Styrelseordförande",
+          "karaktar": "Förvärv",
+          "volym": "2610,0",
+          "enhet": "Antal",
+          "pris": "23,78",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 13:05:25",
+          "emittent": "Sustainable Energy Solutions Sweden Holding AB",
+          "person": "Hans Andréasson",
+          "befattning": "Styrelseordförande",
+          "karaktar": "Förvärv",
+          "volym": "100000000,0",
+          "enhet": "Antal",
+          "pris": "0,001",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 12:31:57",
+          "emittent": "Qlife Holding AB",
+          "person": "Peter Warthoe",
+          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
+          "karaktar": "Teckning",
+          "volym": "417618,0",
+          "enhet": "Antal",
+          "pris": "0,93",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-07 12:31:57",
+          "emittent": "Qlife Holding AB",
+          "person": "Peter Warthoe",
+          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
+          "karaktar": "Tilldelning",
+          "volym": "208809,0",
+          "enhet": "Antal",
+          "pris": "1,86",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-07 12:03:21",
           "emittent": "Sweden BuyersClub AB",
@@ -2172,385 +2546,11 @@
           "enhet": "Antal",
           "pris": "43,4",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-07 04:31:43",
-          "emittent": "ShaMaran Petroleum Ltd.",
-          "person": "Garrett Soden",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Lösen minskning",
-          "volym": "1780000,0",
-          "enhet": "Antal",
-          "pris": "1,6464",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-07 04:18:39",
-          "emittent": "ShaMaran Petroleum Ltd.",
-          "person": "Garrett Soden",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Tilldelning",
-          "volym": "8160000,0",
-          "enhet": "Antal",
-          "pris": "1,6448",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-06 17:14:45",
-          "emittent": "SpectraCure AB (publ)",
-          "person": "Masoud Khayyami",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Förvärv",
-          "volym": "1310000,0",
-          "enhet": "Antal",
-          "pris": "0,016",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-06 17:14:45",
-          "emittent": "SpectraCure AB (publ)",
-          "person": "Masoud Khayyami",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Förvärv",
-          "volym": "25862,0",
-          "enhet": "Antal",
-          "pris": "0,058",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-06 11:09:59",
-          "emittent": "XSpray Pharma AB (publ)",
-          "person": "Anders Ekblom",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Förvärv",
-          "volym": "30123,0",
-          "enhet": "Antal",
-          "pris": "9,50",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-05 23:34:28",
-          "emittent": "Sweden BuyersClub AB",
-          "person": "Johan Rosenson",
-          "befattning": "Annan ledande befattningshavare",
-          "karaktar": "Förvärv",
-          "volym": "2714,0",
-          "enhet": "Antal",
-          "pris": "6,75",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-05 15:57:32",
-          "emittent": "Qlife Holding AB",
-          "person": "Peter Warthoe",
-          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
-          "karaktar": "Teckning",
-          "volym": "415430,0",
-          "enhet": "Antal",
-          "pris": "0,93",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-05 15:57:32",
-          "emittent": "Qlife Holding AB",
-          "person": "Peter Warthoe",
-          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
-          "karaktar": "Tilldelning",
-          "volym": "207715,0",
-          "enhet": "Antal",
-          "pris": "1,86",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-05 13:56:20",
-          "emittent": "Qlife Holding AB",
-          "person": "Thomas Warthoe",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Teckning",
-          "volym": "415430,0",
-          "enhet": "Antal",
-          "pris": "0,93",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-05 13:56:20",
-          "emittent": "Qlife Holding AB",
-          "person": "Thomas Warthoe",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Tilldelning",
-          "volym": "207715,0",
-          "enhet": "Antal",
-          "pris": "1,86",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 22:54:04",
-          "emittent": "Nodebis Applications AB (publ)",
-          "person": "Lars Save",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Avyttring",
-          "volym": "11250,0",
-          "enhet": "Antal",
-          "pris": "20,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 22:54:04",
-          "emittent": "Nodebis Applications AB (publ)",
-          "person": "Lars Save",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Avyttring",
-          "volym": "3415,0",
-          "enhet": "Antal",
-          "pris": "22,44",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 22:48:29",
-          "emittent": "Nodebis Applications AB (publ)",
-          "person": "Lars Save",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Förvärv",
-          "volym": "19157,0",
-          "enhet": "Antal",
-          "pris": "24,22",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 22:32:15",
-          "emittent": "Nodebis Applications AB (publ)",
-          "person": "Lars Save",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Avyttring",
-          "volym": "10552,0",
-          "enhet": "Antal",
-          "pris": "22,78",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 22:32:15",
-          "emittent": "Nodebis Applications AB (publ)",
-          "person": "Lars Save",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Förvärv",
-          "volym": "25234,0",
-          "enhet": "Antal",
-          "pris": "24,09",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 22:32:15",
-          "emittent": "Nodebis Applications AB (publ)",
-          "person": "Lars Save",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Avyttring",
-          "volym": "12142,0",
-          "enhet": "Antal",
-          "pris": "21,01",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 21:05:49",
-          "emittent": "Netel Holding AB (publ)",
-          "person": "Alireza Etemad",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Förvärv",
-          "volym": "50000,0",
-          "enhet": "Antal",
-          "pris": "2,9422074",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 21:05:49",
-          "emittent": "Netel Holding AB (publ)",
-          "person": "Alireza Etemad",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Förvärv",
-          "volym": "50000,0",
-          "enhet": "Antal",
-          "pris": "2,9415004",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 21:05:49",
-          "emittent": "Netel Holding AB (publ)",
-          "person": "Alireza Etemad",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Förvärv",
-          "volym": "50000,0",
-          "enhet": "Antal",
-          "pris": "2,9847479",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 19:24:36",
-          "emittent": "GASPOROX AB (PUBL)",
-          "person": "Märta Lewander Xu",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Förvärv",
-          "volym": "11119,0",
-          "enhet": "Antal",
-          "pris": "4,498309",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 19:24:36",
-          "emittent": "GASPOROX AB (PUBL)",
-          "person": "Märta Lewander Xu",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Förvärv",
-          "volym": "24992,0",
-          "enhet": "Antal",
-          "pris": "4,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 18:25:59",
-          "emittent": "SHAMARAN PETROLEUM Ltd.",
-          "person": "Elvis Pellumbi",
-          "befattning": "Ekonomichef/finanschef/finansdirektör",
-          "karaktar": "Tilldelning",
-          "volym": "7170000,0",
-          "enhet": "Antal",
-          "pris": "1,6448",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 18:24:26",
-          "emittent": "SHAMARAN PETROLEUM Ltd.",
-          "person": "Elvis Pellumbi",
-          "befattning": "Ekonomichef/finanschef/finansdirektör",
-          "karaktar": "Utbyte minskning",
-          "volym": "1270000,0",
-          "enhet": "Antal",
-          "pris": "1,6464",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 17:45:20",
-          "emittent": "Arbona AB",
-          "person": "Håkan Blomdahl",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Förvärv",
-          "volym": "17507,0",
-          "enhet": "Antal",
-          "pris": "3,61",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 17:45:20",
-          "emittent": "Arbona AB",
-          "person": "Håkan Blomdahl",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Förvärv",
-          "volym": "114576,0",
-          "enhet": "Antal",
-          "pris": "3,64",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 17:45:20",
-          "emittent": "Arbona AB",
-          "person": "Håkan Blomdahl",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Förvärv",
-          "volym": "50000,0",
-          "enhet": "Antal",
-          "pris": "3,65",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 17:45:20",
-          "emittent": "Arbona AB",
-          "person": "Håkan Blomdahl",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Förvärv",
-          "volym": "127739,0",
-          "enhet": "Antal",
-          "pris": "3,71",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 15:54:25",
-          "emittent": "Moberg Pharma AB (publ)",
-          "person": "Richard Ding",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Förvärv",
-          "volym": "2000,0",
-          "enhet": "Antal",
-          "pris": "9,2",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 15:46:41",
-          "emittent": "VIMAB Group AB (publ)",
-          "person": "Lars Peter Fredell",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Förvärv",
-          "volym": "250000,0",
-          "enhet": "Antal",
-          "pris": "1,05",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 15:43:04",
-          "emittent": "RugVista Group AB (publ)",
-          "person": "Ludvig Friberger",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Avyttring",
-          "volym": "8178,0",
-          "enhet": "Antal",
-          "pris": "86,388604",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 15:43:04",
-          "emittent": "RugVista Group AB (publ)",
-          "person": "Ludvig Friberger",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Avyttring",
-          "volym": "60000,0",
-          "enhet": "Antal",
-          "pris": "85,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 15:30:33",
-          "emittent": "Dormy Corporation AB (publ)",
-          "person": "Jesper Alm",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Förvärv",
-          "volym": "200,0",
-          "enhet": "Antal",
-          "pris": "70,6",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 15:30:33",
-          "emittent": "Dormy Corporation AB (publ)",
-          "person": "Jesper Alm",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Förvärv",
-          "volym": "1200,0",
-          "enhet": "Antal",
-          "pris": "70,7",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-04 15:09:16",
-          "emittent": "Idun Industrier AB (publ)",
-          "person": "Henrik Mella",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Interntransaktion – Avyttring",
-          "volym": "138630,0",
-          "enhet": "Antal",
-          "pris": "0,0",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 18,
+      "nyaSenasteKorning": 34,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-07T11:27+00:00"
+      "vintage": "2026-12-08T00:45+00:00"
     }
   }
 }
