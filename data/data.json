@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W51",
   "asOfDatum": "2026-12-16",
-  "genererad": "2026-12-16T02:38+00:00",
+  "genererad": "2026-12-16T14:14+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -114,7 +114,7 @@
         91.85,
         92.26,
         92.43,
-        91.75,
+        92.21,
         92.21
       ],
       "not": "SOX +100 % H1, semis +60 % YTD; 78 % av juniinflödena mot 45 % av tillgångarna (SSGA)."
@@ -170,7 +170,7 @@
         96.57,
         99.57,
         98.5,
-        98.77,
+        98.21,
         98.21
       ]
     },
@@ -221,7 +221,7 @@
         101.44,
         101.99,
         108.16,
-        107.28,
+        107.82,
         107.82
       ]
     },
@@ -272,7 +272,7 @@
         102.41,
         103.3,
         101.11,
-        100.69,
+        99.7,
         99.7
       ]
     },
@@ -323,7 +323,7 @@
         113.31,
         113.28,
         112.72,
-        113.7,
+        113.67,
         113.67
       ]
     },
@@ -374,7 +374,7 @@
         110.9,
         111.65,
         111.58,
-        112.17,
+        112.01,
         112.01
       ],
       "not": "RRG-hopp 9:e→6:e plats v.29 — pris/RS före fundamenta."
@@ -426,7 +426,7 @@
         107.49,
         109.2,
         106.13,
-        108.2,
+        108.92,
         108.92
       ]
     },
@@ -477,7 +477,7 @@
         102.94,
         103.49,
         104.93,
-        106.04,
+        107.33,
         107.33
       ]
     },
@@ -528,7 +528,7 @@
         101.88,
         103.96,
         100.35,
-        100.54,
+        99.53,
         99.53
       ],
       "not": "Olja ~+45 % å/å; sektorns RS släpar ännu — fundamenta före pris."
@@ -580,7 +580,7 @@
         104.55,
         103.29,
         102.58,
-        102.5,
+        102.17,
         102.17
       ],
       "not": "XLF just in i Improving i korta fönstret v.29 — ej bekräftat i långa."
@@ -632,7 +632,7 @@
         106.87,
         106.89,
         106.04,
-        107.38,
+        107.1,
         107.1
       ]
     }
@@ -674,7 +674,7 @@
       "etikett": "VIX",
       "enhet": "",
       "decimaler": 1,
-      "varde": 25.4,
+      "varde": 24.3,
       "delta": "+3,6 · 1 v",
       "trosklar": [
         20,
@@ -833,7 +833,7 @@
     {
       "id": "vix",
       "namn": "Aktievolatilitet",
-      "varde": 25.4,
+      "varde": 24.3,
       "komfort": 20,
       "dec": 1,
       "mall": "{namn}: VIX {varde} mot komfort {komfort}.",
@@ -967,10 +967,10 @@
     "guld": {
       "namn": "Guld",
       "kort": "XAU",
-      "varde": "3695",
+      "varde": "3659",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−4,1 %",
+      "delta4v": "−5,3 %",
       "status": "gron",
       "atgard": "bevaka",
       "kalla": "Yahoo GC=F",
@@ -979,10 +979,10 @@
     "silver": {
       "namn": "Silver",
       "kort": "XAG",
-      "varde": "42,26",
+      "varde": "42,27",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−9,7 %",
+      "delta4v": "−10,6 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
@@ -991,10 +991,10 @@
     "koppar": {
       "namn": "Koppar",
       "kort": "HG1",
-      "varde": "5,29",
+      "varde": "5,33",
       "enhet": "USD/t",
       "pil": "ned",
-      "delta4v": "−11,8 %",
+      "delta4v": "−10,8 %",
       "over200d": false,
       "status": "rod",
       "atgard": "bevaka",
@@ -1002,7 +1002,7 @@
       "vintage": "2026-12-16"
     },
     "olja": {
-      "v": 82.17,
+      "v": 83.89,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
       "vintage": "2026-12-16"
     }
@@ -1685,7 +1685,7 @@
           101.58,
           101.01,
           100.97,
-          101.02,
+          101.47,
           101.47
         ]
       },
@@ -1726,7 +1726,7 @@
           97.45,
           97.44,
           98.43,
-          98.22,
+          99.1,
           99.1
         ]
       },
@@ -1767,8 +1767,8 @@
           105.11,
           106.62,
           107.86,
-          108.87,
-          109.48
+          109.48,
+          108.81
         ]
       },
       {
@@ -1808,8 +1808,8 @@
           94.98,
           96.46,
           95.59,
-          98.59,
-          98.2
+          99.48,
+          99.2
         ]
       },
       {
@@ -1849,7 +1849,7 @@
           92.44,
           93.58,
           93.59,
-          93.3,
+          92.11,
           92.11
         ]
       },
@@ -1890,7 +1890,7 @@
           92.08,
           88.9,
           93.4,
-          93.3,
+          93.05,
           93.05
         ]
       },
@@ -1931,7 +1931,7 @@
           113.53,
           112.54,
           117.73,
-          119.09,
+          121.0,
           121.0
         ]
       }
@@ -1993,7 +1993,7 @@
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-16T02:38+00:00"
+      "vintage": "2026-12-16T14:13+00:00"
     },
     "se": {
       "poster": [
