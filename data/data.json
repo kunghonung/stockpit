@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "lage": "LIVE",
   "asOfWeek": "2026-W51",
-  "asOfDatum": "2026-12-17",
-  "genererad": "2026-12-17T20:45+00:00",
+  "asOfDatum": "2026-12-18",
+  "genererad": "2026-12-18T00:28+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -115,7 +115,7 @@
         92.26,
         92.43,
         93.93,
-        95.95
+        96.12
       ],
       "not": "SOX +100 % H1, semis +60 % YTD; 78 % av juniinflödena mot 45 % av tillgångarna (SSGA)."
     },
@@ -171,7 +171,7 @@
         99.57,
         98.5,
         97.71,
-        96.74
+        96.67
       ]
     },
     {
@@ -222,7 +222,7 @@
         101.99,
         108.16,
         107.43,
-        106.36
+        106.21
       ]
     },
     {
@@ -273,7 +273,7 @@
         103.3,
         101.11,
         98.49,
-        96.47
+        96.39
       ]
     },
     {
@@ -324,7 +324,7 @@
         113.28,
         112.72,
         112.21,
-        109.21
+        108.99
       ]
     },
     {
@@ -375,7 +375,7 @@
         111.65,
         111.58,
         111.08,
-        108.69
+        108.42
       ],
       "not": "RRG-hopp 9:e→6:e plats v.29 — pris/RS före fundamenta."
     },
@@ -427,7 +427,7 @@
         109.2,
         106.13,
         107.91,
-        106.38
+        106.35
       ]
     },
     {
@@ -478,7 +478,7 @@
         103.49,
         104.93,
         106.77,
-        104.29
+        104.42
       ]
     },
     {
@@ -529,7 +529,7 @@
         103.96,
         100.35,
         98.85,
-        98.37
+        98.2
       ],
       "not": "Olja ~+45 % å/å; sektorns RS släpar ännu — fundamenta före pris."
     },
@@ -581,7 +581,7 @@
         103.29,
         102.58,
         101.75,
-        100.55
+        100.49
       ],
       "not": "XLF just in i Improving i korta fönstret v.29 — ej bekräftat i långa."
     },
@@ -633,7 +633,7 @@
         106.89,
         106.04,
         105.62,
-        104.22
+        104.08
       ]
     }
   ],
@@ -674,8 +674,8 @@
       "etikett": "VIX",
       "enhet": "",
       "decimaler": 1,
-      "varde": 20.2,
-      "delta": "−6,0 · 1 v",
+      "varde": 20.4,
+      "delta": "−5,9 · 1 v",
       "trosklar": [
         20,
         28
@@ -685,7 +685,7 @@
         34
       ],
       "kalla": "Yahoo ^VIX",
-      "vintage": "2026-12-17",
+      "vintage": "2026-12-18",
       "url": "https://fred.stlouisfed.org/series/VIXCLS"
     },
     {
@@ -693,8 +693,8 @@
       "etikett": "MOVE",
       "enhet": "",
       "decimaler": 0,
-      "varde": 87.0,
-      "delta": "+1 · 1 v",
+      "varde": 88.0,
+      "delta": "+2 · 1 v",
       "trosklar": [
         100,
         130
@@ -704,7 +704,7 @@
         145
       ],
       "kalla": "Yahoo ^MOVE",
-      "vintage": "2026-12-17",
+      "vintage": "2026-12-18",
       "url": "https://www.tradingview.com/symbols/TVC-MOVE/"
     }
   ],
@@ -824,7 +824,7 @@
     {
       "id": "move",
       "namn": "Räntevolatilitet",
-      "varde": 87.0,
+      "varde": 88.0,
       "komfort": 100,
       "dec": 0,
       "mall": "{namn}: MOVE {varde} mot komfort {komfort}.",
@@ -833,7 +833,7 @@
     {
       "id": "vix",
       "namn": "Aktievolatilitet",
-      "varde": 20.2,
+      "varde": 20.4,
       "komfort": 20,
       "dec": 1,
       "mall": "{namn}: VIX {varde} mot komfort {komfort}.",
@@ -860,20 +860,20 @@
       ],
       "nu": [
         4.28,
-        4.67,
-        4.66,
-        4.84,
-        5.24
+        4.71,
+        4.73,
+        4.9,
+        5.3
       ],
       "forr": [
-        4.13,
-        4.88,
-        4.98,
-        5.15,
-        5.47
+        4.16,
+        4.83,
+        4.93,
+        5.12,
+        5.46
       ],
       "kalla": "FRED",
-      "vintage": "2026-12-15",
+      "vintage": "2026-12-16",
       "not": "Flackande 2s10s: −10 bp/mån."
     },
     "bredd": {
@@ -958,53 +958,53 @@
       "spread": 5.7
     },
     "realranta": {
-      "varde": "2,77 %",
+      "varde": "2,81 %",
       "pil": "ned",
-      "delta": "−14 bp · 1 mån",
+      "delta": "−11 bp · 1 mån",
       "kalla": "FRED 10y TIPS (DFII10)",
-      "vintage": "2026-12-15"
+      "vintage": "2026-12-16"
     },
     "guld": {
       "namn": "Guld",
       "kort": "XAU",
-      "varde": "3730",
+      "varde": "3708",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−0,3 %",
+      "delta4v": "−0,9 %",
       "status": "gron",
       "atgard": "bevaka",
       "kalla": "Yahoo GC=F",
-      "vintage": "2026-12-17"
+      "vintage": "2026-12-18"
     },
     "silver": {
       "namn": "Silver",
       "kort": "XAG",
-      "varde": "43,80",
+      "varde": "43,46",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−2,7 %",
+      "delta4v": "−3,4 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
-      "vintage": "2026-12-17"
+      "vintage": "2026-12-18"
     },
     "koppar": {
       "namn": "Koppar",
       "kort": "HG1",
-      "varde": "5,49",
+      "varde": "5,48",
       "enhet": "USD/t",
       "pil": "ned",
-      "delta4v": "−3,0 %",
+      "delta4v": "−3,2 %",
       "over200d": false,
       "status": "rod",
       "atgard": "bevaka",
       "kalla": "Yahoo HG=F (USD/lb)",
-      "vintage": "2026-12-17"
+      "vintage": "2026-12-18"
     },
     "olja": {
-      "v": 87.39,
+      "v": 87.29,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
-      "vintage": "2026-12-17"
+      "vintage": "2026-12-18"
     }
   },
   "megatrender": [
@@ -1646,7 +1646,7 @@
   "geo": {
     "benchmark": "MSCI ACWI",
     "kalla": "Yahoo veckoserier mot ACWI (proxys: SXXP=^STOXX, EEM=EEM, NKY=^N225, MCHI=MCHI, SPX=SPY, NDX=QQQ, INDA=INDA)",
-    "vintage": "2026-12-17",
+    "vintage": "2026-12-18",
     "marknader": [
       {
         "namn": "USA",
@@ -1686,7 +1686,7 @@
           101.01,
           100.97,
           101.77,
-          102.24
+          102.36
         ]
       },
       {
@@ -1727,7 +1727,7 @@
           97.44,
           98.43,
           100.25,
-          101.76
+          101.96
         ]
       },
       {
@@ -1768,7 +1768,7 @@
           106.62,
           107.86,
           107.63,
-          106.2
+          106.06
         ]
       },
       {
@@ -1809,7 +1809,7 @@
           96.46,
           95.59,
           98.4,
-          98.81
+          99.77
         ]
       },
       {
@@ -1850,7 +1850,7 @@
           93.58,
           93.59,
           93.14,
-          93.37
+          93.42
         ]
       },
       {
@@ -1891,7 +1891,7 @@
           88.9,
           93.4,
           92.27,
-          90.66
+          90.59
         ]
       },
       {
@@ -1932,7 +1932,7 @@
           112.54,
           117.73,
           119.06,
-          116.56
+          116.39
         ]
       }
     ],
@@ -1941,11 +1941,6 @@
   "insynFlode": {
     "us": {
       "poster": [
-        {
-          "datum": "2026-12-14",
-          "namn": "Ishiwata Akihiro  (CIK 0002123768); CTW  (CTW)  (CIK 0002047148)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/2123768/000121390026129436"
-        },
         {
           "datum": "2026-12-15",
           "namn": "Levandov Richard  (CIK 0001852667); KALTURA INC  (KLTR)  (CIK 0001432133)",
@@ -1962,41 +1957,57 @@
           "lank": "https://www.sec.gov/Archives/edgar/data/1362360/000122520826009668"
         },
         {
-          "datum": "2026-12-14",
-          "namn": "Nacinovich Marissa S  (CIK 0002089071); NORWOOD FINANCIAL CORP  (NWFL)  (CIK 0001013272)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/2089071/000119312526495778"
+          "datum": "2026-12-15",
+          "namn": "Applbaum Avner M  (CIK 0001807988); VALMONT INDUSTRIES INC  (VMI)  (CIK 0000102729)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1807988/000180798826000008"
         },
         {
-          "datum": "2026-12-14",
-          "namn": "Hungerford Meg L  (CIK 0001709329); NORWOOD FINANCIAL CORP  (NWFL)  (CIK 0001013272)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1709329/000119312526495824"
+          "datum": "2026-12-15",
+          "namn": "Mansueto Joseph D  (CIK 0001324069); Morningstar, Inc.  (MORN)  (CIK 0001289419)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1324069/000132406926000063"
         },
         {
-          "datum": "2026-12-14",
-          "namn": "Mitchell Robbin  (CIK 0001844599); PIPER SANDLER COMPANIES  (PIPR)  (CIK 0001230245)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1844599/000184459926000010"
+          "datum": "2026-12-15",
+          "namn": "Torres Virgilio Davincy  (CIK 0002085548); TEN Holdings, Inc.  (XHLD)  (CIK 0002030954)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/2085548/000149315226056894"
         },
         {
-          "datum": "2026-12-14",
-          "namn": "Topalian Leon J  (CIK 0001706490); PPG INDUSTRIES INC  (PPG)  (CIK 0000079879)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1706490/000007987926000362"
+          "datum": "2026-12-15",
+          "namn": "Jones Christy  (CIK 0002048467); Beta Bionics, Inc.  (BBNX)  (CIK 0001674632)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/2048467/000204846726000009"
         },
         {
-          "datum": "2026-12-14",
-          "namn": "Bentley Raymond B.  (CIK 0001825229); BENTLEY SYSTEMS INC  (BSY)  (CIK 0001031308)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1825229/000110465926136960"
+          "datum": "2026-12-15",
+          "namn": "Pletcher Brett A  (CIK 0001739307); Avere Therapeutics, Inc.  (AVRX, NXTC)  (CIK 0001661059)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1739307/000119312526497804"
         },
         {
-          "datum": "2026-12-14",
-          "namn": "Groesbeck Robert  (CIK 0001898970); Planet 13 Holdings Inc.  (PLNH)  (CIK 0001813452)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1898970/000143774926039724"
+          "datum": "2026-12-15",
+          "namn": "Carlson Steven J.  (CIK 0001844069); Roadzen Inc.  (RDZN, RDZNW)  (CIK 0001868640)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1844069/000149315226056911"
+        },
+        {
+          "datum": "2026-12-15",
+          "namn": "Burell Scott R  (CIK 0001399318); Expion Energy, Inc.  (XPON)  (CIK 0001894954)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1399318/000190359626000457"
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-17T20:45+00:00"
+      "vintage": "2026-12-18T00:28+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-17 22:25:45",
+          "emittent": "Alcadon Group AB",
+          "person": "Adam Jonsson",
+          "befattning": "Ekonomichef/finanschef/finansdirektör",
+          "karaktar": "Förvärv",
+          "volym": "5000,0",
+          "enhet": "Antal",
+          "pris": "3,66",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-17 21:21:13",
           "emittent": "ONLINE BRANDS NORDIC AB",
@@ -2535,22 +2546,11 @@
           "enhet": "Antal",
           "pris": "27,00",
           "valuta": "CAD"
-        },
-        {
-          "publicerad": "2026-12-17 11:21:32",
-          "emittent": "Lundin Mining Corporation",
-          "person": "Adam Ian Lundin",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Förvärv",
-          "volym": "21800,0",
-          "enhet": "Antal",
-          "pris": "27,00",
-          "valuta": "CAD"
         }
       ],
-      "nyaSenasteKorning": 51,
+      "nyaSenasteKorning": 1,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-17T20:45+00:00"
+      "vintage": "2026-12-18T00:28+00:00"
     }
   }
 }
