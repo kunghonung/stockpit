@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W51",
   "asOfDatum": "2026-12-18",
-  "genererad": "2026-12-19T17:52+00:00",
+  "genererad": "2026-12-19T21:11+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -1993,10 +1993,21 @@
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-19T17:52+00:00"
+      "vintage": "2026-12-19T21:11+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-19 19:37:52",
+          "emittent": "Evolution AB (publ)",
+          "person": "Joel Citron",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Gåva lämnad",
+          "volym": "10551,0",
+          "enhet": "Antal",
+          "pris": "0,0",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-19 13:38:18",
           "emittent": "Byhmgard AB",
@@ -2535,22 +2546,11 @@
           "enhet": "Antal",
           "pris": "0,0",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-18 09:30:16",
-          "emittent": "Orexo AB",
-          "person": "Nikolaj Arrild Sørensen",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Tilldelning",
-          "volym": "66565,0",
-          "enhet": "Antal",
-          "pris": "0,0",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 0,
+      "nyaSenasteKorning": 1,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-19T17:52+00:00"
+      "vintage": "2026-12-19T21:11+00:00"
     }
   }
 }
