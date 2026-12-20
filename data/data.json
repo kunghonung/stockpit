@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W51",
   "asOfDatum": "2026-12-18",
-  "genererad": "2026-12-20T10:45+00:00",
+  "genererad": "2026-12-20T16:05+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -1993,10 +1993,21 @@
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-20T10:45+00:00"
+      "vintage": "2026-12-20T16:05+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-20 12:39:30",
+          "emittent": "BE Group AB (publ)",
+          "person": "Christoffer Franzén",
+          "befattning": "Ekonomichef/finanschef/finansdirektör",
+          "karaktar": "Förvärv",
+          "volym": "2600,0",
+          "enhet": "Antal",
+          "pris": "25,60",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-20 11:38:37",
           "emittent": "Front Ventures AB (publ) (556935-4946)",
@@ -2535,22 +2546,11 @@
           "enhet": "Antal",
           "pris": "30,0",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-18 10:00:30",
-          "emittent": "Freemelt Holding AB (publ)",
-          "person": "Martin Granlund",
-          "befattning": "Ekonomichef/finanschef/finansdirektör",
-          "karaktar": "Teckning",
-          "volym": "23334,0",
-          "enhet": "Antal",
-          "pris": "1,0",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 3,
+      "nyaSenasteKorning": 1,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-20T10:45+00:00"
+      "vintage": "2026-12-20T16:05+00:00"
     }
   }
 }
