@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W51",
   "asOfDatum": "2026-12-18",
-  "genererad": "2026-12-20T20:00+00:00",
+  "genererad": "2026-12-20T23:27+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -967,22 +967,22 @@
     "guld": {
       "namn": "Guld",
       "kort": "XAU",
-      "varde": "3678",
+      "varde": "3685",
       "enhet": "USD/oz",
-      "pil": "ned",
-      "delta4v": "−0,2 %",
+      "pil": "upp",
+      "delta4v": "+4,8 %",
       "status": "gron",
-      "atgard": "bevaka",
+      "atgard": "oka",
       "kalla": "Yahoo GC=F",
       "vintage": "2026-12-18"
     },
     "silver": {
       "namn": "Silver",
       "kort": "XAG",
-      "varde": "43,14",
+      "varde": "43,49",
       "enhet": "USD/oz",
-      "pil": "ned",
-      "delta4v": "−2,7 %",
+      "pil": "upp",
+      "delta4v": "+6,0 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
@@ -991,10 +991,10 @@
     "koppar": {
       "namn": "Koppar",
       "kort": "HG1",
-      "varde": "5,45",
+      "varde": "5,48",
       "enhet": "USD/t",
-      "pil": "ned",
-      "delta4v": "−3,1 %",
+      "pil": "upp",
+      "delta4v": "+0,1 %",
       "over200d": false,
       "status": "rod",
       "atgard": "bevaka",
@@ -1002,7 +1002,7 @@
       "vintage": "2026-12-18"
     },
     "olja": {
-      "v": 87.8,
+      "v": 88.16,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
       "vintage": "2026-12-18"
     }
@@ -1993,7 +1993,7 @@
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-20T20:00+00:00"
+      "vintage": "2026-12-20T23:27+00:00"
     },
     "se": {
       "poster": [
@@ -2548,9 +2548,9 @@
           "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 3,
+      "nyaSenasteKorning": 0,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-20T20:00+00:00"
+      "vintage": "2026-12-20T23:27+00:00"
     }
   }
 }
