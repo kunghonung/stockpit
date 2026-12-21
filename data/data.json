@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W52",
   "asOfDatum": "2026-12-21",
-  "genererad": "2026-12-21T02:38+00:00",
+  "genererad": "2026-12-21T10:24+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -674,8 +674,8 @@
       "etikett": "VIX",
       "enhet": "",
       "decimaler": 1,
-      "varde": 17.4,
-      "delta": "−5,9 · 1 v",
+      "varde": 17.8,
+      "delta": "−6,9 · 1 v",
       "trosklar": [
         20,
         28
@@ -833,7 +833,7 @@
     {
       "id": "vix",
       "namn": "Aktievolatilitet",
-      "varde": 17.4,
+      "varde": 17.8,
       "komfort": 20,
       "dec": 1,
       "mall": "{namn}: VIX {varde} mot komfort {komfort}.",
@@ -967,10 +967,10 @@
     "guld": {
       "namn": "Guld",
       "kort": "XAU",
-      "varde": "3674",
+      "varde": "3662",
       "enhet": "USD/oz",
       "pil": "upp",
-      "delta4v": "+4,5 %",
+      "delta4v": "+4,2 %",
       "status": "gron",
       "atgard": "oka",
       "kalla": "Yahoo GC=F",
@@ -979,10 +979,10 @@
     "silver": {
       "namn": "Silver",
       "kort": "XAG",
-      "varde": "43,29",
+      "varde": "42,87",
       "enhet": "USD/oz",
       "pil": "upp",
-      "delta4v": "+5,5 %",
+      "delta4v": "+4,5 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
@@ -991,10 +991,10 @@
     "koppar": {
       "namn": "Koppar",
       "kort": "HG1",
-      "varde": "5,52",
+      "varde": "5,50",
       "enhet": "USD/t",
       "pil": "upp",
-      "delta4v": "+0,8 %",
+      "delta4v": "+0,4 %",
       "over200d": false,
       "status": "rod",
       "atgard": "bevaka",
@@ -1002,7 +1002,7 @@
       "vintage": "2026-12-21"
     },
     "olja": {
-      "v": 88.46,
+      "v": 87.57,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
       "vintage": "2026-12-21"
     }
@@ -1768,7 +1768,7 @@
           106.62,
           107.86,
           106.2,
-          106.2
+          106.4
         ]
       },
       {
@@ -1809,7 +1809,7 @@
           96.46,
           95.59,
           98.87,
-          100.01
+          100.44
         ]
       },
       {
@@ -1993,10 +1993,153 @@
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-21T02:38+00:00"
+      "vintage": "2026-12-21T10:24+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-21 11:18:07",
+          "emittent": "Transferator AB (publ)",
+          "person": "Fredrik Vojbacke",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "3333,0",
+          "enhet": "Antal",
+          "pris": "1,35",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-21 11:18:07",
+          "emittent": "Transferator AB (publ)",
+          "person": "Fredrik Vojbacke",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "976,0",
+          "enhet": "Antal",
+          "pris": "1,32",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-21 11:18:07",
+          "emittent": "Transferator AB (publ)",
+          "person": "Fredrik Vojbacke",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "1049,0",
+          "enhet": "Antal",
+          "pris": "1,31",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-21 10:52:53",
+          "emittent": "BlincVision AB",
+          "person": "Dan Wahrenberg",
+          "befattning": "Ekonomichef/finanschef/finansdirektör",
+          "karaktar": "Teckning",
+          "volym": "1000000,0",
+          "enhet": "Antal",
+          "pris": "0,03",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-21 10:34:34",
+          "emittent": "BlincVision AB",
+          "person": "Pierre Ekvall",
+          "befattning": "Annan ledande befattningshavare",
+          "karaktar": "Teckning",
+          "volym": "666672,0",
+          "enhet": "Antal",
+          "pris": "0,03",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-21 10:22:15",
+          "emittent": "Swedencare AB (publ)",
+          "person": "Laszlo Janos Varga",
+          "befattning": "Annan ledande befattningshavare",
+          "karaktar": "Förvärv",
+          "volym": "2500,0",
+          "enhet": "Antal",
+          "pris": "17,71",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-21 10:21:50",
+          "emittent": "H100 Group AB",
+          "person": "Eirik Grøttum",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "200000,0",
+          "enhet": "Antal",
+          "pris": "1,084",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-21 09:54:43",
+          "emittent": "Nodebis Applications AB (publ)",
+          "person": "Peter Ågren",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Utdelning mottagen",
+          "volym": "47000,0",
+          "enhet": "Antal",
+          "pris": "24,0",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-21 09:14:53",
+          "emittent": "LUCARA DIAMOND CORP.",
+          "person": "Adam Ian Lundin",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "1000000,0",
+          "enhet": "Antal",
+          "pris": "0,14",
+          "valuta": "CAD"
+        },
+        {
+          "publicerad": "2026-12-21 09:14:18",
+          "emittent": "Micropos Medical AB (publ)",
+          "person": "Richard Birger Forsberg",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "28303,0",
+          "enhet": "Antal",
+          "pris": "1,72",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-21 09:14:18",
+          "emittent": "Micropos Medical AB (publ)",
+          "person": "Richard Birger Forsberg",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "45608,0",
+          "enhet": "Antal",
+          "pris": "1,690",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-21 09:08:01",
+          "emittent": "SAAB Aktiebolag",
+          "person": "Lena Eliasson",
+          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
+          "karaktar": "Avyttring",
+          "volym": "20000,0",
+          "enhet": "Antal",
+          "pris": "709,5701",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-21 08:31:55",
+          "emittent": "Paradox Interactive AB (publ)",
+          "person": "Investment Aktiebolaget Spiltan",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "402719,0",
+          "enhet": "Antal",
+          "pris": "128,80",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-20 19:13:12",
           "emittent": "Cardeon AB (publ)",
@@ -2403,154 +2546,11 @@
           "enhet": "Antal",
           "pris": "13,05",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-18 12:22:43",
-          "emittent": "Sdiptech AB (publ)",
-          "person": "Jakob Holm",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Avyttring",
-          "volym": "2500,0",
-          "enhet": "Antal",
-          "pris": "255,18",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-18 12:12:33",
-          "emittent": "Freemelt Holding AB (publ)",
-          "person": "Martin Granlund",
-          "befattning": "Ekonomichef/finanschef/finansdirektör",
-          "karaktar": "Utbyte minskning",
-          "volym": "106666,0",
-          "enhet": "Antal",
-          "pris": "1,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-18 12:12:33",
-          "emittent": "Freemelt Holding AB (publ)",
-          "person": "Martin Granlund",
-          "befattning": "Ekonomichef/finanschef/finansdirektör",
-          "karaktar": "Utbyte ökning",
-          "volym": "106666,0",
-          "enhet": "Antal",
-          "pris": "1,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-18 11:34:28",
-          "emittent": "KB Components AB",
-          "person": "Christer Andersson",
-          "befattning": "Annan ledande befattningshavare",
-          "karaktar": "Fission ökning",
-          "volym": "13090429,0",
-          "enhet": "Antal",
-          "pris": "0,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-18 11:28:51",
-          "emittent": "Miris Holding AB (publ)",
-          "person": "Johan Stein",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Teckning",
-          "volym": "39004,0",
-          "enhet": "Antal",
-          "pris": "7,5",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-18 11:22:16",
-          "emittent": "Miris Holding AB (publ)",
-          "person": "Johan Stein",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Teckning",
-          "volym": "14066,0",
-          "enhet": "Antal",
-          "pris": "7,5",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-18 11:13:48",
-          "emittent": "Ogunsen AB (publ)",
-          "person": "Niklas Pålsson",
-          "befattning": "Annan ledande befattningshavare",
-          "karaktar": "Förvärv",
-          "volym": "3883,0",
-          "enhet": "Antal",
-          "pris": "25,89",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-18 11:12:47",
-          "emittent": "NOBA Bank Group AB (publ)",
-          "person": "Adam Wiman",
-          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
-          "karaktar": "Avyttring",
-          "volym": "51652,0",
-          "enhet": "Antal",
-          "pris": "6,1454",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-18 11:12:47",
-          "emittent": "NOBA Bank Group AB (publ)",
-          "person": "Adam Wiman",
-          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
-          "karaktar": "Avyttring",
-          "volym": "47619,0",
-          "enhet": "Antal",
-          "pris": "6,6660",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-18 11:12:47",
-          "emittent": "NOBA Bank Group AB (publ)",
-          "person": "Adam Wiman",
-          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
-          "karaktar": "Avyttring",
-          "volym": "46992,0",
-          "enhet": "Antal",
-          "pris": "6,7549",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-18 10:58:58",
-          "emittent": "KB Components AB",
-          "person": "Kenneth Andersson",
-          "befattning": "Annan ledande befattningshavare",
-          "karaktar": "Fission ökning",
-          "volym": "13090429,0",
-          "enhet": "Antal",
-          "pris": "0,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-18 10:48:40",
-          "emittent": "Camurus AB",
-          "person": "Alberto Pedroncelli",
-          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
-          "karaktar": "Utbyte minskning",
-          "volym": "20000,0",
-          "enhet": "Antal",
-          "pris": "0,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-18 10:48:40",
-          "emittent": "Camurus AB",
-          "person": "Alberto Pedroncelli",
-          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
-          "karaktar": "Lösen ökning",
-          "volym": "20000,0",
-          "enhet": "Antal",
-          "pris": "0,0",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 0,
+      "nyaSenasteKorning": 13,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-21T02:38+00:00"
+      "vintage": "2026-12-21T10:24+00:00"
     }
   }
 }
