@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0",
- "vintage": "2026-12-22",
- "genererad": "2026-12-22T11:58+00:00",
+ "vintage": "2026-12-23",
+ "genererad": "2026-12-23T11:48+00:00",
  "universum": {
   "antal": 543,
   "kalla": "S&P 500 + Nasdaq Sthlm Large Cap (data/universum.json)"
@@ -32,7 +32,7 @@
     "XLF"
    ],
    "rek": [],
-   "beraknad": "2026-12-22",
+   "beraknad": "2026-12-23",
    "not": "temabonus utelämnad i spegeln (aktier[].tema är frontenddata) — P11 jämför konviktion utan bonusens 10-delar"
   }
  },
@@ -80,7 +80,7 @@
     "MA": 60
    },
    "styrka": 87,
-   "skal": "Insynskluster (5 köpare 30 d) + RS +11,9 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
+   "skal": "Insynskluster (5 köpare 30 d) + RS +12,2 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
    "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Saab"
   },
   {
@@ -102,7 +102,7 @@
     "MA": 60
    },
    "styrka": 86,
-   "skal": "Insynskluster (11 köpare 30 d) + RS +9,1 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
+   "skal": "Insynskluster (11 köpare 30 d) + RS +9,2 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
    "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Skanska"
   },
   {
@@ -118,13 +118,13 @@
    ],
    "sparade": 4,
    "delpoang": {
-    "TK": 62,
+    "TK": 57,
     "IN": 100,
     "FL": 50,
     "MA": 60
    },
-   "styrka": 77,
-   "skal": "Insynskluster (11 köpare 30 d) + RS +2,4 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
+   "styrka": 76,
+   "skal": "Insynskluster (11 köpare 30 d) + RS +1,5 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
    "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Securitas"
   },
   {
@@ -140,13 +140,13 @@
    ],
    "sparade": 4,
    "delpoang": {
-    "TK": 67,
+    "TK": 66,
     "IN": 75,
     "FL": 50,
     "MA": 60
    },
    "styrka": 67,
-   "skal": "Insynskluster (2 köpare 30 d) + RS +3,5 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
+   "skal": "Insynskluster (2 köpare 30 d) + RS +3,3 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
    "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Trelleborg"
   },
   {
@@ -206,13 +206,13 @@
    ],
    "sparade": 4,
    "delpoang": {
-    "TK": 52,
+    "TK": 53,
     "IN": 75,
     "FL": 50,
     "MA": 60
    },
    "styrka": 63,
-   "skal": "Insynskluster (2 köpare 30 d) + RS +0,5 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
+   "skal": "Insynskluster (2 köpare 30 d) + RS +0,7 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
    "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=SKF"
   },
   {
@@ -493,57 +493,13 @@
    "sparade": 5,
    "delpoang": {
     "TK": 68,
-    "ES": 58,
+    "ES": 60,
     "VÄ": 100,
     "MA": 60
    },
    "styrka": 50,
-   "skal": "riktkurssnitt +0,8 % (30 d mot 90 d) + RS +3,7 % mot SMA12, över 40 v-snittet + fwd P/E-rabatt 27 % mot sektorns 10-årssnitt + sektor i topp 4",
+   "skal": "riktkurssnitt +1,2 % (30 d mot 90 d) + RS +3,7 % mot SMA12, över 40 v-snittet + fwd P/E-rabatt 27 % mot sektorns 10-årssnitt + sektor i topp 4",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001136869&type=4"
-  },
-  {
-   "ticker": "DG",
-   "namn": "Dollar General",
-   "marknad": "US",
-   "sektorId": "XLP",
-   "parlor": [
-    "TK",
-    "ES",
-    "VÄ",
-    "MA"
-   ],
-   "sparade": 5,
-   "delpoang": {
-    "TK": 77,
-    "ES": 55,
-    "VÄ": 77,
-    "MA": 60
-   },
-   "styrka": 46,
-   "skal": "riktkurssnitt +0,0 % (30 d mot 90 d) + RS +5,4 % mot SMA12, över 40 v-snittet + fwd P/E-rabatt 13 % mot sektorns 10-årssnitt + sektor i topp 4",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000029534&type=4"
-  },
-  {
-   "ticker": "TDG",
-   "namn": "TransDigm Group",
-   "marknad": "US",
-   "sektorId": "XLI",
-   "parlor": [
-    "TK",
-    "ES",
-    "FL",
-    "MA"
-   ],
-   "sparade": 6,
-   "delpoang": {
-    "TK": 100,
-    "ES": 86,
-    "FL": 50,
-    "MA": 60
-   },
-   "styrka": 45,
-   "skal": "riktkurssnitt +7,7 % (30 d mot 90 d) + RS +10,5 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001260221&type=4"
   },
   {
    "ticker": "VLTO",
@@ -1110,6 +1066,26 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001262039&type=4"
   },
   {
+   "ticker": "PANW",
+   "namn": "Palo Alto Networks",
+   "marknad": "US",
+   "sektorId": "XLK",
+   "parlor": [
+    "TK",
+    "ES",
+    "FL"
+   ],
+   "sparade": 6,
+   "delpoang": {
+    "TK": 100,
+    "ES": 100,
+    "FL": 89
+   },
+   "styrka": 49,
+   "skal": "riktkurssnitt +24,7 % (30 d mot 90 d) + RS +28,0 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy)",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001327567&type=4"
+  },
+  {
    "ticker": "PPG",
    "namn": "PPG Industries",
    "marknad": "US",
@@ -1186,8 +1162,48 @@
     "MA": 60
    },
    "styrka": 48,
-   "skal": "riktkurssnitt +21,6 % (30 d mot 90 d) + fwd P/E-rabatt 45 % mot sektorns 10-årssnitt + sektor i topp 4",
+   "skal": "riktkurssnitt +19,9 % (30 d mot 90 d) + fwd P/E-rabatt 44 % mot sektorns 10-årssnitt + sektor i topp 4",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000016918&type=4"
+  },
+  {
+   "ticker": "QCOM",
+   "namn": "Qualcomm",
+   "marknad": "US",
+   "sektorId": "XLK",
+   "parlor": [
+    "ES",
+    "VÄ",
+    "FL"
+   ],
+   "sparade": 6,
+   "delpoang": {
+    "ES": 100,
+    "VÄ": 94,
+    "FL": 89
+   },
+   "styrka": 48,
+   "skal": "riktkurssnitt +26,1 % (30 d mot 90 d) + fwd P/E-rabatt 22 % mot sektorns 10-årssnitt + sektorinflöde (proxy)",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000804328&type=4"
+  },
+  {
+   "ticker": "BIIB",
+   "namn": "Biogen",
+   "marknad": "US",
+   "sektorId": "XLV",
+   "parlor": [
+    "TK",
+    "ES",
+    "MA"
+   ],
+   "sparade": 5,
+   "delpoang": {
+    "TK": 100,
+    "ES": 100,
+    "MA": 60
+   },
+   "styrka": 48,
+   "skal": "riktkurssnitt +13,4 % (30 d mot 90 d) + RS +16,6 % mot SMA12, över 40 v-snittet + sektor i topp 4",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000875045&type=4"
   },
   {
    "ticker": "OMC",
@@ -1268,26 +1284,6 @@
    "styrka": 47,
    "skal": "riktkurssnitt +10,4 % (30 d mot 90 d) + fwd P/E-rabatt 26 % mot sektorns 10-årssnitt + sektor i topp 4",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000034088&type=4"
-  },
-  {
-   "ticker": "BIIB",
-   "namn": "Biogen",
-   "marknad": "US",
-   "sektorId": "XLV",
-   "parlor": [
-    "TK",
-    "ES",
-    "MA"
-   ],
-   "sparade": 5,
-   "delpoang": {
-    "TK": 100,
-    "ES": 97,
-    "MA": 60
-   },
-   "styrka": 47,
-   "skal": "riktkurssnitt +10,5 % (30 d mot 90 d) + RS +16,6 % mot SMA12, över 40 v-snittet + sektor i topp 4",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000875045&type=4"
   },
   {
    "ticker": "APP",
@@ -1450,26 +1446,6 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000080661&type=4"
   },
   {
-   "ticker": "TXN",
-   "namn": "Texas Instruments",
-   "marknad": "US",
-   "sektorId": "XLK",
-   "parlor": [
-    "TK",
-    "ES",
-    "FL"
-   ],
-   "sparade": 6,
-   "delpoang": {
-    "TK": 84,
-    "ES": 91,
-    "FL": 89
-   },
-   "styrka": 44,
-   "skal": "riktkurssnitt +8,9 % (30 d mot 90 d) + RS +6,7 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy)",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000097476&type=4"
-  },
-  {
    "ticker": "AMZN",
    "namn": "Amazon",
    "marknad": "US",
@@ -1528,26 +1504,6 @@
    "styrka": 43,
    "skal": "riktkurssnitt +6,5 % (30 d mot 90 d) + fwd P/E-rabatt 38 % mot sektorns 10-årssnitt + sektor i topp 4",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000046080&type=4"
-  },
-  {
-   "ticker": "ACN",
-   "namn": "Accenture",
-   "marknad": "US",
-   "sektorId": "XLK",
-   "parlor": [
-    "ES",
-    "VÄ",
-    "FL"
-   ],
-   "sparade": 6,
-   "delpoang": {
-    "ES": 73,
-    "VÄ": 100,
-    "FL": 89
-   },
-   "styrka": 43,
-   "skal": "riktkurssnitt +4,6 % (30 d mot 90 d) + fwd P/E-rabatt 31 % mot sektorns 10-årssnitt + sektorinflöde (proxy)",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001467373&type=4"
   },
   {
    "ticker": "PG",
@@ -1630,6 +1586,26 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001099800&type=4"
   },
   {
+   "ticker": "ACN",
+   "namn": "Accenture",
+   "marknad": "US",
+   "sektorId": "XLK",
+   "parlor": [
+    "ES",
+    "VÄ",
+    "FL"
+   ],
+   "sparade": 6,
+   "delpoang": {
+    "ES": 71,
+    "VÄ": 100,
+    "FL": 89
+   },
+   "styrka": 42,
+   "skal": "riktkurssnitt +4,0 % (30 d mot 90 d) + fwd P/E-rabatt 31 % mot sektorns 10-årssnitt + sektorinflöde (proxy)",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001467373&type=4"
+  },
+  {
    "ticker": "KEYS",
    "namn": "Keysight Technologies",
    "marknad": "US",
@@ -1688,26 +1664,6 @@
    "styrka": 41,
    "skal": "riktkurssnitt +3,4 % (30 d mot 90 d) + fwd P/E-rabatt 22 % mot sektorns 10-årssnitt + sektorinflöde (proxy)",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000769397&type=4"
-  },
-  {
-   "ticker": "PANW",
-   "namn": "Palo Alto Networks",
-   "marknad": "US",
-   "sektorId": "XLK",
-   "parlor": [
-    "TK",
-    "ES",
-    "FL"
-   ],
-   "sparade": 6,
-   "delpoang": {
-    "TK": 100,
-    "ES": 64,
-    "FL": 89
-   },
-   "styrka": 41,
-   "skal": "riktkurssnitt +2,3 % (30 d mot 90 d) + RS +28,0 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy)",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001327567&type=4"
   },
   {
    "ticker": "ROP",
@@ -2090,6 +2046,26 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001039684&type=4"
   },
   {
+   "ticker": "VOLV B",
+   "namn": "Volvo B",
+   "marknad": "SE",
+   "sektorId": "XLI",
+   "parlor": [
+    "TK",
+    "FL",
+    "MA"
+   ],
+   "sparade": 4,
+   "delpoang": {
+    "TK": 83,
+    "FL": 50,
+    "MA": 60
+   },
+   "styrka": 37,
+   "skal": "RS +6,5 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
+   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Volvo"
+  },
+  {
    "ticker": "RMD",
    "namn": "ResMed",
    "marknad": "US",
@@ -2108,6 +2084,26 @@
    "styrka": 36,
    "skal": "riktkurssnitt +6,3 % (30 d mot 90 d) + RS +3,1 % mot SMA12, över 40 v-snittet + sektor i topp 4",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000943819&type=4"
+  },
+  {
+   "ticker": "WMB",
+   "namn": "Williams Companies",
+   "marknad": "US",
+   "sektorId": "XLE",
+   "parlor": [
+    "TK",
+    "ES",
+    "MA"
+   ],
+   "sparade": 5,
+   "delpoang": {
+    "TK": 82,
+    "ES": 68,
+    "MA": 60
+   },
+   "styrka": 36,
+   "skal": "riktkurssnitt +3,2 % (30 d mot 90 d) + RS +6,3 % mot SMA12, över 40 v-snittet + sektor i topp 4",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000107263&type=4"
   },
   {
    "ticker": "MKC",
@@ -2210,26 +2206,6 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000860730&type=4"
   },
   {
-   "ticker": "VOLV B",
-   "namn": "Volvo B",
-   "marknad": "SE",
-   "sektorId": "XLI",
-   "parlor": [
-    "TK",
-    "FL",
-    "MA"
-   ],
-   "sparade": 4,
-   "delpoang": {
-    "TK": 79,
-    "FL": 50,
-    "MA": 60
-   },
-   "styrka": 36,
-   "skal": "RS +5,7 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
-   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Volvo"
-  },
-  {
    "ticker": "LLY",
    "namn": "Lilly (Eli)",
    "marknad": "US",
@@ -2290,26 +2266,6 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000049071&type=4"
   },
   {
-   "ticker": "WMB",
-   "namn": "Williams Companies",
-   "marknad": "US",
-   "sektorId": "XLE",
-   "parlor": [
-    "TK",
-    "ES",
-    "MA"
-   ],
-   "sparade": 5,
-   "delpoang": {
-    "TK": 82,
-    "ES": 62,
-    "MA": 60
-   },
-   "styrka": 35,
-   "skal": "riktkurssnitt +1,8 % (30 d mot 90 d) + RS +6,3 % mot SMA12, över 40 v-snittet + sektor i topp 4",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000107263&type=4"
-  },
-  {
    "ticker": "CHTR",
    "namn": "Charter Communications",
    "marknad": "US",
@@ -2348,6 +2304,26 @@
    "styrka": 34,
    "skal": "riktkurssnitt +5,6 % (30 d mot 90 d) + RS +1,5 % mot SMA12, över 40 v-snittet + sektor i topp 4",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000879101&type=4"
+  },
+  {
+   "ticker": "TSLA",
+   "namn": "Tesla, Inc.",
+   "marknad": "US",
+   "sektorId": "XLY",
+   "parlor": [
+    "TK",
+    "ES",
+    "MA"
+   ],
+   "sparade": 5,
+   "delpoang": {
+    "TK": 77,
+    "ES": 65,
+    "MA": 60
+   },
+   "styrka": 34,
+   "skal": "riktkurssnitt +2,6 % (30 d mot 90 d) + RS +5,4 % mot SMA12, över 40 v-snittet + sektor i topp 4",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001318605&type=4"
   },
   {
    "ticker": "HSIC",
@@ -2450,6 +2426,26 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000217346&type=4"
   },
   {
+   "ticker": "DG",
+   "namn": "Dollar General",
+   "marknad": "US",
+   "sektorId": "XLP",
+   "parlor": [
+    "TK",
+    "VÄ",
+    "MA"
+   ],
+   "sparade": 5,
+   "delpoang": {
+    "TK": 77,
+    "VÄ": 77,
+    "MA": 60
+   },
+   "styrka": 33,
+   "skal": "RS +5,4 % mot SMA12, över 40 v-snittet + fwd P/E-rabatt 13 % mot sektorns 10-årssnitt + sektor i topp 4",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000029534&type=4"
+  },
+  {
    "ticker": "CPRT",
    "namn": "Copart",
    "marknad": "US",
@@ -2530,24 +2526,24 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000004281&type=4"
   },
   {
-   "ticker": "LIFCO B",
-   "namn": "Lifco B",
-   "marknad": "SE",
+   "ticker": "TDG",
+   "namn": "TransDigm Group",
+   "marknad": "US",
    "sektorId": "XLI",
    "parlor": [
     "TK",
     "FL",
     "MA"
    ],
-   "sparade": 4,
+   "sparade": 5,
    "delpoang": {
-    "TK": 66,
+    "TK": 100,
     "FL": 50,
     "MA": 60
    },
    "styrka": 33,
-   "skal": "RS +3,3 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
-   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Lifco"
+   "skal": "RS +10,5 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001260221&type=4"
   },
   {
    "ticker": "DXCM",
@@ -2610,26 +2606,6 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000027419&type=4"
   },
   {
-   "ticker": "LUV",
-   "namn": "Southwest Airlines",
-   "marknad": "US",
-   "sektorId": "XLI",
-   "parlor": [
-    "VÄ",
-    "FL",
-    "MA"
-   ],
-   "sparade": 5,
-   "delpoang": {
-    "VÄ": 96,
-    "FL": 50,
-    "MA": 60
-   },
-   "styrka": 32,
-   "skal": "fwd P/E-rabatt 23 % mot sektorns 10-årssnitt + sektorinflöde (proxy) + sektor i topp 4",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000092380&type=4"
-  },
-  {
    "ticker": "UAL",
    "namn": "United Airlines Holdings",
    "marknad": "US",
@@ -2648,6 +2624,26 @@
    "styrka": 32,
    "skal": "fwd P/E-rabatt 23 % mot sektorns 10-årssnitt + sektorinflöde (proxy) + sektor i topp 4",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000100517&type=4"
+  },
+  {
+   "ticker": "LUV",
+   "namn": "Southwest Airlines",
+   "marknad": "US",
+   "sektorId": "XLI",
+   "parlor": [
+    "VÄ",
+    "FL",
+    "MA"
+   ],
+   "sparade": 5,
+   "delpoang": {
+    "VÄ": 95,
+    "FL": 50,
+    "MA": 60
+   },
+   "styrka": 32,
+   "skal": "fwd P/E-rabatt 23 % mot sektorns 10-årssnitt + sektorinflöde (proxy) + sektor i topp 4",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000092380&type=4"
   },
   {
    "ticker": "PWR",
@@ -2670,6 +2666,26 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001050915&type=4"
   },
   {
+   "ticker": "LIFCO B",
+   "namn": "Lifco B",
+   "marknad": "SE",
+   "sektorId": "XLI",
+   "parlor": [
+    "TK",
+    "FL",
+    "MA"
+   ],
+   "sparade": 4,
+   "delpoang": {
+    "TK": 63,
+    "FL": 50,
+    "MA": 60
+   },
+   "styrka": 32,
+   "skal": "RS +2,5 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
+   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Lifco"
+  },
+  {
    "ticker": "CAT",
    "namn": "Caterpillar Inc.",
    "marknad": "US",
@@ -2688,6 +2704,26 @@
    "styrka": 31,
    "skal": "riktkurssnitt +17,2 % (30 d mot 90 d) + sektorinflöde (proxy) + sektor i topp 4",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000018230&type=4"
+  },
+  {
+   "ticker": "VRTX",
+   "namn": "Vertex Pharmaceuticals",
+   "marknad": "US",
+   "sektorId": "XLV",
+   "parlor": [
+    "TK",
+    "ES",
+    "MA"
+   ],
+   "sparade": 5,
+   "delpoang": {
+    "TK": 54,
+    "ES": 69,
+    "MA": 60
+   },
+   "styrka": 31,
+   "skal": "riktkurssnitt +3,4 % (30 d mot 90 d) + RS +0,7 % mot SMA12, över 40 v-snittet + sektor i topp 4",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000875320&type=4"
   },
   {
    "ticker": "ADI",
@@ -2726,7 +2762,7 @@
     "MA": 60
    },
    "styrka": 31,
-   "skal": "RS +2,3 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
+   "skal": "RS +2,5 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
    "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Assa%20Abloy"
   },
   {
@@ -2750,26 +2786,6 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000909832&type=4"
   },
   {
-   "ticker": "VRTX",
-   "namn": "Vertex Pharmaceuticals",
-   "marknad": "US",
-   "sektorId": "XLV",
-   "parlor": [
-    "TK",
-    "ES",
-    "MA"
-   ],
-   "sparade": 5,
-   "delpoang": {
-    "TK": 54,
-    "ES": 63,
-    "MA": 60
-   },
-   "styrka": 30,
-   "skal": "riktkurssnitt +2,1 % (30 d mot 90 d) + RS +0,7 % mot SMA12, över 40 v-snittet + sektor i topp 4",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000875320&type=4"
-  },
-  {
    "ticker": "LII",
    "namn": "Lennox International",
    "marknad": "US",
@@ -2788,26 +2804,6 @@
    "styrka": 30,
    "skal": "fwd P/E-rabatt 18 % mot sektorns 10-årssnitt + sektorinflöde (proxy) + sektor i topp 4",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001069202&type=4"
-  },
-  {
-   "ticker": "INDT",
-   "namn": "Indutrade",
-   "marknad": "SE",
-   "sektorId": "XLI",
-   "parlor": [
-    "TK",
-    "FL",
-    "MA"
-   ],
-   "sparade": 4,
-   "delpoang": {
-    "TK": 55,
-    "FL": 50,
-    "MA": 60
-   },
-   "styrka": 30,
-   "skal": "RS +0,9 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
-   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Indutrade"
   },
   {
    "ticker": "WMT",
@@ -2908,6 +2904,26 @@
    "styrka": 29,
    "skal": "RS +6,2 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000101829&type=4"
+  },
+  {
+   "ticker": "INDT",
+   "namn": "Indutrade",
+   "marknad": "SE",
+   "sektorId": "XLI",
+   "parlor": [
+    "TK",
+    "FL",
+    "MA"
+   ],
+   "sparade": 4,
+   "delpoang": {
+    "TK": 52,
+    "FL": 50,
+    "MA": 60
+   },
+   "styrka": 29,
+   "skal": "RS +0,3 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy) + sektor i topp 4",
+   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Indutrade"
   },
   {
    "ticker": "OTIS",
@@ -3566,6 +3582,24 @@
    "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Electrolux"
   },
   {
+   "ticker": "CB",
+   "namn": "Chubb Limited",
+   "marknad": "US",
+   "sektorId": "XLF",
+   "parlor": [
+    "ES",
+    "VÄ"
+   ],
+   "sparade": 5,
+   "delpoang": {
+    "ES": 85,
+    "VÄ": 98
+   },
+   "styrka": 40,
+   "skal": "riktkurssnitt +7,4 % (30 d mot 90 d) + fwd P/E-rabatt 24 % mot sektorns 10-årssnitt",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000896159&type=4"
+  },
+  {
    "ticker": "ACGL",
    "namn": "Arch Capital Group",
    "marknad": "US",
@@ -3582,6 +3616,24 @@
    "styrka": 39,
    "skal": "riktkurssnitt +6,4 % (30 d mot 90 d) + fwd P/E-rabatt 38 % mot sektorns 10-årssnitt",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000947484&type=4"
+  },
+  {
+   "ticker": "HIG",
+   "namn": "Hartford (The)",
+   "marknad": "US",
+   "sektorId": "XLF",
+   "parlor": [
+    "ES",
+    "VÄ"
+   ],
+   "sparade": 5,
+   "delpoang": {
+    "ES": 81,
+    "VÄ": 100
+   },
+   "styrka": 39,
+   "skal": "riktkurssnitt +6,4 % (30 d mot 90 d) + fwd P/E-rabatt 40 % mot sektorns 10-årssnitt",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000874766&type=4"
   },
   {
    "ticker": "AIZ",
@@ -3692,24 +3744,6 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001944048&type=4"
   },
   {
-   "ticker": "ERIC B",
-   "namn": "Ericsson B",
-   "marknad": "SE",
-   "sektorId": "XLK",
-   "parlor": [
-    "TK",
-    "FL"
-   ],
-   "sparade": 4,
-   "delpoang": {
-    "TK": 72,
-    "FL": 89
-   },
-   "styrka": 36,
-   "skal": "RS +4,4 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy)",
-   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Ericsson"
-  },
-  {
    "ticker": "SPGI",
    "namn": "S&P Global",
    "marknad": "US",
@@ -3746,6 +3780,24 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001175454&type=4"
   },
   {
+   "ticker": "VST",
+   "namn": "Vistra Corp.",
+   "marknad": "US",
+   "sektorId": "XLU",
+   "parlor": [
+    "TK",
+    "ES"
+   ],
+   "sparade": 5,
+   "delpoang": {
+    "TK": 100,
+    "ES": 66
+   },
+   "styrka": 35,
+   "skal": "riktkurssnitt +2,7 % (30 d mot 90 d) + RS +10,6 % mot SMA12, över 40 v-snittet",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001692819&type=4"
+  },
+  {
    "ticker": "PFG",
    "namn": "Principal Financial Group",
    "marknad": "US",
@@ -3764,22 +3816,22 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001126328&type=4"
   },
   {
-   "ticker": "TELIA",
-   "namn": "Telia",
+   "ticker": "ERIC B",
+   "namn": "Ericsson B",
    "marknad": "SE",
-   "sektorId": "XLC",
+   "sektorId": "XLK",
    "parlor": [
     "TK",
-    "MA"
+    "FL"
    ],
-   "sparade": 3,
+   "sparade": 4,
    "delpoang": {
-    "TK": 84,
-    "MA": 60
+    "TK": 69,
+    "FL": 89
    },
    "styrka": 35,
-   "skal": "RS +6,8 % mot SMA12, över 40 v-snittet + sektor i topp 4",
-   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Telia"
+   "skal": "RS +3,9 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy)",
+   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Ericsson"
   },
   {
    "ticker": "MCO",
@@ -4124,10 +4176,10 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001321655&type=4"
   },
   {
-   "ticker": "GETI B",
-   "namn": "Getinge B",
+   "ticker": "TELIA",
+   "namn": "Telia",
    "marknad": "SE",
-   "sektorId": "XLV",
+   "sektorId": "XLC",
    "parlor": [
     "TK",
     "MA"
@@ -4139,43 +4191,25 @@
    },
    "styrka": 34,
    "skal": "RS +6,4 % mot SMA12, över 40 v-snittet + sektor i topp 4",
-   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Getinge"
+   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Telia"
   },
   {
-   "ticker": "QCOM",
-   "namn": "Qualcomm",
+   "ticker": "CRH",
+   "namn": "CRH plc",
    "marknad": "US",
-   "sektorId": "XLK",
+   "sektorId": "XLB",
    "parlor": [
-    "VÄ",
-    "FL"
+    "ES",
+    "VÄ"
    ],
    "sparade": 5,
    "delpoang": {
-    "VÄ": 94,
-    "FL": 89
+    "ES": 74,
+    "VÄ": 76
    },
    "styrka": 33,
-   "skal": "fwd P/E-rabatt 22 % mot sektorns 10-årssnitt + sektorinflöde (proxy)",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000804328&type=4"
-  },
-  {
-   "ticker": "MSFT",
-   "namn": "Microsoft",
-   "marknad": "US",
-   "sektorId": "XLK",
-   "parlor": [
-    "ES",
-    "FL"
-   ],
-   "sparade": 6,
-   "delpoang": {
-    "ES": 100,
-    "FL": 89
-   },
-   "styrka": 32,
-   "skal": "riktkurssnitt +11,2 % (30 d mot 90 d) + sektorinflöde (proxy)",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019&type=4"
+   "skal": "riktkurssnitt +4,8 % (30 d mot 90 d) + fwd P/E-rabatt 13 % mot sektorns 10-årssnitt",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000849395&type=4"
   },
   {
    "ticker": "AJG",
@@ -4214,6 +4248,24 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001094285&type=4"
   },
   {
+   "ticker": "MSFT",
+   "namn": "Microsoft",
+   "marknad": "US",
+   "sektorId": "XLK",
+   "parlor": [
+    "ES",
+    "FL"
+   ],
+   "sparade": 6,
+   "delpoang": {
+    "ES": 97,
+    "FL": 89
+   },
+   "styrka": 31,
+   "skal": "riktkurssnitt +10,5 % (30 d mot 90 d) + sektorinflöde (proxy)",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019&type=4"
+  },
+  {
    "ticker": "WRB",
    "namn": "W. R. Berkley Corporation",
    "marknad": "US",
@@ -4232,40 +4284,22 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000011544&type=4"
   },
   {
-   "ticker": "CRH",
-   "namn": "CRH plc",
-   "marknad": "US",
-   "sektorId": "XLB",
-   "parlor": [
-    "ES",
-    "VÄ"
-   ],
-   "sparade": 5,
-   "delpoang": {
-    "ES": 67,
-    "VÄ": 76
-   },
-   "styrka": 31,
-   "skal": "riktkurssnitt +3,1 % (30 d mot 90 d) + fwd P/E-rabatt 13 % mot sektorns 10-årssnitt",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000849395&type=4"
-  },
-  {
-   "ticker": "EVO",
-   "namn": "Evolution",
+   "ticker": "GETI B",
+   "namn": "Getinge B",
    "marknad": "SE",
-   "sektorId": "XLY",
+   "sektorId": "XLV",
    "parlor": [
     "TK",
     "MA"
    ],
    "sparade": 3,
    "delpoang": {
-    "TK": 72,
+    "TK": 73,
     "MA": 60
    },
    "styrka": 31,
-   "skal": "RS +4,4 % mot SMA12, över 40 v-snittet + sektor i topp 4",
-   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Evolution"
+   "skal": "RS +4,7 % mot SMA12, över 40 v-snittet + sektor i topp 4",
+   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Getinge"
   },
   {
    "ticker": "WEC",
@@ -4786,7 +4820,7 @@
     "MA": 60
    },
    "styrka": 30,
-   "skal": "fwd P/E-rabatt 47 % mot sektorns 10-årssnitt + sektor i topp 4",
+   "skal": "fwd P/E-rabatt 46 % mot sektorns 10-årssnitt + sektor i topp 4",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001705696&type=4"
   },
   {
@@ -4844,26 +4878,26 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001973266&type=4"
   },
   {
-   "ticker": "HEXA B",
-   "namn": "Hexagon B",
+   "ticker": "TEL2 B",
+   "namn": "Tele2 B",
    "marknad": "SE",
-   "sektorId": "XLK",
+   "sektorId": "XLC",
    "parlor": [
     "TK",
-    "FL"
+    "MA"
    ],
-   "sparade": 4,
+   "sparade": 3,
    "delpoang": {
-    "TK": 50,
-    "FL": 89
+    "TK": 69,
+    "MA": 60
    },
    "styrka": 30,
-   "skal": "RS +0,0 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy)",
-   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Hexagon"
+   "skal": "RS +3,7 % mot SMA12, över 40 v-snittet + sektor i topp 4",
+   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Tele2"
   },
   {
-   "ticker": "ALIV SDB",
-   "namn": "Autoliv SDB",
+   "ticker": "EVO",
+   "namn": "Evolution",
    "marknad": "SE",
    "sektorId": "XLY",
    "parlor": [
@@ -4872,12 +4906,12 @@
    ],
    "sparade": 3,
    "delpoang": {
-    "TK": 66,
+    "TK": 68,
     "MA": 60
    },
    "styrka": 29,
-   "skal": "RS +3,2 % mot SMA12, över 40 v-snittet + sektor i topp 4",
-   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Autoliv"
+   "skal": "RS +3,6 % mot SMA12, över 40 v-snittet + sektor i topp 4",
+   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Evolution"
   },
   {
    "ticker": "BF.B",
@@ -5022,6 +5056,24 @@
    "styrka": 28,
    "skal": "RS +4,1 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy)",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000860731&type=4"
+  },
+  {
+   "ticker": "ALIV SDB",
+   "namn": "Autoliv SDB",
+   "marknad": "SE",
+   "sektorId": "XLY",
+   "parlor": [
+    "TK",
+    "MA"
+   ],
+   "sparade": 3,
+   "delpoang": {
+    "TK": 63,
+    "MA": 60
+   },
+   "styrka": 28,
+   "skal": "RS +2,5 % mot SMA12, över 40 v-snittet + sektor i topp 4",
+   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Autoliv"
   },
   {
    "ticker": "AFL",
@@ -5366,60 +5418,6 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000766704&type=4"
   },
   {
-   "ticker": "AZN",
-   "namn": "AstraZeneca",
-   "marknad": "SE",
-   "sektorId": "XLV",
-   "parlor": [
-    "TK",
-    "MA"
-   ],
-   "sparade": 3,
-   "delpoang": {
-    "TK": 57,
-    "MA": 60
-   },
-   "styrka": 26,
-   "skal": "RS +1,3 % mot SMA12, över 40 v-snittet + sektor i topp 4",
-   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=AstraZeneca"
-  },
-  {
-   "ticker": "ESSITY B",
-   "namn": "Essity B",
-   "marknad": "SE",
-   "sektorId": "XLP",
-   "parlor": [
-    "TK",
-    "MA"
-   ],
-   "sparade": 3,
-   "delpoang": {
-    "TK": 58,
-    "MA": 60
-   },
-   "styrka": 26,
-   "skal": "RS +1,7 % mot SMA12, över 40 v-snittet + sektor i topp 4",
-   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Essity"
-  },
-  {
-   "ticker": "ARE",
-   "namn": "Alexandria Real Estate Equities",
-   "marknad": "US",
-   "sektorId": "XLRE",
-   "parlor": [
-    "ES",
-    "MA"
-   ],
-   "sparade": 4,
-   "delpoang": {
-    "ES": 67,
-    "MA": 60
-   },
-   "styrka": 25,
-   "skal": "riktkurssnitt +2,9 % (30 d mot 90 d) + sektor i topp 4",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001035443&type=4"
-  },
-  {
    "ticker": "FLEX",
    "namn": "Flex Ltd.",
    "marknad": "US",
@@ -5472,6 +5470,42 @@
    "styrka": 25,
    "skal": "RS +7,8 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy)",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001014473&type=4"
+  },
+  {
+   "ticker": "AZN",
+   "namn": "AstraZeneca",
+   "marknad": "SE",
+   "sektorId": "XLV",
+   "parlor": [
+    "TK",
+    "MA"
+   ],
+   "sparade": 3,
+   "delpoang": {
+    "TK": 54,
+    "MA": 60
+   },
+   "styrka": 25,
+   "skal": "RS +0,8 % mot SMA12, över 40 v-snittet + sektor i topp 4",
+   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=AstraZeneca"
+  },
+  {
+   "ticker": "ESSITY B",
+   "namn": "Essity B",
+   "marknad": "SE",
+   "sektorId": "XLP",
+   "parlor": [
+    "TK",
+    "MA"
+   ],
+   "sparade": 3,
+   "delpoang": {
+    "TK": 55,
+    "MA": 60
+   },
+   "styrka": 25,
+   "skal": "RS +1,0 % mot SMA12, över 40 v-snittet + sektor i topp 4",
+   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Essity"
   },
   {
    "ticker": "INCY",
@@ -5544,6 +5578,24 @@
    "styrka": 24,
    "skal": "RS +6,7 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy)",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001535527&type=4"
+  },
+  {
+   "ticker": "TXN",
+   "namn": "Texas Instruments",
+   "marknad": "US",
+   "sektorId": "XLK",
+   "parlor": [
+    "TK",
+    "FL"
+   ],
+   "sparade": 6,
+   "delpoang": {
+    "TK": 84,
+    "FL": 89
+   },
+   "styrka": 24,
+   "skal": "RS +6,7 % mot SMA12, över 40 v-snittet + sektorinflöde (proxy)",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000097476&type=4"
   },
   {
    "ticker": "UDR",
@@ -5670,6 +5722,24 @@
    "styrka": 23,
    "skal": "RS +4,2 % mot SMA12, över 40 v-snittet + sektor i topp 4",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001041061&type=4"
+  },
+  {
+   "ticker": "MAA",
+   "namn": "Mid-America Apartment Communities",
+   "marknad": "US",
+   "sektorId": "XLRE",
+   "parlor": [
+    "ES",
+    "MA"
+   ],
+   "sparade": 5,
+   "delpoang": {
+    "ES": 75,
+    "MA": 60
+   },
+   "styrka": 22,
+   "skal": "riktkurssnitt +5,0 % (30 d mot 90 d) + sektor i topp 4",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000912595&type=4"
   },
   {
    "ticker": "UNH",
@@ -6446,24 +6516,6 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000865752&type=4"
   },
   {
-   "ticker": "JNJ",
-   "namn": "Johnson & Johnson",
-   "marknad": "US",
-   "sektorId": "XLV",
-   "parlor": [
-    "ES",
-    "MA"
-   ],
-   "sparade": 5,
-   "delpoang": {
-    "ES": 56,
-    "MA": 60
-   },
-   "styrka": 18,
-   "skal": "riktkurssnitt +0,2 % (30 d mot 90 d) + sektor i topp 4",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000200406&type=4"
-  },
-  {
    "ticker": "VEEV",
    "namn": "Veeva Systems",
    "marknad": "US",
@@ -6516,24 +6568,6 @@
    "styrka": 18,
    "skal": "fwd P/E-rabatt 12 % mot sektorns 10-årssnitt + sektor i topp 4",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001403568&type=4"
-  },
-  {
-   "ticker": "MGM",
-   "namn": "MGM Resorts",
-   "marknad": "US",
-   "sektorId": "XLY",
-   "parlor": [
-    "VÄ",
-    "MA"
-   ],
-   "sparade": 4,
-   "delpoang": {
-    "VÄ": 52,
-    "MA": 60
-   },
-   "styrka": 18,
-   "skal": "fwd P/E-rabatt 1 % mot sektorns 10-årssnitt + sektor i topp 4",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789570&type=4"
   },
   {
    "ticker": "AMGN",
@@ -6606,24 +6640,6 @@
    "styrka": 18,
    "skal": "RS +0,4 % mot SMA12, över 40 v-snittet + sektor i topp 4",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001585689&type=4"
-  },
-  {
-   "ticker": "TSLA",
-   "namn": "Tesla, Inc.",
-   "marknad": "US",
-   "sektorId": "XLY",
-   "parlor": [
-    "TK",
-    "MA"
-   ],
-   "sparade": 5,
-   "delpoang": {
-    "TK": 77,
-    "MA": 60
-   },
-   "styrka": 18,
-   "skal": "RS +5,4 % mot SMA12, över 40 v-snittet + sektor i topp 4",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001318605&type=4"
   },
   {
    "ticker": "BXP",
@@ -7133,10 +7149,10 @@
    ],
    "sparade": 3,
    "delpoang": {
-    "TK": 97
+    "TK": 83
    },
-   "styrka": 32,
-   "skal": "RS +9,3 % mot SMA12, över 40 v-snittet",
+   "styrka": 28,
+   "skal": "RS +6,6 % mot SMA12, över 40 v-snittet",
    "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Kinnevik"
   },
   {
@@ -7396,22 +7412,6 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320335&type=4"
   },
   {
-   "ticker": "HIG",
-   "namn": "Hartford (The)",
-   "marknad": "US",
-   "sektorId": "XLF",
-   "parlor": [
-    "VÄ"
-   ],
-   "sparade": 4,
-   "delpoang": {
-    "VÄ": 100
-   },
-   "styrka": 25,
-   "skal": "fwd P/E-rabatt 40 % mot sektorns 10-årssnitt",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000874766&type=4"
-  },
-  {
    "ticker": "IVZ",
    "namn": "Invesco",
    "marknad": "US",
@@ -7472,7 +7472,7 @@
     "VÄ": 100
    },
    "styrka": 25,
-   "skal": "fwd P/E-rabatt 71 % mot sektorns 10-årssnitt",
+   "skal": "fwd P/E-rabatt 70 % mot sektorns 10-årssnitt",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001489393&type=4"
   },
   {
@@ -7568,7 +7568,7 @@
     "VÄ": 100
    },
    "styrka": 25,
-   "skal": "fwd P/E-rabatt 35 % mot sektorns 10-årssnitt",
+   "skal": "fwd P/E-rabatt 34 % mot sektorns 10-årssnitt",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000713676&type=4"
   },
   {
@@ -7668,22 +7668,6 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000036104&type=4"
   },
   {
-   "ticker": "CB",
-   "namn": "Chubb Limited",
-   "marknad": "US",
-   "sektorId": "XLF",
-   "parlor": [
-    "VÄ"
-   ],
-   "sparade": 4,
-   "delpoang": {
-    "VÄ": 98
-   },
-   "styrka": 24,
-   "skal": "fwd P/E-rabatt 24 % mot sektorns 10-årssnitt",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000896159&type=4"
-  },
-  {
    "ticker": "JPM",
    "namn": "JPMorgan Chase",
    "marknad": "US",
@@ -7725,10 +7709,10 @@
    ],
    "sparade": 4,
    "delpoang": {
-    "VÄ": 89
+    "VÄ": 90
    },
    "styrka": 22,
-   "skal": "fwd P/E-rabatt 19 % mot sektorns 10-årssnitt",
+   "skal": "fwd P/E-rabatt 20 % mot sektorns 10-årssnitt",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000073124&type=4"
   },
   {
@@ -8052,22 +8036,6 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001868275&type=4"
   },
   {
-   "ticker": "VST",
-   "namn": "Vistra Corp.",
-   "marknad": "US",
-   "sektorId": "XLU",
-   "parlor": [
-    "TK"
-   ],
-   "sparade": 5,
-   "delpoang": {
-    "TK": 100
-   },
-   "styrka": 19,
-   "skal": "RS +10,6 % mot SMA12, över 40 v-snittet",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001692819&type=4"
-  },
-  {
    "ticker": "DTE",
    "namn": "DTE Energy",
    "marknad": "US",
@@ -8290,6 +8258,22 @@
    "styrka": 16,
    "skal": "RS +3,2 % mot SMA12, över 40 v-snittet",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000031462&type=4"
+  },
+  {
+   "ticker": "HEXA B",
+   "namn": "Hexagon B",
+   "marknad": "SE",
+   "sektorId": "XLK",
+   "parlor": [
+    "FL"
+   ],
+   "sparade": 4,
+   "delpoang": {
+    "FL": 89
+   },
+   "styrka": 16,
+   "skal": "sektorinflöde (proxy)",
+   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Hexagon"
   },
   {
    "ticker": "SINCH",
@@ -8820,22 +8804,6 @@
    "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Hennes%20%26%20Mauritz"
   },
   {
-   "ticker": "TEL2 B",
-   "namn": "Tele2 B",
-   "marknad": "SE",
-   "sektorId": "XLC",
-   "parlor": [
-    "MA"
-   ],
-   "sparade": 3,
-   "delpoang": {
-    "MA": 60
-   },
-   "styrka": 7,
-   "skal": "sektor i topp 4",
-   "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Tele2"
-  },
-  {
    "ticker": "HUSQ B",
    "namn": "Husqvarna B",
    "marknad": "SE",
@@ -8850,6 +8818,22 @@
    "styrka": 7,
    "skal": "sektor i topp 4",
    "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Husqvarna"
+  },
+  {
+   "ticker": "ARE",
+   "namn": "Alexandria Real Estate Equities",
+   "marknad": "US",
+   "sektorId": "XLRE",
+   "parlor": [
+    "MA"
+   ],
+   "sparade": 4,
+   "delpoang": {
+    "MA": 60
+   },
+   "styrka": 5,
+   "skal": "sektor i topp 4",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001035443&type=4"
   },
   {
    "ticker": "DASH",
@@ -8898,6 +8882,22 @@
    "styrka": 5,
    "skal": "sektor i topp 4",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000034903&type=4"
+  },
+  {
+   "ticker": "PODD",
+   "namn": "Insulet Corporation",
+   "marknad": "US",
+   "sektorId": "XLV",
+   "parlor": [
+    "MA"
+   ],
+   "sparade": 4,
+   "delpoang": {
+    "MA": 60
+   },
+   "styrka": 5,
+   "skal": "sektor i topp 4",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001145197&type=4"
   },
   {
    "ticker": "INVH",
@@ -8962,6 +8962,22 @@
    "styrka": 5,
    "skal": "sektor i topp 4",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000310158&type=4"
+  },
+  {
+   "ticker": "MGM",
+   "namn": "MGM Resorts",
+   "marknad": "US",
+   "sektorId": "XLY",
+   "parlor": [
+    "MA"
+   ],
+   "sparade": 4,
+   "delpoang": {
+    "MA": 60
+   },
+   "styrka": 5,
+   "skal": "sektor i topp 4",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789570&type=4"
   },
   {
    "ticker": "MDLZ",
@@ -9268,8 +9284,8 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000920522&type=4"
   },
   {
-   "ticker": "PODD",
-   "namn": "Insulet Corporation",
+   "ticker": "JNJ",
+   "namn": "Johnson & Johnson",
    "marknad": "US",
    "sektorId": "XLV",
    "parlor": [
@@ -9281,23 +9297,7 @@
    },
    "styrka": 4,
    "skal": "sektor i topp 4",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001145197&type=4"
-  },
-  {
-   "ticker": "MAA",
-   "namn": "Mid-America Apartment Communities",
-   "marknad": "US",
-   "sektorId": "XLRE",
-   "parlor": [
-    "MA"
-   ],
-   "sparade": 5,
-   "delpoang": {
-    "MA": 60
-   },
-   "styrka": 4,
-   "skal": "sektor i topp 4",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000912595&type=4"
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000200406&type=4"
   },
   {
    "ticker": "NFLX",
