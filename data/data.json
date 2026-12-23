@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W52",
   "asOfDatum": "2026-12-23",
-  "genererad": "2026-12-23T16:32+00:00",
+  "genererad": "2026-12-23T21:32+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -94,7 +94,7 @@
         "vintage": "2026-06"
       },
       "insynKluster": 0,
-      "rsRank": 8,
+      "rsRank": 6,
       "rsRankForra": 7,
       "relSerie19": [
         100.0,
@@ -115,7 +115,7 @@
         91.68,
         95.85,
         95.49,
-        93.66
+        94.1
       ],
       "not": "SOX +100 % H1, semis +60 % YTD; 78 % av juniinflödena mot 45 % av tillgångarna (SSGA)."
     },
@@ -150,7 +150,7 @@
         "vintage": "2026-06"
       },
       "insynKluster": 1,
-      "rsRank": 4,
+      "rsRank": 3,
       "rsRankForra": 4,
       "relSerie19": [
         100.0,
@@ -171,7 +171,7 @@
         100.7,
         99.11,
         99.01,
-        99.49
+        99.69
       ]
     },
     {
@@ -222,7 +222,7 @@
         107.14,
         106.7,
         107.26,
-        108.37
+        108.12
       ]
     },
     {
@@ -273,7 +273,7 @@
         102.27,
         97.38,
         96.61,
-        97.04
+        97.13
       ]
     },
     {
@@ -324,7 +324,7 @@
         113.97,
         110.34,
         107.41,
-        108.98
+        108.33
       ]
     },
     {
@@ -354,7 +354,7 @@
       "revRiktning": "accelererar",
       "flodeM": null,
       "insynKluster": 1,
-      "rsRank": 7,
+      "rsRank": 8,
       "rsRankForra": 8,
       "relSerie19": [
         100.0,
@@ -375,7 +375,7 @@
         114.37,
         110.02,
         109.42,
-        110.47
+        110.02
       ],
       "not": "RRG-hopp 9:e→6:e plats v.29 — pris/RS före fundamenta."
     },
@@ -427,7 +427,7 @@
         106.73,
         106.36,
         105.45,
-        106.63
+        106.27
       ]
     },
     {
@@ -478,7 +478,7 @@
         106.85,
         105.34,
         103.9,
-        105.27
+        105.13
       ]
     },
     {
@@ -529,7 +529,7 @@
         102.37,
         101.33,
         101.6,
-        103.64
+        102.85
       ],
       "not": "Olja ~+45 % å/å; sektorns RS släpar ännu — fundamenta före pris."
     },
@@ -560,7 +560,7 @@
       "revRiktning": "faller",
       "flodeM": null,
       "insynKluster": 1,
-      "rsRank": 6,
+      "rsRank": 7,
       "rsRankForra": 9,
       "relSerie19": [
         100.0,
@@ -581,7 +581,7 @@
         101.97,
         99.96,
         99.47,
-        100.51
+        100.1
       ],
       "not": "XLF just in i Improving i korta fönstret v.29 — ej bekräftat i långa."
     },
@@ -612,7 +612,7 @@
       "revRiktning": "flat",
       "flodeM": null,
       "insynKluster": 1,
-      "rsRank": 3,
+      "rsRank": 4,
       "rsRankForra": 3,
       "relSerie19": [
         100.0,
@@ -633,7 +633,7 @@
         107.28,
         106.18,
         105.47,
-        105.98
+        105.81
       ]
     }
   ],
@@ -674,8 +674,8 @@
       "etikett": "VIX",
       "enhet": "",
       "decimaler": 1,
-      "varde": 16.6,
-      "delta": "−8,8 · 1 v",
+      "varde": 15.7,
+      "delta": "−9,7 · 1 v",
       "trosklar": [
         20,
         28
@@ -693,7 +693,7 @@
       "etikett": "MOVE",
       "enhet": "",
       "decimaler": 0,
-      "varde": 84.0,
+      "varde": 85.0,
       "delta": "−8 · 1 v",
       "trosklar": [
         100,
@@ -824,7 +824,7 @@
     {
       "id": "move",
       "namn": "Räntevolatilitet",
-      "varde": 84.0,
+      "varde": 85.0,
       "komfort": 100,
       "dec": 0,
       "mall": "{namn}: MOVE {varde} mot komfort {komfort}.",
@@ -833,7 +833,7 @@
     {
       "id": "vix",
       "namn": "Aktievolatilitet",
-      "varde": 16.6,
+      "varde": 15.7,
       "komfort": 20,
       "dec": 1,
       "mall": "{namn}: VIX {varde} mot komfort {komfort}.",
@@ -860,20 +860,20 @@
       ],
       "nu": [
         4.34,
-        4.86,
+        4.85,
         4.86,
         5.02,
         5.41
       ],
       "forr": [
-        4.16,
-        4.76,
-        4.86,
-        5.04,
-        5.4
+        4.13,
+        4.63,
+        4.71,
+        4.92,
+        5.31
       ],
       "kalla": "FRED",
-      "vintage": "2026-12-21",
+      "vintage": "2026-12-22",
       "not": "Flackande 2s10s: −12 bp/mån."
     },
     "bredd": {
@@ -958,31 +958,31 @@
       "spread": 5.7
     },
     "realranta": {
-      "varde": "2,87 %",
-      "pil": "ned",
-      "delta": "−1 bp · 1 mån",
+      "varde": "2,86 %",
+      "pil": "upp",
+      "delta": "+9 bp · 1 mån",
       "kalla": "FRED 10y TIPS (DFII10)",
-      "vintage": "2026-12-21"
+      "vintage": "2026-12-22"
     },
     "guld": {
       "namn": "Guld",
       "kort": "XAU",
-      "varde": "3596",
+      "varde": "3637",
       "enhet": "USD/oz",
       "pil": "upp",
-      "delta4v": "+1,0 %",
-      "status": "gron",
-      "atgard": "oka",
+      "delta4v": "+2,1 %",
+      "status": "gul",
+      "atgard": "bevaka",
       "kalla": "Yahoo GC=F",
       "vintage": "2026-12-23"
     },
     "silver": {
       "namn": "Silver",
       "kort": "XAG",
-      "varde": "41,30",
+      "varde": "42,18",
       "enhet": "USD/oz",
       "pil": "upp",
-      "delta4v": "+1,3 %",
+      "delta4v": "+3,5 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
@@ -991,10 +991,10 @@
     "koppar": {
       "namn": "Koppar",
       "kort": "HG1",
-      "varde": "5,44",
+      "varde": "5,49",
       "enhet": "USD/t",
       "pil": "upp",
-      "delta4v": "+1,4 %",
+      "delta4v": "+2,4 %",
       "over200d": false,
       "status": "rod",
       "atgard": "bevaka",
@@ -1002,7 +1002,7 @@
       "vintage": "2026-12-23"
     },
     "olja": {
-      "v": 88.54,
+      "v": 88.34,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
       "vintage": "2026-12-23"
     }
@@ -1686,7 +1686,7 @@
           100.67,
           102.21,
           102.01,
-          101.99
+          102.0
         ]
       },
       {
@@ -1727,7 +1727,7 @@
           98.19,
           102.29,
           101.54,
-          100.91
+          101.01
         ]
       },
       {
@@ -1768,7 +1768,7 @@
           107.89,
           106.22,
           105.97,
-          107.87
+          107.16
         ]
       },
       {
@@ -1809,7 +1809,7 @@
           95.2,
           98.46,
           99.27,
-          97.46
+          96.86
         ]
       },
       {
@@ -1850,7 +1850,7 @@
           93.72,
           91.86,
           91.95,
-          90.34
+          90.62
         ]
       },
       {
@@ -1891,7 +1891,7 @@
           94.29,
           90.84,
           90.84,
-          91.35
+          91.49
         ]
       },
       {
@@ -1932,7 +1932,7 @@
           118.13,
           115.44,
           113.96,
-          113.14
+          112.67
         ]
       }
     ],
@@ -1993,10 +1993,109 @@
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-23T16:32+00:00"
+      "vintage": "2026-12-23T21:32+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-23 21:44:38",
+          "emittent": "Nodebis Applications AB (publ)",
+          "person": "Lars Save",
+          "befattning": "Styrelseordförande",
+          "karaktar": "Förvärv",
+          "volym": "524,0",
+          "enhet": "Antal",
+          "pris": "24,06",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-23 21:40:30",
+          "emittent": "Nodebis Applications AB (publ)",
+          "person": "Lars Save",
+          "befattning": "Styrelseordförande",
+          "karaktar": "Utdelning mottagen",
+          "volym": "3221,0",
+          "enhet": "Antal",
+          "pris": "24,40",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-23 21:13:18",
+          "emittent": "Nodebis Applications AB (publ)",
+          "person": "Lars Save",
+          "befattning": "Styrelseordförande",
+          "karaktar": "Avyttring",
+          "volym": "14000,0",
+          "enhet": "Antal",
+          "pris": "22,50",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-23 21:02:40",
+          "emittent": "Nodebis Applications AB (publ)",
+          "person": "Lars Save",
+          "befattning": "Styrelseordförande",
+          "karaktar": "Förvärv",
+          "volym": "1087,0",
+          "enhet": "Antal",
+          "pris": "24,03",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-23 20:42:47",
+          "emittent": "Soltech Energy Sweden AB (publ)",
+          "person": "Timo Petteri Saarinen",
+          "befattning": "Styrelseordförande",
+          "karaktar": "Tilldelning",
+          "volym": "30900000,0",
+          "enhet": "Antal",
+          "pris": "0,0115",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-23 20:22:14",
+          "emittent": "Egetis Therapeutics AB (publ)",
+          "person": "Gunilla Osswald",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Avyttring",
+          "volym": "40000,0",
+          "enhet": "Antal",
+          "pris": "11,25",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-23 19:55:33",
+          "emittent": "Egetis Therapeutics AB (publ)",
+          "person": "Yilmaz Mahshid",
+          "befattning": "Ekonomichef/finanschef/finansdirektör",
+          "karaktar": "Avyttring",
+          "volym": "308447,0",
+          "enhet": "Antal",
+          "pris": "11,25",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-23 18:21:55",
+          "emittent": "Egetis Therapeutics AB",
+          "person": "Mats Blom",
+          "befattning": "Styrelseordförande",
+          "karaktar": "Avyttring",
+          "volym": "3499762,0",
+          "enhet": "Antal",
+          "pris": "11,25",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-23 18:02:52",
+          "emittent": "Miris Holding AB (publ)",
+          "person": "Anders Hallberg",
+          "befattning": "Styrelseordförande",
+          "karaktar": "Teckning",
+          "volym": "1614221,0",
+          "enhet": "Antal",
+          "pris": "7,50",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-23 17:18:16",
           "emittent": "Surgical Science Sweden AB",
@@ -2447,110 +2546,11 @@
           "enhet": "Antal",
           "pris": "0,168",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 10:10:54",
-          "emittent": "TagMaster AB",
-          "person": "Johan Franzén",
-          "befattning": "Annan ledande befattningshavare",
-          "karaktar": "Förvärv",
-          "volym": "3300,0",
-          "enhet": "Antal",
-          "pris": "25,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 09:27:02",
-          "emittent": "SEHED Byggmästargruppen AB (publ.)",
-          "person": "SEHED Holding AB",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Förvärv",
-          "volym": "2000000,0",
-          "enhet": "Antal",
-          "pris": "25,6",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 09:16:19",
-          "emittent": "Freemelt Holding AB (publ)",
-          "person": "Mikael Wahlsten",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Utbyte ökning",
-          "volym": "119000,0",
-          "enhet": "Antal",
-          "pris": "1,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 09:16:19",
-          "emittent": "Freemelt Holding AB (publ)",
-          "person": "Mikael Wahlsten",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Utbyte minskning",
-          "volym": "119000,0",
-          "enhet": "Antal",
-          "pris": "1,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 09:05:41",
-          "emittent": "Freemelt Holding AB (publ)",
-          "person": "Mikael Wahlsten",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Teckning",
-          "volym": "119000,0",
-          "enhet": "Antal",
-          "pris": "1,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 08:53:41",
-          "emittent": "SVEVIK INDUSTRI",
-          "person": "ROT-US INVEST AB Närstående Bolag",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Förvärv",
-          "volym": "10000,0",
-          "enhet": "Antal",
-          "pris": "49,9787",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-22 23:43:56",
-          "emittent": "Corem Property Group AB",
-          "person": "Rutger Arnhult",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Förvärv",
-          "volym": "375000,0",
-          "enhet": "Antal",
-          "pris": "2,5161",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-22 23:43:56",
-          "emittent": "Corem Property Group AB",
-          "person": "Rutger Arnhult",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Förvärv",
-          "volym": "430536,0",
-          "enhet": "Antal",
-          "pris": "2,4601",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-22 23:43:56",
-          "emittent": "Corem Property Group AB",
-          "person": "Rutger Arnhult",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Förvärv",
-          "volym": "238123,0",
-          "enhet": "Antal",
-          "pris": "2,4911",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 42,
+      "nyaSenasteKorning": 9,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-23T16:32+00:00"
+      "vintage": "2026-12-23T21:32+00:00"
     }
   }
 }
