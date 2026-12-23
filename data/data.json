@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W52",
   "asOfDatum": "2026-12-23",
-  "genererad": "2026-12-23T02:14+00:00",
+  "genererad": "2026-12-23T09:04+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -674,8 +674,8 @@
       "etikett": "VIX",
       "enhet": "",
       "decimaler": 1,
-      "varde": 17.4,
-      "delta": "−8,0 · 1 v",
+      "varde": 17.2,
+      "delta": "−8,2 · 1 v",
       "trosklar": [
         20,
         28
@@ -685,7 +685,7 @@
         34
       ],
       "kalla": "Yahoo ^VIX",
-      "vintage": "2026-12-22",
+      "vintage": "2026-12-23",
       "url": "https://fred.stlouisfed.org/series/VIXCLS"
     },
     {
@@ -694,7 +694,7 @@
       "enhet": "",
       "decimaler": 0,
       "varde": 87.0,
-      "delta": "−6 · 1 v",
+      "delta": "−5 · 1 v",
       "trosklar": [
         100,
         130
@@ -704,7 +704,7 @@
         145
       ],
       "kalla": "Yahoo ^MOVE",
-      "vintage": "2026-12-22",
+      "vintage": "2026-12-23",
       "url": "https://www.tradingview.com/symbols/TVC-MOVE/"
     }
   ],
@@ -833,7 +833,7 @@
     {
       "id": "vix",
       "namn": "Aktievolatilitet",
-      "varde": 17.4,
+      "varde": 17.2,
       "komfort": 20,
       "dec": 1,
       "mall": "{namn}: VIX {varde} mot komfort {komfort}.",
@@ -967,44 +967,44 @@
     "guld": {
       "namn": "Guld",
       "kort": "XAU",
-      "varde": "3614",
+      "varde": "3621",
       "enhet": "USD/oz",
-      "pil": "ned",
-      "delta4v": "−1,0 %",
+      "pil": "upp",
+      "delta4v": "+1,7 %",
       "status": "gron",
-      "atgard": "bevaka",
+      "atgard": "oka",
       "kalla": "Yahoo GC=F",
-      "vintage": "2026-12-22"
+      "vintage": "2026-12-23"
     },
     "silver": {
       "namn": "Silver",
       "kort": "XAG",
-      "varde": "41,67",
+      "varde": "41,46",
       "enhet": "USD/oz",
-      "pil": "ned",
-      "delta4v": "−3,4 %",
+      "pil": "upp",
+      "delta4v": "+1,7 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
-      "vintage": "2026-12-22"
+      "vintage": "2026-12-23"
     },
     "koppar": {
       "namn": "Koppar",
       "kort": "HG1",
-      "varde": "5,48",
+      "varde": "5,45",
       "enhet": "USD/t",
-      "pil": "ned",
-      "delta4v": "−2,6 %",
+      "pil": "upp",
+      "delta4v": "+1,7 %",
       "over200d": false,
       "status": "rod",
       "atgard": "bevaka",
       "kalla": "Yahoo HG=F (USD/lb)",
-      "vintage": "2026-12-22"
+      "vintage": "2026-12-23"
     },
     "olja": {
-      "v": 91.42,
+      "v": 89.25,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
-      "vintage": "2026-12-22"
+      "vintage": "2026-12-23"
     }
   },
   "megatrender": [
@@ -1646,7 +1646,7 @@
   "geo": {
     "benchmark": "MSCI ACWI",
     "kalla": "Yahoo veckoserier mot ACWI (proxys: SXXP=^STOXX, EEM=EEM, NKY=^N225, MCHI=MCHI, SPX=SPY, NDX=QQQ, INDA=INDA)",
-    "vintage": "2026-12-22",
+    "vintage": "2026-12-23",
     "marknader": [
       {
         "namn": "USA",
@@ -1768,7 +1768,7 @@
           107.89,
           106.22,
           105.97,
-          106.94
+          107.57
         ]
       },
       {
@@ -1809,7 +1809,7 @@
           95.2,
           98.46,
           99.27,
-          98.96
+          97.63
         ]
       },
       {
@@ -1993,10 +1993,65 @@
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-23T02:14+00:00"
+      "vintage": "2026-12-23T09:04+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-23 09:27:02",
+          "emittent": "SEHED Byggmästargruppen AB (publ.)",
+          "person": "SEHED Holding AB",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "2000000,0",
+          "enhet": "Antal",
+          "pris": "25,6",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-23 09:16:19",
+          "emittent": "Freemelt Holding AB (publ)",
+          "person": "Mikael Wahlsten",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Utbyte ökning",
+          "volym": "119000,0",
+          "enhet": "Antal",
+          "pris": "1,0",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-23 09:16:19",
+          "emittent": "Freemelt Holding AB (publ)",
+          "person": "Mikael Wahlsten",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Utbyte minskning",
+          "volym": "119000,0",
+          "enhet": "Antal",
+          "pris": "1,0",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-23 09:05:41",
+          "emittent": "Freemelt Holding AB (publ)",
+          "person": "Mikael Wahlsten",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Teckning",
+          "volym": "119000,0",
+          "enhet": "Antal",
+          "pris": "1,0",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-23 08:53:41",
+          "emittent": "SVEVIK INDUSTRI",
+          "person": "ROT-US INVEST AB Närstående Bolag",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "10000,0",
+          "enhet": "Antal",
+          "pris": "49,9787",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-22 23:43:56",
           "emittent": "Corem Property Group AB",
@@ -2491,66 +2546,11 @@
           "enhet": "Antal",
           "pris": "253,3699",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-21 17:05:41",
-          "emittent": "BioInvent International AB",
-          "person": "Björn Frendéus",
-          "befattning": "Annan ledande befattningshavare",
-          "karaktar": "Förvärv",
-          "volym": "50011,0",
-          "enhet": "Antal",
-          "pris": "1,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-21 16:44:53",
-          "emittent": "BlincVision AB",
-          "person": "Markus Johansson",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Teckning",
-          "volym": "1142856,0",
-          "enhet": "Antal",
-          "pris": "0,03",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-21 16:23:46",
-          "emittent": "Sweden BuyersClub AB",
-          "person": "Emil Henriksson",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Förvärv",
-          "volym": "1100,0",
-          "enhet": "Antal",
-          "pris": "6,64",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-21 16:23:46",
-          "emittent": "Sweden BuyersClub AB",
-          "person": "Emil Henriksson",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Förvärv",
-          "volym": "1500,0",
-          "enhet": "Antal",
-          "pris": "6,86",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-21 16:02:14",
-          "emittent": "EQL Pharma AB",
-          "person": "Christer fåhraeus",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Förvärv",
-          "volym": "60000,0",
-          "enhet": "Antal",
-          "pris": "23,85",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 3,
+      "nyaSenasteKorning": 5,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-23T02:14+00:00"
+      "vintage": "2026-12-23T09:04+00:00"
     }
   }
 }
