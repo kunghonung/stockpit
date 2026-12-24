@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "lage": "LIVE",
   "asOfWeek": "2026-W52",
-  "asOfDatum": "2026-12-23",
-  "genererad": "2026-12-23T21:32+00:00",
+  "asOfDatum": "2026-12-24",
+  "genererad": "2026-12-24T01:52+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -114,7 +114,7 @@
         91.51,
         91.68,
         95.85,
-        95.49,
+        93.67,
         94.1
       ],
       "not": "SOX +100 % H1, semis +60 % YTD; 78 % av juniinflödena mot 45 % av tillgångarna (SSGA)."
@@ -170,7 +170,7 @@
         101.8,
         100.7,
         99.11,
-        99.01,
+        99.2,
         99.69
       ]
     },
@@ -221,7 +221,7 @@
         101.03,
         107.14,
         106.7,
-        107.26,
+        108.61,
         108.12
       ]
     },
@@ -252,7 +252,7 @@
       "revRiktning": "faller",
       "flodeM": null,
       "insynKluster": 0,
-      "rsRank": 11,
+      "rsRank": 10,
       "rsRankForra": 10,
       "relSerie19": [
         100.0,
@@ -272,7 +272,7 @@
         104.5,
         102.27,
         97.38,
-        96.61,
+        97.06,
         97.13
       ]
     },
@@ -323,7 +323,7 @@
         114.53,
         113.97,
         110.34,
-        107.41,
+        108.68,
         108.33
       ]
     },
@@ -374,7 +374,7 @@
         114.45,
         114.37,
         110.02,
-        109.42,
+        110.13,
         110.02
       ],
       "not": "RRG-hopp 9:e→6:e plats v.29 — pris/RS före fundamenta."
@@ -426,7 +426,7 @@
         109.82,
         106.73,
         106.36,
-        105.45,
+        106.47,
         106.27
       ]
     },
@@ -477,7 +477,7 @@
         105.38,
         106.85,
         105.34,
-        103.9,
+        105.01,
         105.13
       ]
     },
@@ -508,7 +508,7 @@
       "revRiktning": "faller",
       "flodeM": null,
       "insynKluster": 0,
-      "rsRank": 10,
+      "rsRank": 11,
       "rsRankForra": 11,
       "relSerie19": [
         100.0,
@@ -528,7 +528,7 @@
         106.06,
         102.37,
         101.33,
-        101.6,
+        103.51,
         102.85
       ],
       "not": "Olja ~+45 % å/å; sektorns RS släpar ännu — fundamenta före pris."
@@ -580,7 +580,7 @@
         102.67,
         101.97,
         99.96,
-        99.47,
+        100.4,
         100.1
       ],
       "not": "XLF just in i Improving i korta fönstret v.29 — ej bekräftat i långa."
@@ -632,7 +632,7 @@
         108.14,
         107.28,
         106.18,
-        105.47,
+        106.36,
         105.81
       ]
     }
@@ -675,7 +675,7 @@
       "enhet": "",
       "decimaler": 1,
       "varde": 15.7,
-      "delta": "−9,7 · 1 v",
+      "delta": "−8,1 · 1 v",
       "trosklar": [
         20,
         28
@@ -685,7 +685,7 @@
         34
       ],
       "kalla": "Yahoo ^VIX",
-      "vintage": "2026-12-23",
+      "vintage": "2026-12-24",
       "url": "https://fred.stlouisfed.org/series/VIXCLS"
     },
     {
@@ -694,7 +694,7 @@
       "enhet": "",
       "decimaler": 0,
       "varde": 85.0,
-      "delta": "−8 · 1 v",
+      "delta": "−2 · 1 v",
       "trosklar": [
         100,
         130
@@ -704,7 +704,7 @@
         145
       ],
       "kalla": "Yahoo ^MOVE",
-      "vintage": "2026-12-23",
+      "vintage": "2026-12-24",
       "url": "https://www.tradingview.com/symbols/TVC-MOVE/"
     }
   ],
@@ -967,26 +967,26 @@
     "guld": {
       "namn": "Guld",
       "kort": "XAU",
-      "varde": "3637",
+      "varde": "3635",
       "enhet": "USD/oz",
       "pil": "upp",
-      "delta4v": "+2,1 %",
+      "delta4v": "+2,8 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo GC=F",
-      "vintage": "2026-12-23"
+      "vintage": "2026-12-24"
     },
     "silver": {
       "namn": "Silver",
       "kort": "XAG",
-      "varde": "42,18",
+      "varde": "42,15",
       "enhet": "USD/oz",
       "pil": "upp",
-      "delta4v": "+3,5 %",
+      "delta4v": "+5,2 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
-      "vintage": "2026-12-23"
+      "vintage": "2026-12-24"
     },
     "koppar": {
       "namn": "Koppar",
@@ -994,17 +994,17 @@
       "varde": "5,49",
       "enhet": "USD/t",
       "pil": "upp",
-      "delta4v": "+2,4 %",
+      "delta4v": "+3,0 %",
       "over200d": false,
       "status": "rod",
       "atgard": "bevaka",
       "kalla": "Yahoo HG=F (USD/lb)",
-      "vintage": "2026-12-23"
+      "vintage": "2026-12-24"
     },
     "olja": {
-      "v": 88.34,
+      "v": 88.4,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
-      "vintage": "2026-12-23"
+      "vintage": "2026-12-24"
     }
   },
   "megatrender": [
@@ -1646,7 +1646,7 @@
   "geo": {
     "benchmark": "MSCI ACWI",
     "kalla": "Yahoo veckoserier mot ACWI (proxys: SXXP=^STOXX, EEM=EEM, NKY=^N225, MCHI=MCHI, SPX=SPY, NDX=QQQ, INDA=INDA)",
-    "vintage": "2026-12-23",
+    "vintage": "2026-12-24",
     "marknader": [
       {
         "namn": "USA",
@@ -1726,7 +1726,7 @@
           97.2,
           98.19,
           102.29,
-          101.54,
+          100.6,
           101.01
         ]
       },
@@ -1767,7 +1767,7 @@
           106.65,
           107.89,
           106.22,
-          105.97,
+          106.94,
           107.16
         ]
       },
@@ -1808,8 +1808,8 @@
           96.06,
           95.2,
           98.46,
-          99.27,
-          96.86
+          98.96,
+          97.48
         ]
       },
       {
@@ -1849,7 +1849,7 @@
           93.72,
           93.72,
           91.86,
-          91.95,
+          90.94,
           90.62
         ]
       },
@@ -1890,7 +1890,7 @@
           89.75,
           94.29,
           90.84,
-          90.84,
+          91.46,
           91.49
         ]
       },
@@ -1931,7 +1931,7 @@
           112.92,
           118.13,
           115.44,
-          113.96,
+          113.63,
           112.67
         ]
       }
@@ -1993,10 +1993,32 @@
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-23T21:32+00:00"
+      "vintage": "2026-12-24T01:52+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-23 23:34:10",
+          "emittent": "Vimian Group AB (publ)",
+          "person": "Michael Thunell",
+          "befattning": "Annan ledande befattningshavare",
+          "karaktar": "Avyttring",
+          "volym": "250000,0",
+          "enhet": "Antal",
+          "pris": "43,85",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-23 23:31:21",
+          "emittent": "Advenica AB (publ)",
+          "person": "Ove Linde",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Avyttring",
+          "volym": "17939,0",
+          "enhet": "Antal",
+          "pris": "21,50",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-23 21:44:38",
           "emittent": "Nodebis Applications AB (publ)",
@@ -2524,33 +2546,11 @@
           "enhet": "Antal",
           "pris": "1,86",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 11:26:12",
-          "emittent": "Fram Skandinavien AB (publ)",
-          "person": "Christopher Brinkeborn Beselin",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Förvärv",
-          "volym": "6800,0",
-          "enhet": "Antal",
-          "pris": "1,92",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 10:11:52",
-          "emittent": "Nanologica AB (publ)",
-          "person": "Jeremie Trochu",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Teckning",
-          "volym": "4761900,0",
-          "enhet": "Antal",
-          "pris": "0,168",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 9,
+      "nyaSenasteKorning": 2,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-23T21:32+00:00"
+      "vintage": "2026-12-24T01:52+00:00"
     }
   }
 }
