@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W52",
   "asOfDatum": "2026-12-24",
-  "genererad": "2026-12-24T16:25+00:00",
+  "genererad": "2026-12-24T21:29+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -115,7 +115,7 @@
         91.68,
         95.85,
         94.1,
-        94.06
+        93.79
       ],
       "not": "SOX +100 % H1, semis +60 % YTD; 78 % av juniinflödena mot 45 % av tillgångarna (SSGA)."
     },
@@ -171,7 +171,7 @@
         100.7,
         99.11,
         99.69,
-        99.66
+        99.55
       ]
     },
     {
@@ -222,7 +222,7 @@
         107.14,
         106.7,
         108.12,
-        108.55
+        108.57
       ]
     },
     {
@@ -273,7 +273,7 @@
         102.27,
         97.38,
         97.13,
-        97.14
+        97.19
       ]
     },
     {
@@ -324,7 +324,7 @@
         113.97,
         110.34,
         108.33,
-        108.02
+        108.26
       ]
     },
     {
@@ -375,7 +375,7 @@
         114.37,
         110.02,
         110.02,
-        110.04
+        110.2
       ],
       "not": "RRG-hopp 9:e→6:e plats v.29 — pris/RS före fundamenta."
     },
@@ -427,7 +427,7 @@
         106.73,
         106.36,
         106.27,
-        105.93
+        106.27
       ]
     },
     {
@@ -478,7 +478,7 @@
         106.85,
         105.34,
         105.13,
-        105.13
+        105.55
       ]
     },
     {
@@ -529,7 +529,7 @@
         102.37,
         101.33,
         102.85,
-        102.88
+        102.94
       ],
       "not": "Olja ~+45 % å/å; sektorns RS släpar ännu — fundamenta före pris."
     },
@@ -581,7 +581,7 @@
         101.97,
         99.96,
         100.1,
-        100.11
+        100.36
       ],
       "not": "XLF just in i Improving i korta fönstret v.29 — ej bekräftat i långa."
     },
@@ -633,7 +633,7 @@
         107.28,
         106.18,
         105.81,
-        105.76
+        105.53
       ]
     }
   ],
@@ -655,8 +655,8 @@
       "etikett": "HY-spread",
       "enhet": "%",
       "decimaler": 2,
-      "varde": 3.58,
-      "delta": "−33 bp · 1 v",
+      "varde": 3.55,
+      "delta": "−34 bp · 1 v",
       "trosklar": [
         3.5,
         4.5
@@ -666,7 +666,7 @@
         5
       ],
       "kalla": "FRED BAMLH0A0HYM2",
-      "vintage": "2026-12-22",
+      "vintage": "2026-12-23",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     },
     {
@@ -674,8 +674,8 @@
       "etikett": "VIX",
       "enhet": "",
       "decimaler": 1,
-      "varde": 15.0,
-      "delta": "−5,4 · 1 v",
+      "varde": 14.8,
+      "delta": "−5,6 · 1 v",
       "trosklar": [
         20,
         28
@@ -833,7 +833,7 @@
     {
       "id": "vix",
       "namn": "Aktievolatilitet",
-      "varde": 15.0,
+      "varde": 14.8,
       "komfort": 20,
       "dec": 1,
       "mall": "{namn}: VIX {varde} mot komfort {komfort}.",
@@ -842,7 +842,7 @@
     {
       "id": "hy",
       "namn": "Kreditstress",
-      "varde": 3.58,
+      "varde": 3.55,
       "komfort": 3.5,
       "dec": 2,
       "mall": "{namn}: HY {varde} % mot komfort {komfort} %.",
@@ -967,10 +967,10 @@
     "guld": {
       "namn": "Guld",
       "kort": "XAU",
-      "varde": "3648",
+      "varde": "3647",
       "enhet": "USD/oz",
       "pil": "upp",
-      "delta4v": "+3,2 %",
+      "delta4v": "+3,1 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo GC=F",
@@ -979,10 +979,10 @@
     "silver": {
       "namn": "Silver",
       "kort": "XAG",
-      "varde": "42,79",
+      "varde": "42,75",
       "enhet": "USD/oz",
       "pil": "upp",
-      "delta4v": "+6,8 %",
+      "delta4v": "+6,7 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
@@ -991,10 +991,10 @@
     "koppar": {
       "namn": "Koppar",
       "kort": "HG1",
-      "varde": "5,52",
+      "varde": "5,51",
       "enhet": "USD/t",
       "pil": "upp",
-      "delta4v": "+3,5 %",
+      "delta4v": "+3,4 %",
       "over200d": false,
       "status": "rod",
       "atgard": "bevaka",
@@ -1002,7 +1002,7 @@
       "vintage": "2026-12-24"
     },
     "olja": {
-      "v": 88.12,
+      "v": 88.22,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
       "vintage": "2026-12-24"
     }
@@ -1686,7 +1686,7 @@
           100.67,
           102.21,
           102.0,
-          101.99
+          102.0
         ]
       },
       {
@@ -1727,7 +1727,7 @@
           98.19,
           102.29,
           101.01,
-          101.06
+          100.75
         ]
       },
       {
@@ -1768,7 +1768,7 @@
           107.89,
           106.22,
           107.16,
-          106.3
+          106.57
         ]
       },
       {
@@ -1809,7 +1809,7 @@
           95.2,
           98.46,
           96.86,
-          96.75
+          96.77
         ]
       },
       {
@@ -1850,7 +1850,7 @@
           93.72,
           91.86,
           90.62,
-          90.44
+          90.18
         ]
       },
       {
@@ -1891,7 +1891,7 @@
           94.29,
           90.84,
           91.49,
-          91.5
+          91.37
         ]
       },
       {
@@ -1932,7 +1932,7 @@
           118.13,
           115.44,
           112.67,
-          111.15
+          111.11
         ]
       }
     ],
@@ -1993,10 +1993,76 @@
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-24T16:25+00:00"
+      "vintage": "2026-12-24T21:29+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-24 21:41:12",
+          "emittent": "Boho Group AB",
+          "person": "Jörgen Cederholm",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "2500,0",
+          "enhet": "Antal",
+          "pris": "6,5276",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-24 21:41:12",
+          "emittent": "Boho Group AB",
+          "person": "Jörgen Cederholm",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Avyttring",
+          "volym": "12500,0",
+          "enhet": "Antal",
+          "pris": "10,7986",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-24 21:41:12",
+          "emittent": "Boho Group AB",
+          "person": "Jörgen Cederholm",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "868,0",
+          "enhet": "Antal",
+          "pris": "6,4930",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-24 19:48:40",
+          "emittent": "Micropos Medical AB (publ)",
+          "person": "Richard Birger Forsberg",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "11408,0",
+          "enhet": "Antal",
+          "pris": "1,68",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-24 19:48:40",
+          "emittent": "Micropos Medical AB (publ)",
+          "person": "Richard Birger Forsberg",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "27821,0",
+          "enhet": "Antal",
+          "pris": "1,485",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-24 19:48:40",
+          "emittent": "Micropos Medical AB (publ)",
+          "person": "Richard Birger Forsberg",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "25500,0",
+          "enhet": "Antal",
+          "pris": "1,495",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-24 13:58:19",
           "emittent": "Skolon AB",
@@ -2480,77 +2546,11 @@
           "enhet": "Antal",
           "pris": "0,03",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 12:55:11",
-          "emittent": "Investor Aktiebolag",
-          "person": "Magdalena Gerger",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Avyttring",
-          "volym": "900,0",
-          "enhet": "Antal",
-          "pris": "420,45",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 12:51:58",
-          "emittent": "TagMaster AB",
-          "person": "Margaretha Narström",
-          "befattning": "Ekonomichef/finanschef/finansdirektör",
-          "karaktar": "Förvärv",
-          "volym": "20000,0",
-          "enhet": "Antal",
-          "pris": "25,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 12:50:30",
-          "emittent": "Gentoo Media Inc.",
-          "person": "Mateusz Juroszek",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Teckning",
-          "volym": "45964331,0",
-          "enhet": "Antal",
-          "pris": "0,5439",
-          "valuta": "EUR"
-        },
-        {
-          "publicerad": "2026-12-23 12:21:25",
-          "emittent": "Saniona AB",
-          "person": "Janus Schreiber Larsen",
-          "befattning": "Annan ledande befattningshavare",
-          "karaktar": "Tilldelning",
-          "volym": "200000,0",
-          "enhet": "Antal",
-          "pris": "0,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 12:16:15",
-          "emittent": "Safe at Sea AB",
-          "person": "Mattias Ekström",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Avyttring",
-          "volym": "177966,0",
-          "enhet": "Antal",
-          "pris": "1,39",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 12:14:23",
-          "emittent": "Safe at Sea AB",
-          "person": "Mattias Ekström",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Förvärv",
-          "volym": "177966,0",
-          "enhet": "Antal",
-          "pris": "1,39",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 3,
+      "nyaSenasteKorning": 6,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-24T16:25+00:00"
+      "vintage": "2026-12-24T21:29+00:00"
     }
   }
 }
