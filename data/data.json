@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W52",
   "asOfDatum": "2026-12-24",
-  "genererad": "2026-12-24T01:52+00:00",
+  "genererad": "2026-12-24T08:45+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -114,7 +114,7 @@
         91.51,
         91.68,
         95.85,
-        93.67,
+        94.1,
         94.1
       ],
       "not": "SOX +100 % H1, semis +60 % YTD; 78 % av juniinflödena mot 45 % av tillgångarna (SSGA)."
@@ -170,7 +170,7 @@
         101.8,
         100.7,
         99.11,
-        99.2,
+        99.69,
         99.69
       ]
     },
@@ -221,7 +221,7 @@
         101.03,
         107.14,
         106.7,
-        108.61,
+        108.12,
         108.12
       ]
     },
@@ -252,7 +252,7 @@
       "revRiktning": "faller",
       "flodeM": null,
       "insynKluster": 0,
-      "rsRank": 10,
+      "rsRank": 11,
       "rsRankForra": 10,
       "relSerie19": [
         100.0,
@@ -272,7 +272,7 @@
         104.5,
         102.27,
         97.38,
-        97.06,
+        97.13,
         97.13
       ]
     },
@@ -323,7 +323,7 @@
         114.53,
         113.97,
         110.34,
-        108.68,
+        108.33,
         108.33
       ]
     },
@@ -374,7 +374,7 @@
         114.45,
         114.37,
         110.02,
-        110.13,
+        110.02,
         110.02
       ],
       "not": "RRG-hopp 9:e→6:e plats v.29 — pris/RS före fundamenta."
@@ -426,7 +426,7 @@
         109.82,
         106.73,
         106.36,
-        106.47,
+        106.27,
         106.27
       ]
     },
@@ -477,7 +477,7 @@
         105.38,
         106.85,
         105.34,
-        105.01,
+        105.13,
         105.13
       ]
     },
@@ -508,7 +508,7 @@
       "revRiktning": "faller",
       "flodeM": null,
       "insynKluster": 0,
-      "rsRank": 11,
+      "rsRank": 10,
       "rsRankForra": 11,
       "relSerie19": [
         100.0,
@@ -528,7 +528,7 @@
         106.06,
         102.37,
         101.33,
-        103.51,
+        102.85,
         102.85
       ],
       "not": "Olja ~+45 % å/å; sektorns RS släpar ännu — fundamenta före pris."
@@ -580,7 +580,7 @@
         102.67,
         101.97,
         99.96,
-        100.4,
+        100.1,
         100.1
       ],
       "not": "XLF just in i Improving i korta fönstret v.29 — ej bekräftat i långa."
@@ -632,7 +632,7 @@
         108.14,
         107.28,
         106.18,
-        106.36,
+        105.81,
         105.81
       ]
     }
@@ -674,8 +674,8 @@
       "etikett": "VIX",
       "enhet": "",
       "decimaler": 1,
-      "varde": 15.7,
-      "delta": "−8,1 · 1 v",
+      "varde": 15.6,
+      "delta": "−4,7 · 1 v",
       "trosklar": [
         20,
         28
@@ -833,7 +833,7 @@
     {
       "id": "vix",
       "namn": "Aktievolatilitet",
-      "varde": 15.7,
+      "varde": 15.6,
       "komfort": 20,
       "dec": 1,
       "mall": "{namn}: VIX {varde} mot komfort {komfort}.",
@@ -967,10 +967,10 @@
     "guld": {
       "namn": "Guld",
       "kort": "XAU",
-      "varde": "3635",
+      "varde": "3670",
       "enhet": "USD/oz",
       "pil": "upp",
-      "delta4v": "+2,8 %",
+      "delta4v": "+3,8 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo GC=F",
@@ -979,10 +979,10 @@
     "silver": {
       "namn": "Silver",
       "kort": "XAG",
-      "varde": "42,15",
+      "varde": "42,83",
       "enhet": "USD/oz",
       "pil": "upp",
-      "delta4v": "+5,2 %",
+      "delta4v": "+6,9 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
@@ -991,10 +991,10 @@
     "koppar": {
       "namn": "Koppar",
       "kort": "HG1",
-      "varde": "5,49",
+      "varde": "5,51",
       "enhet": "USD/t",
       "pil": "upp",
-      "delta4v": "+3,0 %",
+      "delta4v": "+3,4 %",
       "over200d": false,
       "status": "rod",
       "atgard": "bevaka",
@@ -1002,7 +1002,7 @@
       "vintage": "2026-12-24"
     },
     "olja": {
-      "v": 88.4,
+      "v": 87.74,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
       "vintage": "2026-12-24"
     }
@@ -1685,7 +1685,7 @@
           100.71,
           100.67,
           102.21,
-          102.01,
+          102.0,
           102.0
         ]
       },
@@ -1726,7 +1726,7 @@
           97.2,
           98.19,
           102.29,
-          100.6,
+          101.01,
           101.01
         ]
       },
@@ -1767,7 +1767,7 @@
           106.65,
           107.89,
           106.22,
-          106.94,
+          107.16,
           107.16
         ]
       },
@@ -1808,8 +1808,8 @@
           96.06,
           95.2,
           98.46,
-          98.96,
-          97.48
+          96.86,
+          97.54
         ]
       },
       {
@@ -1849,7 +1849,7 @@
           93.72,
           93.72,
           91.86,
-          90.94,
+          90.62,
           90.62
         ]
       },
@@ -1890,7 +1890,7 @@
           89.75,
           94.29,
           90.84,
-          91.46,
+          91.49,
           91.49
         ]
       },
@@ -1931,7 +1931,7 @@
           112.92,
           118.13,
           115.44,
-          113.63,
+          112.67,
           112.67
         ]
       }
@@ -1947,6 +1947,36 @@
           "lank": "https://www.sec.gov/Archives/edgar/data/1760581/000176058126000091"
         },
         {
+          "datum": "2026-12-23",
+          "namn": "Senn Nikolaus Beat  (CIK 0002070908); RedCloud Holdings plc  (RCT)  (CIK 0002027360)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/2070908/000149315226058093"
+        },
+        {
+          "datum": "2026-12-22",
+          "namn": "LINDGREN DOUGLAS A  (CIK 0001272151); JLL Income Property Trust, Inc.  (CIK 0001314152)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1272151/000131415226000265"
+        },
+        {
+          "datum": "2026-12-22",
+          "namn": "Swaringen C. Allan  (CIK 0001541227); JLL Income Property Trust, Inc.  (CIK 0001314152)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1541227/000131415226000263"
+        },
+        {
+          "datum": "2026-12-22",
+          "namn": "Pintoff Scott  (CIK 0001314400); MARKETAXESS HOLDINGS INC  (MKTX)  (CIK 0001278021)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1314400/000119312526506899"
+        },
+        {
+          "datum": "2026-12-22",
+          "namn": "Philpot Michelle  (CIK 0001290083); Fluence Energy, Inc.  (FLNC)  (CIK 0001868941)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1290083/000110465926140126"
+        },
+        {
+          "datum": "2026-12-22",
+          "namn": "JohnBull Kathryn M.  (CIK 0001553121); DLH Holdings Corp.  (DLHC)  (CIK 0000785557)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1553121/000162828026080852"
+        },
+        {
           "datum": "2026-12-21",
           "namn": "Brenmiller Doron  (CIK 0002097861); BRENX LTD.  (BRNX)  (CIK 0001901215)",
           "lank": "https://www.sec.gov/Archives/edgar/data/2097861/000121390026131307"
@@ -1960,43 +1990,46 @@
           "datum": "2026-12-21",
           "namn": "Brinker Neil David  (CIK 0001743693); MODEXUS SOLUTIONS, INC.  (MOD)  (CIK 0000067347)",
           "lank": "https://www.sec.gov/Archives/edgar/data/1743693/000174369326000010"
-        },
-        {
-          "datum": "2026-12-21",
-          "namn": "RESSLER RICHARD S  (CIK 0000904290); Creative Media & Community Trust Corp  (CMCT)  (CIK 0000908311)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/904290/000090429026000010"
-        },
-        {
-          "datum": "2026-12-21",
-          "namn": "Funtleyder Leslie D.  (CIK 0001775394); REVIVA PHARMACEUTICALS HOLDINGS, INC.  (RVPH)  (CIK 0001742927)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1775394/000143774926040521"
-        },
-        {
-          "datum": "2026-12-21",
-          "namn": "Sanchez Herman  (CIK 0001843559); Harvard Apparatus Regenerative Technology, Inc.  (HRGN)  (CIK 0001563665)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1843559/000143774926040507"
-        },
-        {
-          "datum": "2026-12-21",
-          "namn": "Kim James J  (CIK 0001729941); Community West Bancshares  (CWBC)  (CIK 0001127371)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1729941/000162828026080742"
-        },
-        {
-          "datum": "2026-12-22",
-          "namn": "LINDGREN DOUGLAS A  (CIK 0001272151); JLL Income Property Trust, Inc.  (CIK 0001314152)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1272151/000131415226000265"
-        },
-        {
-          "datum": "2026-12-22",
-          "namn": "Swaringen C. Allan  (CIK 0001541227); JLL Income Property Trust, Inc.  (CIK 0001314152)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1541227/000131415226000263"
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-24T01:52+00:00"
+      "vintage": "2026-12-24T08:44+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-24 09:01:13",
+          "emittent": "Arlandastad Group AB (publ)",
+          "person": "Per Taube",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "5777,0",
+          "enhet": "Antal",
+          "pris": "34,5799",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-24 08:56:21",
+          "emittent": "MOMENT GROUP AB",
+          "person": "Leif West",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "1644,0",
+          "enhet": "Antal",
+          "pris": "5,2395",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-24 03:01:57",
+          "emittent": "Egetis Therapeutics AB (publ)",
+          "person": "Nicklas Westerholm",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Avyttring",
+          "volym": "501511,0",
+          "enhet": "Antal",
+          "pris": "11,25",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-23 23:34:10",
           "emittent": "Vimian Group AB (publ)",
@@ -2513,44 +2546,11 @@
           "enhet": "Antal",
           "pris": "0,53",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 11:36:35",
-          "emittent": "SARSYS-ASFT AB",
-          "person": "Mikael Larsson",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Förvärv",
-          "volym": "8335,0",
-          "enhet": "Antal",
-          "pris": "0,52",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 11:26:12",
-          "emittent": "Fram Skandinavien AB (publ)",
-          "person": "Christopher Brinkeborn Beselin",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Förvärv",
-          "volym": "10000,0",
-          "enhet": "Antal",
-          "pris": "1,8191",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 11:26:12",
-          "emittent": "Fram Skandinavien AB (publ)",
-          "person": "Christopher Brinkeborn Beselin",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Förvärv",
-          "volym": "8200,0",
-          "enhet": "Antal",
-          "pris": "1,86",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 2,
+      "nyaSenasteKorning": 3,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-24T01:52+00:00"
+      "vintage": "2026-12-24T08:45+00:00"
     }
   }
 }
