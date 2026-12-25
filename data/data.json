@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W52",
   "asOfDatum": "2026-12-25",
-  "genererad": "2026-12-25T01:46+00:00",
+  "genererad": "2026-12-25T08:56+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -114,7 +114,7 @@
         91.51,
         91.68,
         95.85,
-        94.1,
+        93.79,
         93.79
       ],
       "not": "SOX +100 % H1, semis +60 % YTD; 78 % av juniinflödena mot 45 % av tillgångarna (SSGA)."
@@ -170,7 +170,7 @@
         101.8,
         100.7,
         99.11,
-        99.69,
+        99.55,
         99.55
       ]
     },
@@ -221,7 +221,7 @@
         101.03,
         107.14,
         106.7,
-        108.12,
+        108.57,
         108.57
       ]
     },
@@ -272,7 +272,7 @@
         104.5,
         102.27,
         97.38,
-        97.13,
+        97.19,
         97.19
       ]
     },
@@ -323,7 +323,7 @@
         114.53,
         113.97,
         110.34,
-        108.33,
+        108.26,
         108.26
       ]
     },
@@ -374,7 +374,7 @@
         114.45,
         114.37,
         110.02,
-        110.02,
+        110.2,
         110.2
       ],
       "not": "RRG-hopp 9:e→6:e plats v.29 — pris/RS före fundamenta."
@@ -477,7 +477,7 @@
         105.38,
         106.85,
         105.34,
-        105.13,
+        105.55,
         105.55
       ]
     },
@@ -528,7 +528,7 @@
         106.06,
         102.37,
         101.33,
-        102.85,
+        102.94,
         102.94
       ],
       "not": "Olja ~+45 % å/å; sektorns RS släpar ännu — fundamenta före pris."
@@ -580,7 +580,7 @@
         102.67,
         101.97,
         99.96,
-        100.1,
+        100.36,
         100.36
       ],
       "not": "XLF just in i Improving i korta fönstret v.29 — ej bekräftat i långa."
@@ -632,7 +632,7 @@
         108.14,
         107.28,
         106.18,
-        105.81,
+        105.53,
         105.53
       ]
     }
@@ -979,10 +979,10 @@
     "silver": {
       "namn": "Silver",
       "kort": "XAG",
-      "varde": "42,75",
+      "varde": "42,42",
       "enhet": "USD/oz",
       "pil": "upp",
-      "delta4v": "+6,7 %",
+      "delta4v": "+5,9 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
@@ -991,10 +991,10 @@
     "koppar": {
       "namn": "Koppar",
       "kort": "HG1",
-      "varde": "5,51",
+      "varde": "5,45",
       "enhet": "USD/t",
       "pil": "upp",
-      "delta4v": "+3,4 %",
+      "delta4v": "+2,3 %",
       "over200d": false,
       "status": "rod",
       "atgard": "bevaka",
@@ -1002,7 +1002,7 @@
       "vintage": "2026-12-25"
     },
     "olja": {
-      "v": 88.22,
+      "v": 90.8,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
       "vintage": "2026-12-25"
     }
@@ -1726,7 +1726,7 @@
           97.2,
           98.19,
           102.29,
-          101.01,
+          100.75,
           100.75
         ]
       },
@@ -1767,7 +1767,7 @@
           106.65,
           107.89,
           106.22,
-          107.16,
+          106.32,
           106.57
         ]
       },
@@ -1808,8 +1808,8 @@
           96.06,
           95.2,
           98.46,
-          96.86,
-          96.56
+          96.77,
+          96.18
         ]
       },
       {
@@ -1849,7 +1849,7 @@
           93.72,
           93.72,
           91.86,
-          90.62,
+          90.18,
           90.18
         ]
       },
@@ -1890,7 +1890,7 @@
           89.75,
           94.29,
           90.84,
-          91.49,
+          91.37,
           91.37
         ]
       },
@@ -1931,7 +1931,7 @@
           112.92,
           118.13,
           115.44,
-          112.67,
+          111.11,
           111.11
         ]
       }
@@ -1941,11 +1941,6 @@
   "insynFlode": {
     "us": {
       "poster": [
-        {
-          "datum": "2026-12-21",
-          "namn": "Malady Kyle  (CIK 0001760581); VERIZON COMMUNICATIONS INC  (VZ)  (CIK 0000732712)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1760581/000176058126000091"
-        },
         {
           "datum": "2026-12-23",
           "namn": "Senn Nikolaus Beat  (CIK 0002070908); RedCloud Holdings plc  (RCT)  (CIK 0002027360)",
@@ -1977,26 +1972,53 @@
           "lank": "https://www.sec.gov/Archives/edgar/data/1553121/000162828026080852"
         },
         {
-          "datum": "2026-12-21",
-          "namn": "Brenmiller Doron  (CIK 0002097861); BRENX LTD.  (BRNX)  (CIK 0001901215)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/2097861/000121390026131307"
+          "datum": "2026-12-22",
+          "namn": "SAGAN PAUL  (CIK 0001035440); Okta, Inc.  (OKTA)  (CIK 0001660134)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1035440/000162828026080951"
         },
         {
-          "datum": "2026-12-21",
-          "namn": "Yanai Yuval  (CIK 0002112387); Sol-Gel Technologies Ltd.  (SLGL)  (CIK 0001684693)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/2112387/000117891326005802"
+          "datum": "2026-12-22",
+          "namn": "Manor Sagit  (CIK 0001999977); TAT TECHNOLOGIES LTD  (TATT)  (CIK 0000808439)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1999977/000117891326005850"
         },
         {
-          "datum": "2026-12-21",
-          "namn": "Brinker Neil David  (CIK 0001743693); MODEXUS SOLUTIONS, INC.  (MOD)  (CIK 0000067347)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1743693/000174369326000010"
+          "datum": "2026-12-22",
+          "namn": "Malmen Jeffrey L  (CIK 0001445756); PERPETUA RESOURCES CORP.  (PPTA)  (CIK 0001526243)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1445756/000110465926140209"
+        },
+        {
+          "datum": "2026-12-22",
+          "namn": "White Timothy Ogden  (CIK 0002126704); Alamar Biosciences, Inc.  (ALMR)  (CIK 0002104204)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/2126704/000212670426000009"
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-24T21:29+00:00"
+      "vintage": "2026-12-25T08:55+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-25 09:44:15",
+          "emittent": "Minesto AB",
+          "person": "Bernt Westre",
+          "befattning": "Annan ledande befattningshavare",
+          "karaktar": "Teckning",
+          "volym": "272065,0",
+          "enhet": "Antal",
+          "pris": "0,30",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-25 09:44:15",
+          "emittent": "Minesto AB",
+          "person": "Bernt Westre",
+          "befattning": "Annan ledande befattningshavare",
+          "karaktar": "Förvärv",
+          "volym": "66680,0",
+          "enhet": "Antal",
+          "pris": "0,3",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-24 22:40:38",
           "emittent": "AcuCort AB",
@@ -2524,33 +2546,11 @@
           "enhet": "Antal",
           "pris": "0,0",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 14:02:06",
-          "emittent": "Vimian Group AB (publ)",
-          "person": "Michael Thunell",
-          "befattning": "Annan ledande befattningshavare",
-          "karaktar": "Avyttring",
-          "volym": "250000,0",
-          "enhet": "Antal",
-          "pris": "43,85",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 14:00:12",
-          "emittent": "Vimian Group AB (publ)",
-          "person": "Gabriel Fitzgerald",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Förvärv",
-          "volym": "250000,0",
-          "enhet": "Antal",
-          "pris": "43,85",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 1,
+      "nyaSenasteKorning": 2,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-25T01:46+00:00"
+      "vintage": "2026-12-25T08:56+00:00"
     }
   }
 }
