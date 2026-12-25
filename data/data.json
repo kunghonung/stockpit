@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "lage": "LIVE",
   "asOfWeek": "2026-W52",
-  "asOfDatum": "2026-12-24",
-  "genererad": "2026-12-24T21:29+00:00",
+  "asOfDatum": "2026-12-25",
+  "genererad": "2026-12-25T01:46+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -685,7 +685,7 @@
         34
       ],
       "kalla": "Yahoo ^VIX",
-      "vintage": "2026-12-24",
+      "vintage": "2026-12-25",
       "url": "https://fred.stlouisfed.org/series/VIXCLS"
     },
     {
@@ -704,7 +704,7 @@
         145
       ],
       "kalla": "Yahoo ^MOVE",
-      "vintage": "2026-12-24",
+      "vintage": "2026-12-25",
       "url": "https://www.tradingview.com/symbols/TVC-MOVE/"
     }
   ],
@@ -974,7 +974,7 @@
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo GC=F",
-      "vintage": "2026-12-24"
+      "vintage": "2026-12-25"
     },
     "silver": {
       "namn": "Silver",
@@ -986,7 +986,7 @@
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
-      "vintage": "2026-12-24"
+      "vintage": "2026-12-25"
     },
     "koppar": {
       "namn": "Koppar",
@@ -999,12 +999,12 @@
       "status": "rod",
       "atgard": "bevaka",
       "kalla": "Yahoo HG=F (USD/lb)",
-      "vintage": "2026-12-24"
+      "vintage": "2026-12-25"
     },
     "olja": {
       "v": 88.22,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
-      "vintage": "2026-12-24"
+      "vintage": "2026-12-25"
     }
   },
   "megatrender": [
@@ -1646,7 +1646,7 @@
   "geo": {
     "benchmark": "MSCI ACWI",
     "kalla": "Yahoo veckoserier mot ACWI (proxys: SXXP=^STOXX, EEM=EEM, NKY=^N225, MCHI=MCHI, SPX=SPY, NDX=QQQ, INDA=INDA)",
-    "vintage": "2026-12-24",
+    "vintage": "2026-12-25",
     "marknader": [
       {
         "namn": "USA",
@@ -1809,7 +1809,7 @@
           95.2,
           98.46,
           96.86,
-          96.77
+          96.56
         ]
       },
       {
@@ -1997,6 +1997,17 @@
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-24 22:40:38",
+          "emittent": "AcuCort AB",
+          "person": "Ebba Cecilia Fåhraeus",
+          "befattning": "Styrelseordförande",
+          "karaktar": "Förvärv",
+          "volym": "210084,0",
+          "enhet": "Antal",
+          "pris": "0,24",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-24 21:41:12",
           "emittent": "Boho Group AB",
@@ -2535,22 +2546,11 @@
           "enhet": "Antal",
           "pris": "43,85",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 13:01:09",
-          "emittent": "BlincVision AB",
-          "person": "Anna-Karin Åberg",
-          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
-          "karaktar": "Teckning",
-          "volym": "500000,0",
-          "enhet": "Antal",
-          "pris": "0,03",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 6,
+      "nyaSenasteKorning": 1,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-24T21:29+00:00"
+      "vintage": "2026-12-25T01:46+00:00"
     }
   }
 }
