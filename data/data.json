@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W52",
   "asOfDatum": "2026-12-25",
-  "genererad": "2026-12-25T21:34+00:00",
+  "genererad": "2026-12-26T01:45+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -1993,10 +1993,21 @@
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-25T21:34+00:00"
+      "vintage": "2026-12-26T01:45+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-25 23:18:11",
+          "emittent": "Boho Group AB",
+          "person": "Jörgen Cederholm",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Avyttring",
+          "volym": "12694,0",
+          "enhet": "Antal",
+          "pris": "10,7925",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-25 21:22:34",
           "emittent": "XMReality AB (publ)",
@@ -2535,22 +2546,11 @@
           "enhet": "Antal",
           "pris": "25,00",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 14:47:26",
-          "emittent": "BioInvent International AB",
-          "person": "Andres McAllister",
-          "befattning": "Annan ledande befattningshavare",
-          "karaktar": "Teckning",
-          "volym": "19552,0",
-          "enhet": "Antal",
-          "pris": "1,00",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 2,
+      "nyaSenasteKorning": 1,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-25T21:34+00:00"
+      "vintage": "2026-12-26T01:45+00:00"
     }
   }
 }
