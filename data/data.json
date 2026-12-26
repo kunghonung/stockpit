@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W52",
   "asOfDatum": "2026-12-25",
-  "genererad": "2026-12-26T15:15+00:00",
+  "genererad": "2026-12-26T19:41+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -1993,10 +1993,21 @@
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-26T15:15+00:00"
+      "vintage": "2026-12-26T19:41+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-26 18:22:04",
+          "emittent": "Saniona AB",
+          "person": "Thomas Feldthus",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Tilldelning",
+          "volym": "500000,0",
+          "enhet": "Antal",
+          "pris": "0,0",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-26 10:17:01",
           "emittent": "Egetis Therapeutics AB (publ)",
@@ -2535,22 +2546,11 @@
           "enhet": "Antal",
           "pris": "0,03",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 16:20:57",
-          "emittent": "Sweden BuyersClub AB",
-          "person": "Johan Rosenson",
-          "befattning": "Annan ledande befattningshavare",
-          "karaktar": "Förvärv",
-          "volym": "140,0",
-          "enhet": "Antal",
-          "pris": "7,0",
-          "valuta": "SEK"
         }
       ],
       "nyaSenasteKorning": 1,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-26T15:15+00:00"
+      "vintage": "2026-12-26T19:41+00:00"
     }
   }
 }
