@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W52",
   "asOfDatum": "2026-12-25",
-  "genererad": "2026-12-26T08:34+00:00",
+  "genererad": "2026-12-26T15:15+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -1942,6 +1942,11 @@
     "us": {
       "poster": [
         {
+          "datum": "2026-12-23",
+          "namn": "Senn Nikolaus Beat  (CIK 0002070908); RedCloud Holdings plc  (RCT)  (CIK 0002027360)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/2070908/000149315226058093"
+        },
+        {
           "datum": "2026-12-22",
           "namn": "LINDGREN DOUGLAS A  (CIK 0001272151); JLL Income Property Trust, Inc.  (CIK 0001314152)",
           "lank": "https://www.sec.gov/Archives/edgar/data/1272151/000131415226000265"
@@ -1958,28 +1963,23 @@
         },
         {
           "datum": "2026-12-22",
-          "namn": "JohnBull Kathryn M.  (CIK 0001553121); DLH Holdings Corp.  (DLHC)  (CIK 0000785557)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1553121/000162828026080852"
-        },
-        {
-          "datum": "2026-12-22",
-          "namn": "Manor Sagit  (CIK 0001999977); TAT TECHNOLOGIES LTD  (TATT)  (CIK 0000808439)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1999977/000117891326005850"
-        },
-        {
-          "datum": "2026-12-22",
           "namn": "Philpot Michelle  (CIK 0001290083); Fluence Energy, Inc.  (FLNC)  (CIK 0001868941)",
           "lank": "https://www.sec.gov/Archives/edgar/data/1290083/000110465926140126"
         },
         {
           "datum": "2026-12-22",
-          "namn": "STOWELL SCOTT D  (CIK 0001202212); Toll Brothers, Inc.  (TOL)  (CIK 0000794170)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1202212/000079417026000156"
+          "namn": "JohnBull Kathryn M.  (CIK 0001553121); DLH Holdings Corp.  (DLHC)  (CIK 0000785557)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1553121/000162828026080852"
         },
         {
           "datum": "2026-12-22",
           "namn": "SAGAN PAUL  (CIK 0001035440); Okta, Inc.  (OKTA)  (CIK 0001660134)",
           "lank": "https://www.sec.gov/Archives/edgar/data/1035440/000162828026080951"
+        },
+        {
+          "datum": "2026-12-22",
+          "namn": "Manor Sagit  (CIK 0001999977); TAT TECHNOLOGIES LTD  (TATT)  (CIK 0000808439)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1999977/000117891326005850"
         },
         {
           "datum": "2026-12-22",
@@ -1993,10 +1993,21 @@
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-26T08:34+00:00"
+      "vintage": "2026-12-26T15:15+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-26 10:17:01",
+          "emittent": "Egetis Therapeutics AB (publ)",
+          "person": "Yilmaz Mahshid",
+          "befattning": "Ekonomichef/finanschef/finansdirektör",
+          "karaktar": "Avyttring",
+          "volym": "308447,0",
+          "enhet": "Antal",
+          "pris": "11,25",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-26 08:21:37",
           "emittent": "Nyab AB",
@@ -2535,22 +2546,11 @@
           "enhet": "Antal",
           "pris": "7,0",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 16:19:05",
-          "emittent": "TagMaster AB",
-          "person": "Stig Kenneth Jonas Svensson",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Förvärv",
-          "volym": "15000,0",
-          "enhet": "Antal",
-          "pris": "25,0",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 4,
+      "nyaSenasteKorning": 1,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-26T08:34+00:00"
+      "vintage": "2026-12-26T15:15+00:00"
     }
   }
 }
