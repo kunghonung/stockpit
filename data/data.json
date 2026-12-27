@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W52",
   "asOfDatum": "2026-12-25",
-  "genererad": "2026-12-27T12:04+00:00",
+  "genererad": "2026-12-27T18:00+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -1993,10 +1993,32 @@
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-27T12:04+00:00"
+      "vintage": "2026-12-27T18:00+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-27 18:04:21",
+          "emittent": "Mendus AB",
+          "person": "Helen Tuvesson Andersson",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "15757,0",
+          "enhet": "Antal",
+          "pris": "4,2242",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-27 14:01:51",
+          "emittent": "Saniona AB",
+          "person": "Pierandrea Muglia",
+          "befattning": "Annan ledande befattningshavare",
+          "karaktar": "Tilldelning",
+          "volym": "200000,0",
+          "enhet": "Antal",
+          "pris": "0,0",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-26 18:22:04",
           "emittent": "Saniona AB",
@@ -2524,33 +2546,11 @@
           "enhet": "Antal",
           "pris": "4,3355",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 16:26:11",
-          "emittent": "Saniona AB",
-          "person": "Pierandrea Muglia",
-          "befattning": "Annan ledande befattningshavare",
-          "karaktar": "Tilldelning",
-          "volym": "200000,0",
-          "enhet": "Antal",
-          "pris": "0,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 16:22:06",
-          "emittent": "BlincVision AB",
-          "person": "Markus Johansson",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Teckning",
-          "volym": "1142856,0",
-          "enhet": "Antal",
-          "pris": "0,03",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 0,
+      "nyaSenasteKorning": 2,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-27T12:04+00:00"
+      "vintage": "2026-12-27T18:00+00:00"
     }
   }
 }
