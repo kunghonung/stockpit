@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W53",
   "asOfDatum": "2026-12-28",
-  "genererad": "2026-12-28T02:21+00:00",
+  "genererad": "2026-12-28T10:20+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -674,8 +674,8 @@
       "etikett": "VIX",
       "enhet": "",
       "decimaler": 1,
-      "varde": 14.8,
-      "delta": "−5,6 · 1 v",
+      "varde": 17.1,
+      "delta": "−0,3 · 1 v",
       "trosklar": [
         20,
         28
@@ -833,7 +833,7 @@
     {
       "id": "vix",
       "namn": "Aktievolatilitet",
-      "varde": 14.8,
+      "varde": 17.1,
       "komfort": 20,
       "dec": 1,
       "mall": "{namn}: VIX {varde} mot komfort {komfort}.",
@@ -967,10 +967,10 @@
     "guld": {
       "namn": "Guld",
       "kort": "XAU",
-      "varde": "3623",
+      "varde": "3616",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−0,5 %",
+      "delta4v": "−0,7 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo GC=F",
@@ -979,10 +979,10 @@
     "silver": {
       "namn": "Silver",
       "kort": "XAG",
-      "varde": "42,21",
+      "varde": "41,97",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−2,2 %",
+      "delta4v": "−2,8 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
@@ -991,10 +991,10 @@
     "koppar": {
       "namn": "Koppar",
       "kort": "HG1",
-      "varde": "5,47",
+      "varde": "5,48",
       "enhet": "USD/t",
       "pil": "ned",
-      "delta4v": "−0,9 %",
+      "delta4v": "−0,8 %",
       "over200d": false,
       "status": "rod",
       "atgard": "bevaka",
@@ -1002,7 +1002,7 @@
       "vintage": "2026-12-28"
     },
     "olja": {
-      "v": 87.73,
+      "v": 88.58,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
       "vintage": "2026-12-28"
     }
@@ -1767,8 +1767,8 @@
           106.65,
           107.89,
           106.22,
-          106.32,
-          106.57
+          106.57,
+          106.7
         ]
       },
       {
@@ -1809,7 +1809,7 @@
           95.2,
           98.46,
           96.18,
-          95.75
+          95.7
         ]
       },
       {
@@ -1940,63 +1940,166 @@
   },
   "insynFlode": {
     "us": {
-      "poster": [
-        {
-          "datum": "2026-12-22",
-          "namn": "LINDGREN DOUGLAS A  (CIK 0001272151); JLL Income Property Trust, Inc.  (CIK 0001314152)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1272151/000131415226000265"
-        },
-        {
-          "datum": "2026-12-22",
-          "namn": "Swaringen C. Allan  (CIK 0001541227); JLL Income Property Trust, Inc.  (CIK 0001314152)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1541227/000131415226000263"
-        },
-        {
-          "datum": "2026-12-22",
-          "namn": "Pintoff Scott  (CIK 0001314400); MARKETAXESS HOLDINGS INC  (MKTX)  (CIK 0001278021)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1314400/000119312526506899"
-        },
-        {
-          "datum": "2026-12-22",
-          "namn": "JohnBull Kathryn M.  (CIK 0001553121); DLH Holdings Corp.  (DLHC)  (CIK 0000785557)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1553121/000162828026080852"
-        },
-        {
-          "datum": "2026-12-22",
-          "namn": "Manor Sagit  (CIK 0001999977); TAT TECHNOLOGIES LTD  (TATT)  (CIK 0000808439)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1999977/000117891326005850"
-        },
-        {
-          "datum": "2026-12-22",
-          "namn": "Philpot Michelle  (CIK 0001290083); Fluence Energy, Inc.  (FLNC)  (CIK 0001868941)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1290083/000110465926140126"
-        },
-        {
-          "datum": "2026-12-22",
-          "namn": "STOWELL SCOTT D  (CIK 0001202212); Toll Brothers, Inc.  (TOL)  (CIK 0000794170)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1202212/000079417026000156"
-        },
-        {
-          "datum": "2026-12-22",
-          "namn": "SAGAN PAUL  (CIK 0001035440); Okta, Inc.  (OKTA)  (CIK 0001660134)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1035440/000162828026080951"
-        },
-        {
-          "datum": "2026-12-22",
-          "namn": "Malmen Jeffrey L  (CIK 0001445756); PERPETUA RESOURCES CORP.  (PPTA)  (CIK 0001526243)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1445756/000110465926140209"
-        },
-        {
-          "datum": "2026-12-22",
-          "namn": "White Timothy Ogden  (CIK 0002126704); Alamar Biosciences, Inc.  (ALMR)  (CIK 0002104204)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/2126704/000212670426000009"
-        }
-      ],
+      "poster": [],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-27T22:08+00:00"
+      "vintage": "2026-12-28T10:20+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-28 11:03:54",
+          "emittent": "Holdflight AB",
+          "person": "Magnus Kniving",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Lån återgång ökning",
+          "volym": "2100000,0",
+          "enhet": "Antal",
+          "pris": "0,0",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-28 10:52:16",
+          "emittent": "BlincVision AB",
+          "person": "Mahan Haddad",
+          "befattning": "Annan ledande befattningshavare",
+          "karaktar": "Teckning",
+          "volym": "500000,0",
+          "enhet": "Antal",
+          "pris": "0,03",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-28 10:50:38",
+          "emittent": "RVRC Group AB",
+          "person": "Anders Wallstedt",
+          "befattning": "Annan ledande befattningshavare",
+          "karaktar": "Förvärv",
+          "volym": "8000,0",
+          "enhet": "Antal",
+          "pris": "60,0",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-28 10:43:47",
+          "emittent": "Transferator AB (publ)",
+          "person": "Fredrik Vojbacke",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "5000,0",
+          "enhet": "Antal",
+          "pris": "1,31",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-28 10:43:47",
+          "emittent": "Transferator AB (publ)",
+          "person": "Fredrik Vojbacke",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "67,0",
+          "enhet": "Antal",
+          "pris": "1,27",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-28 10:43:47",
+          "emittent": "Transferator AB (publ)",
+          "person": "Fredrik Vojbacke",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "7937,0",
+          "enhet": "Antal",
+          "pris": "1,30",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-28 10:31:19",
+          "emittent": "Boule Diagnostics AB",
+          "person": "Emil Hjalmarsson",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Teckning",
+          "volym": "17361804,0",
+          "enhet": "Antal",
+          "pris": "0,80",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-28 10:22:37",
+          "emittent": "BlincVision AB",
+          "person": "Markus Johansson",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Teckning",
+          "volym": "1142856,0",
+          "enhet": "Antal",
+          "pris": "0,03",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-28 10:22:37",
+          "emittent": "BlincVision AB",
+          "person": "Markus Johansson",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Teckning",
+          "volym": "380966,0",
+          "enhet": "Antal",
+          "pris": "0,03",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-28 10:19:56",
+          "emittent": "Paradox Interactive AB (publ)",
+          "person": "Mattias Lilja",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "7517,0",
+          "enhet": "Antal",
+          "pris": "133,0",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-28 10:01:34",
+          "emittent": "Boule Diagnostics AB",
+          "person": "Emil Hjalmarsson",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Teckning",
+          "volym": "273063,0",
+          "enhet": "Antal",
+          "pris": "0,8",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-28 09:09:19",
+          "emittent": "BioInvent International AB",
+          "person": "Dharminder Chahal",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Teckning",
+          "volym": "2112500,0",
+          "enhet": "Antal",
+          "pris": "1,0",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-28 09:00:16",
+          "emittent": "Mendus AB",
+          "person": "Dharminder Chahal",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "16423,0",
+          "enhet": "Antal",
+          "pris": "4,2242",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-28 07:54:26",
+          "emittent": "Kinda Brave Entertainment Group AB",
+          "person": "Alexander Benitez",
+          "befattning": "Annan ledande befattningshavare",
+          "karaktar": "Teckning",
+          "volym": "169515,0",
+          "enhet": "Antal",
+          "pris": "2,70",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-27 22:02:16",
           "emittent": "Soltech Energy Sweden AB (publ)",
@@ -2392,165 +2495,11 @@
           "enhet": "Antal",
           "pris": "24,40",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 21:13:18",
-          "emittent": "Nodebis Applications AB (publ)",
-          "person": "Lars Save",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Avyttring",
-          "volym": "14000,0",
-          "enhet": "Antal",
-          "pris": "22,50",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 21:02:40",
-          "emittent": "Nodebis Applications AB (publ)",
-          "person": "Lars Save",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Förvärv",
-          "volym": "1087,0",
-          "enhet": "Antal",
-          "pris": "24,03",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 20:42:47",
-          "emittent": "Soltech Energy Sweden AB (publ)",
-          "person": "Timo Petteri Saarinen",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Tilldelning",
-          "volym": "30900000,0",
-          "enhet": "Antal",
-          "pris": "0,0115",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 20:22:14",
-          "emittent": "Egetis Therapeutics AB (publ)",
-          "person": "Gunilla Osswald",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Avyttring",
-          "volym": "40000,0",
-          "enhet": "Antal",
-          "pris": "11,25",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 19:55:33",
-          "emittent": "Egetis Therapeutics AB (publ)",
-          "person": "Yilmaz Mahshid",
-          "befattning": "Ekonomichef/finanschef/finansdirektör",
-          "karaktar": "Avyttring",
-          "volym": "308447,0",
-          "enhet": "Antal",
-          "pris": "11,25",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 18:21:55",
-          "emittent": "Egetis Therapeutics AB",
-          "person": "Mats Blom",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Avyttring",
-          "volym": "3499762,0",
-          "enhet": "Antal",
-          "pris": "11,25",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 18:02:52",
-          "emittent": "Miris Holding AB (publ)",
-          "person": "Anders Hallberg",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Teckning",
-          "volym": "1614221,0",
-          "enhet": "Antal",
-          "pris": "7,50",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 17:18:16",
-          "emittent": "Surgical Science Sweden AB",
-          "person": "Gisli Hennermark",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Avyttring",
-          "volym": "18468,0",
-          "enhet": "Antal",
-          "pris": "80,50",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 17:18:16",
-          "emittent": "Surgical Science Sweden AB",
-          "person": "Gisli Hennermark",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Avyttring",
-          "volym": "6732,0",
-          "enhet": "Antal",
-          "pris": "80,30",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 17:17:20",
-          "emittent": "SinterCast AB",
-          "person": "Daphne Uhmeier",
-          "befattning": "Ekonomichef/finanschef/finansdirektör",
-          "karaktar": "Förvärv",
-          "volym": "2500,0",
-          "enhet": "Antal",
-          "pris": "127,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 17:08:36",
-          "emittent": "ABAS Protect AB",
-          "person": "Roger Axelsson",
-          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
-          "karaktar": "Förvärv",
-          "volym": "1063,0",
-          "enhet": "Antal",
-          "pris": "9,40",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 16:58:41",
-          "emittent": "Vidhance AB",
-          "person": "Stefan Brodin",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Förvärv",
-          "volym": "4500,0",
-          "enhet": "Antal",
-          "pris": "6,05",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 16:58:41",
-          "emittent": "Vidhance AB",
-          "person": "Stefan Brodin",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Förvärv",
-          "volym": "8438,0",
-          "enhet": "Antal",
-          "pris": "6,23",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-23 16:53:02",
-          "emittent": "KEO Capital AB",
-          "person": "Carlos Eduardo Gomez Lackington",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Avyttring",
-          "volym": "82075,0",
-          "enhet": "Antal",
-          "pris": "4,492",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 0,
+      "nyaSenasteKorning": 14,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-28T02:21+00:00"
+      "vintage": "2026-12-28T10:20+00:00"
     }
   }
 }
