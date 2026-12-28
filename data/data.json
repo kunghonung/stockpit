@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
   "lage": "LIVE",
-  "asOfWeek": "2026-W52",
-  "asOfDatum": "2026-12-25",
-  "genererad": "2026-12-27T22:08+00:00",
+  "asOfWeek": "2026-W53",
+  "asOfDatum": "2026-12-28",
+  "genererad": "2026-12-28T02:21+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -95,7 +95,7 @@
       },
       "insynKluster": 0,
       "rsRank": 6,
-      "rsRankForra": 7,
+      "rsRankForra": 6,
       "relSerie19": [
         100.0,
         100.75,
@@ -151,7 +151,7 @@
       },
       "insynKluster": 1,
       "rsRank": 3,
-      "rsRankForra": 4,
+      "rsRankForra": 3,
       "relSerie19": [
         100.0,
         98.84,
@@ -253,7 +253,7 @@
       "flodeM": null,
       "insynKluster": 0,
       "rsRank": 11,
-      "rsRankForra": 10,
+      "rsRankForra": 11,
       "relSerie19": [
         100.0,
         98.5,
@@ -304,7 +304,7 @@
       "flodeM": null,
       "insynKluster": 0,
       "rsRank": 9,
-      "rsRankForra": 6,
+      "rsRankForra": 9,
       "relSerie19": [
         100.0,
         98.87,
@@ -509,7 +509,7 @@
       "flodeM": null,
       "insynKluster": 0,
       "rsRank": 10,
-      "rsRankForra": 11,
+      "rsRankForra": 10,
       "relSerie19": [
         100.0,
         102.09,
@@ -561,7 +561,7 @@
       "flodeM": null,
       "insynKluster": 1,
       "rsRank": 7,
-      "rsRankForra": 9,
+      "rsRankForra": 7,
       "relSerie19": [
         100.0,
         99.89,
@@ -613,7 +613,7 @@
       "flodeM": null,
       "insynKluster": 1,
       "rsRank": 4,
-      "rsRankForra": 3,
+      "rsRankForra": 4,
       "relSerie19": [
         100.0,
         97.93,
@@ -685,7 +685,7 @@
         34
       ],
       "kalla": "Yahoo ^VIX",
-      "vintage": "2026-12-25",
+      "vintage": "2026-12-28",
       "url": "https://fred.stlouisfed.org/series/VIXCLS"
     },
     {
@@ -704,7 +704,7 @@
         145
       ],
       "kalla": "Yahoo ^MOVE",
-      "vintage": "2026-12-25",
+      "vintage": "2026-12-28",
       "url": "https://www.tradingview.com/symbols/TVC-MOVE/"
     }
   ],
@@ -967,44 +967,44 @@
     "guld": {
       "namn": "Guld",
       "kort": "XAU",
-      "varde": "3652",
+      "varde": "3623",
       "enhet": "USD/oz",
-      "pil": "upp",
-      "delta4v": "+3,3 %",
+      "pil": "ned",
+      "delta4v": "−0,5 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo GC=F",
-      "vintage": "2026-12-25"
+      "vintage": "2026-12-28"
     },
     "silver": {
       "namn": "Silver",
       "kort": "XAG",
-      "varde": "42,81",
+      "varde": "42,21",
       "enhet": "USD/oz",
-      "pil": "upp",
-      "delta4v": "+6,9 %",
+      "pil": "ned",
+      "delta4v": "−2,2 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
-      "vintage": "2026-12-25"
+      "vintage": "2026-12-28"
     },
     "koppar": {
       "namn": "Koppar",
       "kort": "HG1",
-      "varde": "5,51",
+      "varde": "5,47",
       "enhet": "USD/t",
-      "pil": "upp",
-      "delta4v": "+3,4 %",
+      "pil": "ned",
+      "delta4v": "−0,9 %",
       "over200d": false,
       "status": "rod",
       "atgard": "bevaka",
       "kalla": "Yahoo HG=F (USD/lb)",
-      "vintage": "2026-12-25"
+      "vintage": "2026-12-28"
     },
     "olja": {
-      "v": 87.94,
+      "v": 87.73,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
-      "vintage": "2026-12-25"
+      "vintage": "2026-12-28"
     }
   },
   "megatrender": [
@@ -1646,7 +1646,7 @@
   "geo": {
     "benchmark": "MSCI ACWI",
     "kalla": "Yahoo veckoserier mot ACWI (proxys: SXXP=^STOXX, EEM=EEM, NKY=^N225, MCHI=MCHI, SPX=SPY, NDX=QQQ, INDA=INDA)",
-    "vintage": "2026-12-25",
+    "vintage": "2026-12-28",
     "marknader": [
       {
         "namn": "USA",
@@ -1809,7 +1809,7 @@
           95.2,
           98.46,
           96.18,
-          96.18
+          95.75
         ]
       },
       {
@@ -2548,9 +2548,9 @@
           "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 1,
+      "nyaSenasteKorning": 0,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-27T22:08+00:00"
+      "vintage": "2026-12-28T02:21+00:00"
     }
   }
 }
