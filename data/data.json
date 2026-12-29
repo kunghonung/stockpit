@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W53",
   "asOfDatum": "2026-12-29",
-  "genererad": "2026-12-29T03:41+00:00",
+  "genererad": "2026-12-29T12:23+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -674,8 +674,8 @@
       "etikett": "VIX",
       "enhet": "",
       "decimaler": 1,
-      "varde": 15.4,
-      "delta": "−2,0 · 1 v",
+      "varde": 16.0,
+      "delta": "−1,0 · 1 v",
       "trosklar": [
         20,
         28
@@ -833,7 +833,7 @@
     {
       "id": "vix",
       "namn": "Aktievolatilitet",
-      "varde": 15.4,
+      "varde": 16.0,
       "komfort": 20,
       "dec": 1,
       "mall": "{namn}: VIX {varde} mot komfort {komfort}.",
@@ -967,10 +967,10 @@
     "guld": {
       "namn": "Guld",
       "kort": "XAU",
-      "varde": "3618",
+      "varde": "3603",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−1,3 %",
+      "delta4v": "−1,7 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo GC=F",
@@ -979,10 +979,10 @@
     "silver": {
       "namn": "Silver",
       "kort": "XAG",
-      "varde": "42,43",
+      "varde": "42,62",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−1,1 %",
+      "delta4v": "−0,7 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
@@ -1002,7 +1002,7 @@
       "vintage": "2026-12-29"
     },
     "olja": {
-      "v": 88.89,
+      "v": 88.12,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
       "vintage": "2026-12-29"
     }
@@ -1768,7 +1768,7 @@
           108.78,
           109.56,
           107.91,
-          108.39
+          108.38
         ]
       },
       {
@@ -1809,7 +1809,7 @@
           102.15,
           100.17,
           97.74,
-          99.19
+          99.5
         ]
       },
       {
@@ -1968,6 +1968,11 @@
         },
         {
           "datum": "2026-12-28",
+          "namn": "Kennedy Susan P  (CIK 0001854939); CADIZ INC  (CDZI, CDZIP)  (CIK 0000727273)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1854939/000185493926000002"
+        },
+        {
+          "datum": "2026-12-28",
           "namn": "SALHANY LUCILLE S  (CIK 0001231076); 22nd Century Group, Inc.  (XXII)  (CIK 0001347858)",
           "lank": "https://www.sec.gov/Archives/edgar/data/1231076/000089706926002094"
         },
@@ -1978,25 +1983,108 @@
         },
         {
           "datum": "2026-12-28",
-          "namn": "Nash Adam Samuel  (CIK 0001828622); EigenQ Holdings, Inc  (SVAQ, SVAQU, SVAQW)  (CIK 0002085659)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1828622/000121390026133213"
-        },
-        {
-          "datum": "2026-12-28",
           "namn": "Leonard Daniel J  (CIK 0001538662); Oak Valley Bancorp  (OVLY)  (CIK 0001431567)",
           "lank": "https://www.sec.gov/Archives/edgar/data/1538662/000143774926040787"
         },
         {
           "datum": "2026-12-28",
-          "namn": "Kennedy Susan P  (CIK 0001854939); CADIZ INC  (CDZI, CDZIP)  (CIK 0000727273)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1854939/000185493926000002"
+          "namn": "Nash Adam Samuel  (CIK 0001828622); EigenQ Holdings, Inc  (SVAQ, SVAQU, SVAQW)  (CIK 0002085659)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1828622/000121390026133213"
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-29T03:41+00:00"
+      "vintage": "2026-12-29T12:23+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-29 11:35:04",
+          "emittent": "Skolon AB",
+          "person": "Per-Anders Johansson",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "2750,0",
+          "enhet": "Antal",
+          "pris": "25,90",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-29 10:58:09",
+          "emittent": "Egetis Therapeutics AB (publ)",
+          "person": "Karl Hård af Segerstad",
+          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
+          "karaktar": "Avyttring",
+          "volym": "297073,0",
+          "enhet": "Antal",
+          "pris": "11,25",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-29 10:57:49",
+          "emittent": "KEO Capital AB",
+          "person": "Farid Shidfar",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Avyttring",
+          "volym": "125535330,0",
+          "enhet": "Antal",
+          "pris": "0,0",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-29 10:00:24",
+          "emittent": "Done.ai Group AB",
+          "person": "Philip Gunnarsson",
+          "befattning": "Ekonomichef/finanschef/finansdirektör",
+          "karaktar": "Interntransaktion – Avyttring",
+          "volym": "35000,0",
+          "enhet": "Antal",
+          "pris": "5,1",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-29 10:00:24",
+          "emittent": "Done.ai Group AB",
+          "person": "Philip Gunnarsson",
+          "befattning": "Ekonomichef/finanschef/finansdirektör",
+          "karaktar": "Interntransaktion – Förvärv",
+          "volym": "35000,0",
+          "enhet": "Antal",
+          "pris": "5,1",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-29 09:27:19",
+          "emittent": "Sweden BuyersClub AB",
+          "person": "Emil Henriksson",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "4000,0",
+          "enhet": "Antal",
+          "pris": "6,95",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-29 09:21:25",
+          "emittent": "TagMaster AB",
+          "person": "Gert Sviberg",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "410173,0",
+          "enhet": "Antal",
+          "pris": "25,00",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-29 08:57:33",
+          "emittent": "Cynca Nordic AB",
+          "person": "Anders Rosenqvist",
+          "befattning": "Styrelseledamot",
+          "karaktar": "Förvärv",
+          "volym": "30000,0",
+          "enhet": "Antal",
+          "pris": "38,6382",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-28 17:57:15",
           "emittent": "Medicover AB",
@@ -2458,99 +2546,11 @@
           "enhet": "Antal",
           "pris": "10,7925",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-25 21:22:34",
-          "emittent": "XMReality AB (publ)",
-          "person": "Björn Persson",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Avyttring",
-          "volym": "1112755,0",
-          "enhet": "Antal",
-          "pris": "0,0218",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-25 21:16:32",
-          "emittent": "XMReality AB (publ)",
-          "person": "Björn Persson",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Förvärv",
-          "volym": "1112755,0",
-          "enhet": "Antal",
-          "pris": "0,0218",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-25 17:04:35",
-          "emittent": "Amido AB (publ)",
-          "person": "Rikard Akhtarzand",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Förvärv",
-          "volym": "10604,0",
-          "enhet": "Antal",
-          "pris": "3,96",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-25 15:52:04",
-          "emittent": "Qliro AB",
-          "person": "Patrik Enblad",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Avyttring",
-          "volym": "500000,0",
-          "enhet": "Antal",
-          "pris": "23,20",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-25 15:22:38",
-          "emittent": "Egetis Therapeutics AB (publ)",
-          "person": "Henrik Krook",
-          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
-          "karaktar": "Avyttring",
-          "volym": "459593,0",
-          "enhet": "Antal",
-          "pris": "11,25",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-25 10:53:06",
-          "emittent": "Avanza Bank Holding AB",
-          "person": "Jesper Bonnivier",
-          "befattning": "Annan ledande befattningshavare",
-          "karaktar": "Avyttring",
-          "volym": "400,0",
-          "enhet": "Antal",
-          "pris": "378,59",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-25 10:35:42",
-          "emittent": "Minesto AB",
-          "person": "Martin Edlund",
-          "befattning": "Verkställande direktör (VD)",
-          "karaktar": "Teckning",
-          "volym": "1045348,0",
-          "enhet": "Antal",
-          "pris": "0,30",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-25 09:44:15",
-          "emittent": "Minesto AB",
-          "person": "Bernt Westre",
-          "befattning": "Annan ledande befattningshavare",
-          "karaktar": "Teckning",
-          "volym": "272065,0",
-          "enhet": "Antal",
-          "pris": "0,30",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 0,
+      "nyaSenasteKorning": 8,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-29T03:41+00:00"
+      "vintage": "2026-12-29T12:23+00:00"
     }
   }
 }
