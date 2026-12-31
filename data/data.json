@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W53",
   "asOfDatum": "2026-12-31",
-  "genererad": "2026-12-31T03:40+00:00",
+  "genererad": "2026-12-31T12:11+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -674,8 +674,8 @@
       "etikett": "VIX",
       "enhet": "",
       "decimaler": 1,
-      "varde": 16.8,
-      "delta": "−0,5 · 1 v",
+      "varde": 17.9,
+      "delta": "+2,2 · 1 v",
       "trosklar": [
         20,
         28
@@ -833,7 +833,7 @@
     {
       "id": "vix",
       "namn": "Aktievolatilitet",
-      "varde": 16.8,
+      "varde": 17.9,
       "komfort": 20,
       "dec": 1,
       "mall": "{namn}: VIX {varde} mot komfort {komfort}.",
@@ -967,10 +967,10 @@
     "guld": {
       "namn": "Guld",
       "kort": "XAU",
-      "varde": "3580",
+      "varde": "3564",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−2,7 %",
+      "delta4v": "−3,1 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo GC=F",
@@ -979,10 +979,10 @@
     "silver": {
       "namn": "Silver",
       "kort": "XAG",
-      "varde": "41,81",
+      "varde": "42,22",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−5,5 %",
+      "delta4v": "−4,6 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
@@ -991,10 +991,10 @@
     "koppar": {
       "namn": "Koppar",
       "kort": "HG1",
-      "varde": "6,10",
+      "varde": "6,00",
       "enhet": "USD/t",
       "pil": "upp",
-      "delta4v": "+9,2 %",
+      "delta4v": "+7,4 %",
       "over200d": false,
       "status": "rod",
       "atgard": "bevaka",
@@ -1002,7 +1002,7 @@
       "vintage": "2026-12-31"
     },
     "olja": {
-      "v": 86.97,
+      "v": 89.42,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
       "vintage": "2026-12-31"
     }
@@ -1943,6 +1943,11 @@
       "poster": [
         {
           "datum": "2026-12-28",
+          "namn": "Bedient Patricia M  (CIK 0001310643); Park Hotels & Resorts Inc.  (PK)  (CIK 0001617406)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1310643/000121465926015838"
+        },
+        {
+          "datum": "2026-12-28",
           "namn": "AHMED NADIM  (CIK 0001731193); Cullinan Therapeutics, Inc.  (CGEM)  (CIK 0001789972)",
           "lank": "https://www.sec.gov/Archives/edgar/data/1731193/000119312526509188"
         },
@@ -1963,11 +1968,6 @@
         },
         {
           "datum": "2026-12-28",
-          "namn": "Bedient Patricia M  (CIK 0001310643); Park Hotels & Resorts Inc.  (PK)  (CIK 0001617406)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1310643/000121465926015838"
-        },
-        {
-          "datum": "2026-12-28",
           "namn": "Kennedy Susan P  (CIK 0001854939); CADIZ INC  (CDZI, CDZIP)  (CIK 0000727273)",
           "lank": "https://www.sec.gov/Archives/edgar/data/1854939/000185493926000002"
         },
@@ -1978,6 +1978,11 @@
         },
         {
           "datum": "2026-12-28",
+          "namn": "Moura Timothy  (CIK 0001808766); Heritage Insurance Holdings, Inc.  (HRTG)  (CIK 0001598665)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1808766/000180876626000012"
+        },
+        {
+          "datum": "2026-12-28",
           "namn": "Leonard Daniel J  (CIK 0001538662); Oak Valley Bancorp  (OVLY)  (CIK 0001431567)",
           "lank": "https://www.sec.gov/Archives/edgar/data/1538662/000143774926040787"
         },
@@ -1985,18 +1990,57 @@
           "datum": "2026-12-28",
           "namn": "Nash Adam Samuel  (CIK 0001828622); EigenQ Holdings, Inc  (SVAQ, SVAQU, SVAQW)  (CIK 0002085659)",
           "lank": "https://www.sec.gov/Archives/edgar/data/1828622/000121390026133213"
-        },
-        {
-          "datum": "2026-12-28",
-          "namn": "Moura Timothy  (CIK 0001808766); Heritage Insurance Holdings, Inc.  (HRTG)  (CIK 0001598665)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1808766/000180876626000012"
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-31T03:40+00:00"
+      "vintage": "2026-12-31T12:11+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2026-12-31 12:07:12",
+          "emittent": "IMHO Intermedia House AB",
+          "person": "Lars Joachim Rambe",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "100000,0",
+          "enhet": "Antal",
+          "pris": "0,017",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-31 12:07:12",
+          "emittent": "IMHO Intermedia House AB",
+          "person": "Lars Joachim Rambe",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "100000,0",
+          "enhet": "Antal",
+          "pris": "0,018",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-31 12:07:12",
+          "emittent": "IMHO Intermedia House AB",
+          "person": "Lars Joachim Rambe",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Förvärv",
+          "volym": "700000,0",
+          "enhet": "Antal",
+          "pris": "0,016",
+          "valuta": "SEK"
+        },
+        {
+          "publicerad": "2026-12-31 06:12:13",
+          "emittent": "Green Landscaping Group AB (publ)",
+          "person": "Jakob Körner",
+          "befattning": "Annan ledande befattningshavare",
+          "karaktar": "Tilldelning",
+          "volym": "550000,0",
+          "enhet": "Antal",
+          "pris": "0,36",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-30 23:21:46",
           "emittent": "Freja eID Group AB",
@@ -2502,55 +2546,11 @@
           "enhet": "Antal",
           "pris": "27,0",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-29 23:04:04",
-          "emittent": "Stillfront Group AB (publ)",
-          "person": "Anders Tobias Joakim Julén",
-          "befattning": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
-          "karaktar": "Förvärv",
-          "volym": "13122,0",
-          "enhet": "Antal",
-          "pris": "6,8582",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-29 22:02:59",
-          "emittent": "Nodebis Applications AB (publ)",
-          "person": "Lars Save",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Förvärv",
-          "volym": "28685,0",
-          "enhet": "Antal",
-          "pris": "24,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-29 22:01:05",
-          "emittent": "Nodebis Applications AB (publ)",
-          "person": "Lars Save",
-          "befattning": "Styrelseordförande",
-          "karaktar": "Avyttring",
-          "volym": "28685,0",
-          "enhet": "Antal",
-          "pris": "24,0",
-          "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-29 20:58:13",
-          "emittent": "Vimian Group AB (publ)",
-          "person": "Gabriel Fitzgerald",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Avyttring",
-          "volym": "54755959,0",
-          "enhet": "Antal",
-          "pris": "43,85",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 0,
+      "nyaSenasteKorning": 4,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-31T03:40+00:00"
+      "vintage": "2026-12-31T12:11+00:00"
     }
   }
 }
