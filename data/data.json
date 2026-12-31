@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "lage": "LIVE",
   "asOfWeek": "2026-W53",
-  "asOfDatum": "2026-12-30",
-  "genererad": "2026-12-30T22:45+00:00",
+  "asOfDatum": "2026-12-31",
+  "genererad": "2026-12-31T03:40+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -114,7 +114,7 @@
         91.0,
         95.14,
         93.09,
-        92.89,
+        93.14,
         93.14
       ],
       "not": "SOX +100 % H1, semis +60 % YTD; 78 % av juniinflödena mot 45 % av tillgångarna (SSGA)."
@@ -170,7 +170,7 @@
         101.89,
         100.27,
         100.72,
-        100.94,
+        101.12,
         101.12
       ]
     },
@@ -221,7 +221,7 @@
         108.18,
         107.74,
         109.62,
-        108.33,
+        107.89,
         107.89
       ]
     },
@@ -272,7 +272,7 @@
         103.83,
         98.86,
         98.67,
-        99.7,
+        98.9,
         98.9
       ]
     },
@@ -323,7 +323,7 @@
         115.27,
         111.59,
         109.5,
-        110.37,
+        109.96,
         109.96
       ]
     },
@@ -374,7 +374,7 @@
         114.3,
         109.95,
         110.13,
-        110.87,
+        111.26,
         111.26
       ],
       "not": "RRG-hopp 9:e→6:e plats v.29 — pris/RS före fundamenta."
@@ -426,7 +426,7 @@
         105.98,
         105.61,
         105.52,
-        105.85,
+        105.37,
         105.37
       ]
     },
@@ -477,7 +477,7 @@
         108.31,
         106.78,
         106.98,
-        106.85,
+        106.43,
         106.43
       ]
     },
@@ -528,7 +528,7 @@
         100.27,
         99.26,
         100.83,
-        103.06,
+        103.27,
         103.27
       ],
       "not": "Olja ~+45 % å/å; sektorns RS släpar ännu — fundamenta före pris."
@@ -580,7 +580,7 @@
         102.08,
         100.07,
         100.47,
-        100.77,
+        100.71,
         100.71
       ],
       "not": "XLF just in i Improving i korta fönstret v.29 — ej bekräftat i långa."
@@ -632,7 +632,7 @@
         109.54,
         108.43,
         107.76,
-        107.8,
+        108.11,
         108.11
       ]
     }
@@ -685,7 +685,7 @@
         34
       ],
       "kalla": "Yahoo ^VIX",
-      "vintage": "2026-12-30",
+      "vintage": "2026-12-31",
       "url": "https://fred.stlouisfed.org/series/VIXCLS"
     },
     {
@@ -704,7 +704,7 @@
         145
       ],
       "kalla": "Yahoo ^MOVE",
-      "vintage": "2026-12-30",
+      "vintage": "2026-12-31",
       "url": "https://www.tradingview.com/symbols/TVC-MOVE/"
     }
   ],
@@ -967,44 +967,44 @@
     "guld": {
       "namn": "Guld",
       "kort": "XAU",
-      "varde": "3537",
+      "varde": "3580",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−2,5 %",
+      "delta4v": "−2,7 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo GC=F",
-      "vintage": "2026-12-30"
+      "vintage": "2026-12-31"
     },
     "silver": {
       "namn": "Silver",
       "kort": "XAG",
-      "varde": "40,65",
+      "varde": "41,81",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−5,0 %",
+      "delta4v": "−5,5 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
-      "vintage": "2026-12-30"
+      "vintage": "2026-12-31"
     },
     "koppar": {
       "namn": "Koppar",
       "kort": "HG1",
-      "varde": "5,51",
+      "varde": "6,10",
       "enhet": "USD/t",
       "pil": "upp",
-      "delta4v": "+0,1 %",
+      "delta4v": "+9,2 %",
       "over200d": false,
       "status": "rod",
       "atgard": "bevaka",
       "kalla": "Yahoo HG=F (USD/lb)",
-      "vintage": "2026-12-30"
+      "vintage": "2026-12-31"
     },
     "olja": {
-      "v": 85.44,
+      "v": 86.97,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
-      "vintage": "2026-12-30"
+      "vintage": "2026-12-31"
     }
   },
   "megatrender": [
@@ -1646,7 +1646,7 @@
   "geo": {
     "benchmark": "MSCI ACWI",
     "kalla": "Yahoo veckoserier mot ACWI (proxys: SXXP=^STOXX, EEM=EEM, NKY=^N225, MCHI=MCHI, SPX=SPY, NDX=QQQ, INDA=INDA)",
-    "vintage": "2026-12-30",
+    "vintage": "2026-12-31",
     "marknader": [
       {
         "namn": "USA",
@@ -1685,7 +1685,7 @@
           101.06,
           102.61,
           102.4,
-          102.56,
+          102.32,
           102.32
         ]
       },
@@ -1726,7 +1726,7 @@
           98.33,
           102.44,
           100.89,
-          100.68,
+          100.6,
           100.6
         ]
       },
@@ -1767,7 +1767,7 @@
           109.31,
           107.62,
           107.97,
-          109.29,
+          110.2,
           110.2
         ]
       },
@@ -1808,7 +1808,7 @@
           97.71,
           101.06,
           98.72,
-          100.25,
+          101.43,
           101.43
         ]
       },
@@ -1849,7 +1849,7 @@
           92.05,
           90.22,
           88.57,
-          88.59,
+          88.63,
           88.63
         ]
       },
@@ -1890,7 +1890,7 @@
           95.31,
           91.83,
           92.36,
-          91.11,
+          92.22,
           92.22
         ]
       },
@@ -1931,7 +1931,7 @@
           117.88,
           115.2,
           110.88,
-          110.79,
+          110.65,
           110.65
         ]
       }
@@ -1993,7 +1993,7 @@
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2026-12-30T22:45+00:00"
+      "vintage": "2026-12-31T03:40+00:00"
     },
     "se": {
       "poster": [
@@ -2548,9 +2548,9 @@
           "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 15,
+      "nyaSenasteKorning": 0,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2026-12-30T22:45+00:00"
+      "vintage": "2026-12-31T03:40+00:00"
     }
   }
 }
