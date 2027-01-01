@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W53",
   "asOfDatum": "2027-01-01",
-  "genererad": "2027-01-01T01:38+00:00",
+  "genererad": "2027-01-01T09:40+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -114,8 +114,8 @@
         91.0,
         95.14,
         93.09,
-        93.14,
-        92.71
+        92.66,
+        92.66
       ],
       "not": "SOX +100 % H1, semis +60 % YTD; 78 % av juniinflödena mot 45 % av tillgångarna (SSGA)."
     },
@@ -150,7 +150,7 @@
         "vintage": "2026-06"
       },
       "insynKluster": 1,
-      "rsRank": 3,
+      "rsRank": 2,
       "rsRankForra": 3,
       "relSerie19": [
         100.0,
@@ -170,8 +170,8 @@
         101.89,
         100.27,
         100.72,
-        101.12,
-        100.43
+        100.47,
+        100.47
       ]
     },
     {
@@ -221,8 +221,8 @@
         108.18,
         107.74,
         109.62,
-        107.89,
-        108.2
+        108.26,
+        108.26
       ]
     },
     {
@@ -272,8 +272,8 @@
         103.83,
         98.86,
         98.67,
-        98.9,
-        99.46
+        99.32,
+        99.32
       ]
     },
     {
@@ -323,8 +323,8 @@
         115.27,
         111.59,
         109.5,
-        109.96,
-        110.59
+        110.62,
+        110.62
       ]
     },
     {
@@ -374,8 +374,8 @@
         114.3,
         109.95,
         110.13,
-        111.26,
-        111.43
+        111.56,
+        111.56
       ],
       "not": "RRG-hopp 9:e→6:e plats v.29 — pris/RS före fundamenta."
     },
@@ -426,7 +426,7 @@
         105.98,
         105.61,
         105.52,
-        105.37,
+        105.33,
         105.33
       ]
     },
@@ -477,7 +477,7 @@
         108.31,
         106.78,
         106.98,
-        106.43,
+        105.91,
         105.91
       ]
     },
@@ -528,8 +528,8 @@
         100.27,
         99.26,
         100.83,
-        103.27,
-        104.31
+        104.27,
+        104.27
       ],
       "not": "Olja ~+45 % å/å; sektorns RS släpar ännu — fundamenta före pris."
     },
@@ -580,8 +580,8 @@
         102.08,
         100.07,
         100.47,
-        100.71,
-        100.71
+        100.6,
+        100.6
       ],
       "not": "XLF just in i Improving i korta fönstret v.29 — ej bekräftat i långa."
     },
@@ -612,7 +612,7 @@
       "revRiktning": "faller",
       "flodeM": null,
       "insynKluster": 1,
-      "rsRank": 2,
+      "rsRank": 3,
       "rsRankForra": 4,
       "relSerie19": [
         100.0,
@@ -632,8 +632,8 @@
         109.54,
         108.43,
         107.76,
-        108.11,
-        108.31
+        108.25,
+        108.25
       ]
     }
   ],
@@ -674,8 +674,8 @@
       "etikett": "VIX",
       "enhet": "",
       "decimaler": 1,
-      "varde": 18.1,
-      "delta": "+2,4 · 1 v",
+      "varde": 17.7,
+      "delta": "+2,0 · 1 v",
       "trosklar": [
         20,
         28
@@ -685,7 +685,7 @@
         34
       ],
       "kalla": "Yahoo ^VIX",
-      "vintage": "2026-12-31",
+      "vintage": "2027-01-01",
       "url": "https://fred.stlouisfed.org/series/VIXCLS"
     },
     {
@@ -704,7 +704,7 @@
         145
       ],
       "kalla": "Yahoo ^MOVE",
-      "vintage": "2026-12-31",
+      "vintage": "2027-01-01",
       "url": "https://www.tradingview.com/symbols/TVC-MOVE/"
     }
   ],
@@ -833,7 +833,7 @@
     {
       "id": "vix",
       "namn": "Aktievolatilitet",
-      "varde": 18.1,
+      "varde": 17.7,
       "komfort": 20,
       "dec": 1,
       "mall": "{namn}: VIX {varde} mot komfort {komfort}.",
@@ -967,44 +967,44 @@
     "guld": {
       "namn": "Guld",
       "kort": "XAU",
-      "varde": "3590",
+      "varde": "3597",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−2,4 %",
+      "delta4v": "−2,3 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo GC=F",
-      "vintage": "2026-12-31"
+      "vintage": "2027-01-01"
     },
     "silver": {
       "namn": "Silver",
       "kort": "XAG",
-      "varde": "42,65",
+      "varde": "42,44",
       "enhet": "USD/oz",
       "pil": "ned",
-      "delta4v": "−3,6 %",
+      "delta4v": "−4,1 %",
       "status": "gul",
       "atgard": "bevaka",
       "kalla": "Yahoo SI=F",
-      "vintage": "2026-12-31"
+      "vintage": "2027-01-01"
     },
     "koppar": {
       "namn": "Koppar",
       "kort": "HG1",
-      "varde": "6,04",
+      "varde": "5,98",
       "enhet": "USD/t",
       "pil": "upp",
-      "delta4v": "+8,0 %",
+      "delta4v": "+7,0 %",
       "over200d": false,
       "status": "rod",
       "atgard": "bevaka",
       "kalla": "Yahoo HG=F (USD/lb)",
-      "vintage": "2026-12-31"
+      "vintage": "2027-01-01"
     },
     "olja": {
-      "v": 90.25,
+      "v": 90.33,
       "kalla": "Yahoo BZ=F (Brent, USD/fat)",
-      "vintage": "2026-12-31"
+      "vintage": "2027-01-01"
     }
   },
   "megatrender": [
@@ -1646,7 +1646,7 @@
   "geo": {
     "benchmark": "MSCI ACWI",
     "kalla": "Yahoo veckoserier mot ACWI (proxys: SXXP=^STOXX, EEM=EEM, NKY=^N225, MCHI=MCHI, SPX=SPY, NDX=QQQ, INDA=INDA)",
-    "vintage": "2026-12-31",
+    "vintage": "2027-01-01",
     "marknader": [
       {
         "namn": "USA",
@@ -1685,8 +1685,8 @@
           101.06,
           102.61,
           102.4,
-          102.32,
-          102.21
+          102.25,
+          102.25
         ]
       },
       {
@@ -1726,7 +1726,7 @@
           98.33,
           102.44,
           100.89,
-          100.6,
+          100.32,
           100.32
         ]
       },
@@ -1767,8 +1767,8 @@
           109.31,
           107.62,
           107.97,
-          110.2,
-          111.09
+          111.07,
+          111.01
         ]
       },
       {
@@ -1808,8 +1808,8 @@
           97.71,
           101.06,
           98.72,
-          101.43,
-          102.31
+          102.23,
+          102.23
         ]
       },
       {
@@ -1849,8 +1849,8 @@
           92.05,
           90.22,
           88.57,
-          88.63,
-          89.34
+          89.4,
+          89.4
         ]
       },
       {
@@ -1890,8 +1890,8 @@
           95.31,
           91.83,
           92.36,
-          92.22,
-          93.86
+          93.84,
+          93.84
         ]
       },
       {
@@ -1931,8 +1931,8 @@
           117.88,
           115.2,
           110.88,
-          110.65,
-          111.57
+          111.44,
+          111.44
         ]
       }
     ],
@@ -1941,6 +1941,41 @@
   "insynFlode": {
     "us": {
       "poster": [
+        {
+          "datum": "2026-12-29",
+          "namn": "Shah Harshil Vipul  (CIK 0002084410); ASCENT INDUSTRIES CO.  (ACNT)  (CIK 0000095953)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/2084410/000009595326000125"
+        },
+        {
+          "datum": "2026-12-29",
+          "namn": "Portnoy Kimberly  (CIK 0002059246); ASCENT INDUSTRIES CO.  (ACNT)  (CIK 0000095953)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/2059246/000009595326000123"
+        },
+        {
+          "datum": "2026-12-29",
+          "namn": "SBI Holdings, Inc.  (CIK 0001446698); SBI Holdings USA, Inc.  (CIK 0002107413)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1446698/000114036126049789"
+        },
+        {
+          "datum": "2026-12-29",
+          "namn": "Vincent Ron  (CIK 0001550497); Crexendo, Inc.  (CXDO)  (CIK 0001075736)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1550497/000107573626000149"
+        },
+        {
+          "datum": "2026-12-29",
+          "namn": "Reed Michael Charles  (CIK 0002137328); GOWell Energy Technology  (GOW)  (CIK 0002097702)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/2137328/000121390026133653"
+        },
+        {
+          "datum": "2026-12-29",
+          "namn": "Barrett David Michael  (CIK 0001892682); Expensify, Inc.  (EXFY)  (CIK 0001476840)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1892682/000189268226000044"
+        },
+        {
+          "datum": "2026-12-29",
+          "namn": "Adler Oz  (CIK 0001973096); Nexera Technologies Ltd  (NEXR, NEXRW)  (CIK 0001885408)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1973096/000121390026133797"
+        },
         {
           "datum": "2026-12-29",
           "namn": "McEleney John Joseph  (CIK 0001421477); STRATASYS LTD.  (SSYS)  (CIK 0001517396)",
@@ -1955,45 +1990,10 @@
           "datum": "2026-12-29",
           "namn": "Ofer Dov  (CIK 0001970827); STRATASYS LTD.  (SSYS)  (CIK 0001517396)",
           "lank": "https://www.sec.gov/Archives/edgar/data/1970827/000162828026081358"
-        },
-        {
-          "datum": "2026-12-29",
-          "namn": "Adler Oz  (CIK 0001973096); Nexera Technologies Ltd  (NEXR, NEXRW)  (CIK 0001885408)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1973096/000121390026133797"
-        },
-        {
-          "datum": "2026-12-30",
-          "namn": "WOOL MICHAEL W  (CIK 0001200034); ESPEY MFG & ELECTRONICS CORP  (ESP)  (CIK 0000033533)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1200034/000117494726001074"
-        },
-        {
-          "datum": "2026-12-30",
-          "namn": "Komasinski Michael  (CIK 0002056554); Criteo S.A.  (CRTO)  (CIK 0001576427)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/2056554/000205655426000016"
-        },
-        {
-          "datum": "2026-12-30",
-          "namn": "ALLISON M JAY  (CIK 0001232890); COMSTOCK RESOURCES INC  (CRK)  (CIK 0000023194)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1232890/000123289026000005"
-        },
-        {
-          "datum": "2026-12-30",
-          "namn": "BOSHOFF CHRISTOFFEL  (CIK 0001988687); PFIZER INC  (PFE)  (CIK 0000078003)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1988687/000122520826009885"
-        },
-        {
-          "datum": "2026-12-31",
-          "namn": "JI QI  (CIK 0001528855); H World Group Ltd  (HTHT, HWLDF)  (CIK 0001483994)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1528855/000110465926141810"
-        },
-        {
-          "datum": "2026-12-29",
-          "namn": "Shah Harshil Vipul  (CIK 0002084410); ASCENT INDUSTRIES CO.  (ACNT)  (CIK 0000095953)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/2084410/000009595326000125"
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2027-01-01T01:38+00:00"
+      "vintage": "2027-01-01T09:40+00:00"
     },
     "se": {
       "poster": [
@@ -2550,7 +2550,7 @@
       ],
       "nyaSenasteKorning": 0,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2027-01-01T01:38+00:00"
+      "vintage": "2027-01-01T09:40+00:00"
     }
   }
 }
