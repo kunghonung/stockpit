@@ -3,7 +3,7 @@
   "lage": "LIVE",
   "asOfWeek": "2026-W53",
   "asOfDatum": "2027-01-01",
-  "genererad": "2027-01-01T09:40+00:00",
+  "genererad": "2027-01-01T18:08+00:00",
   "illustrativ": false,
   "kommentar": "LIVE-data från fria källor (FRED, Yahoo, SEC EDGAR, FI:s CSV-export), uppdaterad var 30:e minut. Kurerade fält (flöden, estimat, megatrend, aktielista) behåller sina vintage-märken tills de uppdateras manuellt.",
   "rimlighet": {
@@ -877,11 +877,11 @@
       "not": "Brantande 2s10s: +4 bp/mån."
     },
     "bredd": {
-      "over50": 41,
-      "over200": 53,
+      "over50": 34,
+      "over200": 49,
       "antal": 493,
       "kalla": "beräknad ur screenernuniversum (S&P 500-delen, 493 bolag)",
-      "vintage": "2026-12-31",
+      "vintage": "2027-01-01",
       "zoner": [
         35,
         72
@@ -890,7 +890,7 @@
         0,
         100
       ],
-      "delta": "-8 sedan förra"
+      "delta": "-7 sedan förra"
     },
     "sentiment": {
       "spx26": [
@@ -1943,41 +1943,6 @@
       "poster": [
         {
           "datum": "2026-12-29",
-          "namn": "Shah Harshil Vipul  (CIK 0002084410); ASCENT INDUSTRIES CO.  (ACNT)  (CIK 0000095953)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/2084410/000009595326000125"
-        },
-        {
-          "datum": "2026-12-29",
-          "namn": "Portnoy Kimberly  (CIK 0002059246); ASCENT INDUSTRIES CO.  (ACNT)  (CIK 0000095953)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/2059246/000009595326000123"
-        },
-        {
-          "datum": "2026-12-29",
-          "namn": "SBI Holdings, Inc.  (CIK 0001446698); SBI Holdings USA, Inc.  (CIK 0002107413)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1446698/000114036126049789"
-        },
-        {
-          "datum": "2026-12-29",
-          "namn": "Vincent Ron  (CIK 0001550497); Crexendo, Inc.  (CXDO)  (CIK 0001075736)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1550497/000107573626000149"
-        },
-        {
-          "datum": "2026-12-29",
-          "namn": "Reed Michael Charles  (CIK 0002137328); GOWell Energy Technology  (GOW)  (CIK 0002097702)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/2137328/000121390026133653"
-        },
-        {
-          "datum": "2026-12-29",
-          "namn": "Barrett David Michael  (CIK 0001892682); Expensify, Inc.  (EXFY)  (CIK 0001476840)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1892682/000189268226000044"
-        },
-        {
-          "datum": "2026-12-29",
-          "namn": "Adler Oz  (CIK 0001973096); Nexera Technologies Ltd  (NEXR, NEXRW)  (CIK 0001885408)",
-          "lank": "https://www.sec.gov/Archives/edgar/data/1973096/000121390026133797"
-        },
-        {
-          "datum": "2026-12-29",
           "namn": "McEleney John Joseph  (CIK 0001421477); STRATASYS LTD.  (SSYS)  (CIK 0001517396)",
           "lank": "https://www.sec.gov/Archives/edgar/data/1421477/000162828026081362"
         },
@@ -1990,13 +1955,59 @@
           "datum": "2026-12-29",
           "namn": "Ofer Dov  (CIK 0001970827); STRATASYS LTD.  (SSYS)  (CIK 0001517396)",
           "lank": "https://www.sec.gov/Archives/edgar/data/1970827/000162828026081358"
+        },
+        {
+          "datum": "2026-12-29",
+          "namn": "Adler Oz  (CIK 0001973096); Nexera Technologies Ltd  (NEXR, NEXRW)  (CIK 0001885408)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1973096/000121390026133797"
+        },
+        {
+          "datum": "2026-12-30",
+          "namn": "WOOL MICHAEL W  (CIK 0001200034); ESPEY MFG & ELECTRONICS CORP  (ESP)  (CIK 0000033533)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1200034/000117494726001074"
+        },
+        {
+          "datum": "2026-12-30",
+          "namn": "Komasinski Michael  (CIK 0002056554); Criteo S.A.  (CRTO)  (CIK 0001576427)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/2056554/000205655426000016"
+        },
+        {
+          "datum": "2026-12-30",
+          "namn": "ALLISON M JAY  (CIK 0001232890); COMSTOCK RESOURCES INC  (CRK)  (CIK 0000023194)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1232890/000123289026000005"
+        },
+        {
+          "datum": "2026-12-30",
+          "namn": "BOSHOFF CHRISTOFFEL  (CIK 0001988687); PFIZER INC  (PFE)  (CIK 0000078003)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1988687/000122520826009885"
+        },
+        {
+          "datum": "2026-12-31",
+          "namn": "JI QI  (CIK 0001528855); H World Group Ltd  (HTHT, HWLDF)  (CIK 0001483994)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/1528855/000110465926141810"
+        },
+        {
+          "datum": "2026-12-29",
+          "namn": "Shah Harshil Vipul  (CIK 0002084410); ASCENT INDUSTRIES CO.  (ACNT)  (CIK 0000095953)",
+          "lank": "https://www.sec.gov/Archives/edgar/data/2084410/000009595326000125"
         }
       ],
       "kalla": "SEC EDGAR full-text search (Form 4)",
-      "vintage": "2027-01-01T09:40+00:00"
+      "vintage": "2027-01-01T18:08+00:00"
     },
     "se": {
       "poster": [
+        {
+          "publicerad": "2027-01-01 14:49:28",
+          "emittent": "Svevik Industri AB",
+          "person": "Per Johan Hårdén",
+          "befattning": "Verkställande direktör (VD)",
+          "karaktar": "Teckning",
+          "volym": "1121,0",
+          "enhet": "Antal",
+          "pris": "49,685",
+          "valuta": "SEK"
+        },
         {
           "publicerad": "2026-12-31 21:05:03",
           "emittent": "Fasadgruppen Group AB (publ)",
@@ -2535,22 +2546,11 @@
           "enhet": "Antal",
           "pris": "170,8",
           "valuta": "SEK"
-        },
-        {
-          "publicerad": "2026-12-30 08:19:19",
-          "emittent": "Scandi Standard AB (publ)",
-          "person": "Sebastian Backlund",
-          "befattning": "Styrelseledamot",
-          "karaktar": "Förvärv",
-          "volym": "750,0",
-          "enhet": "Antal",
-          "pris": "168,0",
-          "valuta": "SEK"
         }
       ],
-      "nyaSenasteKorning": 0,
+      "nyaSenasteKorning": 1,
       "kalla": "FI insynsregistret, officiell CSV-export (1 export/körning)",
-      "vintage": "2027-01-01T09:40+00:00"
+      "vintage": "2027-01-01T18:08+00:00"
     }
   }
 }
